@@ -42,7 +42,7 @@
   "via": "direct"
  },
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
-  "fails": 0,
+  "fails": 1,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -400,7 +400,7 @@
  },
  "https://dbe.iimb.ac.in/admissions": {
   "fails": 0,
-  "hash": "1af1b06723b4410b673c9c6de6770bec26cce4a375d916a94e0f488cec3f0218",
+  "hash": "a655e0ceceef50dc42d88b2e8b027c743bbda73acbe65e52437b8e821265d16f",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
    "https://dbe.iimb.ac.in/": "Home",
@@ -424,11 +424,11 @@
    "https://portal.dbe.iimb.ac.in/login": "Student Login"
   },
   "name": "IIMB BBA DBE admissions",
-  "via": "reader"
+  "via": "direct"
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "fails": 0,
-  "hash": "0e093f093d80bb5023eba49b6e4cf92bc5546e0c425e71470464db2e5d21ad8b",
+  "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
    "https://dbe.iimb.ac.in/": "Home",
@@ -445,7 +445,7 @@
    "https://dbe.iimb.ac.in/faqs/": "FAQ",
    "https://dbe.iimb.ac.in/iim-bangalore-to-host-inaugural-campus-immersion-for-bbadbe-students/": "IIM Bangalore to Host Inaugural Campus Immersion for BBA(DBE) students",
    "https://dbe.iimb.ac.in/jar-xchange-at-iim-bangalore-insights-into-the-bharat-ecosystem/": "Jar XCHANGE at IIM Bangalore: Insights into the Bharat Ecosystem",
-   "https://dbe.iimb.ac.in/join-our-exciting-wednesday-friday-webinars-for-the-iimb-bba-dbe-program/": "Join Our Exciting Wednesday and Friday Webinars for the IIMB BBA DBE Program",
+   "https://dbe.iimb.ac.in/join-our-exciting-wednesday-friday-webinars-for-the-iimb-bba-dbe-program/": "Join Our Exciting Wednesday and Friday Webinars for the IIMB BBA DBE Program!",
    "https://dbe.iimb.ac.in/learning-pods/": "Learning Pods",
    "https://dbe.iimb.ac.in/life-at-bba-dbe-iim-bangalore/": "Life at BBA(DBE)",
    "https://dbe.iimb.ac.in/nova-unplugged-2/": "Protected: NOVA Unplugged",
@@ -459,7 +459,7 @@
    "https://portal.dbe.iimb.ac.in/login": "Student Login"
   },
   "name": "IIMB BBA DBE news",
-  "via": "reader"
+  "via": "direct"
  },
  "https://exams.nta.nic.in/jipmat/": {
   "fails": 0,
@@ -2575,13 +2575,13 @@
  },
  "https://iimranchi.ac.in/": {
   "fails": 0,
-  "hash": "f18c63b4e7d76ea8437f66e92452dabcd7353c545846cd5198e2befc9de70024",
+  "hash": "023ff9e5d5946c26ab6440e403104e686769b08944a6d9065d9ee6aa8d421d59",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
    "https://iimranchi.ac.in/?page_id=730": "Ph.D.",
    "https://iimranchi.ac.in/about": "About the Institute",
-   "https://iimranchi.ac.in/about/": "About",
+   "https://iimranchi.ac.in/about/": "IIM Act, Rules & IIM Ranchi Regulations",
    "https://iimranchi.ac.in/achievement/": "Achievements",
    "https://iimranchi.ac.in/achievement/2026/09/25649/": "Mohan Raina, Mohammad Tahir Khan and Ayush Sharma got selected as National Finalists for V-Guard’s Big Idea 2026",
    "https://iimranchi.ac.in/achievement/2026/09/25701/": "Ashish Malla was named a Major League Hacking (MLH) Top 50 honoree for his contributions to hackathons, hacker empowerment, and student tech communities.",
@@ -2606,7 +2606,7 @@
    "https://iimranchi.ac.in/eec/": "Executive Education Certificate Programmes",
    "https://iimranchi.ac.in/eecold/": "Executive Education & Consultancy",
    "https://iimranchi.ac.in/emba": "Executive MBA",
-   "https://iimranchi.ac.in/emba/": "MBA (Executive) Admissions for the 2027–29 Winter Batch are now OPEN",
+   "https://iimranchi.ac.in/emba/": "MBA (Executive) Admissions for the 2027–29 Winter Batch are now OPEN!",
    "https://iimranchi.ac.in/ephd": "Executive Ph.D",
    "https://iimranchi.ac.in/ephd-scholars/": "Our Executive Ph.D. Scholars",
    "https://iimranchi.ac.in/ephd/": "Executive Ph.D.",
@@ -2621,13 +2621,13 @@
    "https://iimranchi.ac.in/iip/": "Innovate & Impact Programme (IIP)",
    "https://iimranchi.ac.in/internal-committee-under-posh-act/": "IC(POSH)",
    "https://iimranchi.ac.in/internationalization": "About",
-   "https://iimranchi.ac.in/internationalization/": "Internationalisation",
+   "https://iimranchi.ac.in/internationalization/": "Student Exchange Programme (STEP)",
    "https://iimranchi.ac.in/ipm": "IPM",
    "https://iimranchi.ac.in/ipm/": "IPM",
    "https://iimranchi.ac.in/irjms": "IIM Ranchi Journal of Management Studies",
    "https://iimranchi.ac.in/irjms/": "IIM Ranchi Journal of Management Studies",
    "https://iimranchi.ac.in/library/": "Library",
-   "https://iimranchi.ac.in/life-iim-ranchi/": "Life@IIM Ranchi",
+   "https://iimranchi.ac.in/life-iim-ranchi/": "Student Engagement & Development Activities",
    "https://iimranchi.ac.in/mba": "MBA",
    "https://iimranchi.ac.in/mba-ba": "MBA-BA",
    "https://iimranchi.ac.in/mba-ba/": "MBA-BA",
@@ -2651,11 +2651,11 @@
    "https://iimranchi.ac.in/media/2026/02/NewsletterRaconteurV12N3.pdf": "Raconteur: Volume 12.3 (Q4 2025)",
    "https://iimranchi.ac.in/media/2026/04/Merit-Scholarship.pdf": "Merit-Scholarship.pdf",
    "https://iimranchi.ac.in/media/2026/04/Merit-cum-Means.pdf": "Merit-cum-Means.pdf",
-   "https://iimranchi.ac.in/media/2026/06/Newsletter-Raconteur-V13-N1.pdf": "Raconteur:Volume 13.1 (Q1 2026)",
+   "https://iimranchi.ac.in/media/2026/06/Newsletter-Raconteur-V13-N1.pdf": "Raconteur: Volume 13.1 (Q1 2026)",
    "https://iimranchi.ac.in/media/2026/06/QS-EMBA-Rank-White-1024x398.webp": "Image 11",
    "https://iimranchi.ac.in/media/2026/07/IIM-Ranchi-Biodiversity-Report.pdf": "Bio-Diversity",
-   "https://iimranchi.ac.in/media/2026/08/Newsletter-Raconteur-V13-N2.pdf": "Raconteur:Volume 13.2 (Q2 2026)",
-   "https://iimranchi.ac.in/media/2026/10/Newsletter-Raconteur-V13-N3.pdf": "Raconteur:Volume 13.3 (Q3 2026)",
+   "https://iimranchi.ac.in/media/2026/08/Newsletter-Raconteur-V13-N2.pdf": "Raconteur: Volume 13.2 (Q2 2026)",
+   "https://iimranchi.ac.in/media/2026/10/Newsletter-Raconteur-V13-N3.pdf": "Raconteur: Volume 13.3 (Q3 2026)",
    "https://iimranchi.ac.in/media/2026/11/Concept_Note_IIMRanchi-Startup-Conclave_19-Dec-2026_FV-1.pdf": "Startup Conclave 2026",
    "https://iimranchi.ac.in/nad/": "NAD",
    "https://iimranchi.ac.in/newsletter/": "Newsletter",
@@ -2663,9 +2663,9 @@
    "https://iimranchi.ac.in/pay-online/": "Pay Online",
    "https://iimranchi.ac.in/phd": "Ph.D",
    "https://iimranchi.ac.in/phd-scholars/": "Our Scholars",
-   "https://iimranchi.ac.in/phd/": "Ph.D. Admissions for the 2027–31 Batch are now OPEN",
+   "https://iimranchi.ac.in/phd/": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "https://iimranchi.ac.in/placements": "Corporate Relations",
-   "https://iimranchi.ac.in/placements/": "Placements",
+   "https://iimranchi.ac.in/placements/": "Summer Internship Placements",
    "https://iimranchi.ac.in/publication/": "Publications",
    "https://iimranchi.ac.in/publication/2026/08/25501/": "Priya Premi, Keyoor Purani (2026). Confiding in a maven or a charmer? Impression management behavior of artificially intelligent conversational agents and consumer self-disclosure. European Journal of",
    "https://iimranchi.ac.in/publication/2026/09/24404/": "Ponymythili Muralidharan, Deva Rangarajan, Arun Sharma, Rajeshwari Krishnamurthy & Shibashish Chakraborty (2026). Examining the antecedents and manifestations of customer advocacy by salespeople. Jour",
@@ -2686,7 +2686,7 @@
    "https://iimranchi.ac.in/rti/": "RTI",
    "https://iimranchi.ac.in/screen-reader-access/": "Screen Reader Access",
    "https://iimranchi.ac.in/sitemap.xml": "Sitemap",
-   "https://iimranchi.ac.in/social-impact/": "Social Impact",
+   "https://iimranchi.ac.in/social-impact/": "Young Changemakers Programme",
    "https://iimranchi.ac.in/space-conclave-2026/": "",
    "https://iimranchi.ac.in/sscv/": "Student Services",
    "https://iimranchi.ac.in/sslp/": "SSLP-Cohort 02",
@@ -2701,17 +2701,17 @@
    "https://smf2026.iimranchi.ac.in/": "SMF Conference – 2026"
   },
   "name": "IIM Ranchi (home)",
-  "via": "reader"
+  "via": "direct"
  },
  "https://iimranchi.ac.in/p/ipm": {
   "fails": 0,
-  "hash": "f18c63b4e7d76ea8437f66e92452dabcd7353c545846cd5198e2befc9de70024",
+  "hash": "023ff9e5d5946c26ab6440e403104e686769b08944a6d9065d9ee6aa8d421d59",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
    "https://iimranchi.ac.in/?page_id=730": "Ph.D.",
    "https://iimranchi.ac.in/about": "About the Institute",
-   "https://iimranchi.ac.in/about/": "About",
+   "https://iimranchi.ac.in/about/": "IIM Act, Rules & IIM Ranchi Regulations",
    "https://iimranchi.ac.in/achievement/": "Achievements",
    "https://iimranchi.ac.in/achievement/2026/09/25649/": "Mohan Raina, Mohammad Tahir Khan and Ayush Sharma got selected as National Finalists for V-Guard’s Big Idea 2026",
    "https://iimranchi.ac.in/achievement/2026/09/25701/": "Ashish Malla was named a Major League Hacking (MLH) Top 50 honoree for his contributions to hackathons, hacker empowerment, and student tech communities.",
@@ -2737,7 +2737,7 @@
    "https://iimranchi.ac.in/eec/": "Executive Education Certificate Programmes",
    "https://iimranchi.ac.in/eecold/": "Executive Education & Consultancy",
    "https://iimranchi.ac.in/emba": "Executive MBA",
-   "https://iimranchi.ac.in/emba/": "MBA (Executive) Admissions for the 2027–29 Winter Batch are now OPEN",
+   "https://iimranchi.ac.in/emba/": "MBA (Executive) Admissions for the 2027–29 Winter Batch are now OPEN!",
    "https://iimranchi.ac.in/ephd": "Executive Ph.D",
    "https://iimranchi.ac.in/ephd-scholars/": "Our Executive Ph.D. Scholars",
    "https://iimranchi.ac.in/ephd/": "Executive Ph.D.",
@@ -2752,13 +2752,13 @@
    "https://iimranchi.ac.in/iip/": "Innovate & Impact Programme (IIP)",
    "https://iimranchi.ac.in/internal-committee-under-posh-act/": "IC(POSH)",
    "https://iimranchi.ac.in/internationalization": "About",
-   "https://iimranchi.ac.in/internationalization/": "Internationalisation",
+   "https://iimranchi.ac.in/internationalization/": "Student Exchange Programme (STEP)",
    "https://iimranchi.ac.in/ipm": "IPM",
    "https://iimranchi.ac.in/ipm/": "IPM",
    "https://iimranchi.ac.in/irjms": "IIM Ranchi Journal of Management Studies",
    "https://iimranchi.ac.in/irjms/": "IIM Ranchi Journal of Management Studies",
    "https://iimranchi.ac.in/library/": "Library",
-   "https://iimranchi.ac.in/life-iim-ranchi/": "Life@IIM Ranchi",
+   "https://iimranchi.ac.in/life-iim-ranchi/": "Student Engagement & Development Activities",
    "https://iimranchi.ac.in/mba": "MBA",
    "https://iimranchi.ac.in/mba-ba": "MBA-BA",
    "https://iimranchi.ac.in/mba-ba/": "MBA-BA",
@@ -2782,11 +2782,11 @@
    "https://iimranchi.ac.in/media/2026/02/NewsletterRaconteurV12N3.pdf": "Raconteur: Volume 12.3 (Q4 2025)",
    "https://iimranchi.ac.in/media/2026/04/Merit-Scholarship.pdf": "Merit-Scholarship.pdf",
    "https://iimranchi.ac.in/media/2026/04/Merit-cum-Means.pdf": "Merit-cum-Means.pdf",
-   "https://iimranchi.ac.in/media/2026/06/Newsletter-Raconteur-V13-N1.pdf": "Raconteur:Volume 13.1 (Q1 2026)",
+   "https://iimranchi.ac.in/media/2026/06/Newsletter-Raconteur-V13-N1.pdf": "Raconteur: Volume 13.1 (Q1 2026)",
    "https://iimranchi.ac.in/media/2026/06/QS-EMBA-Rank-White-1024x398.webp": "Image 11",
    "https://iimranchi.ac.in/media/2026/07/IIM-Ranchi-Biodiversity-Report.pdf": "Bio-Diversity",
-   "https://iimranchi.ac.in/media/2026/08/Newsletter-Raconteur-V13-N2.pdf": "Raconteur:Volume 13.2 (Q2 2026)",
-   "https://iimranchi.ac.in/media/2026/10/Newsletter-Raconteur-V13-N3.pdf": "Raconteur:Volume 13.3 (Q3 2026)",
+   "https://iimranchi.ac.in/media/2026/08/Newsletter-Raconteur-V13-N2.pdf": "Raconteur: Volume 13.2 (Q2 2026)",
+   "https://iimranchi.ac.in/media/2026/10/Newsletter-Raconteur-V13-N3.pdf": "Raconteur: Volume 13.3 (Q3 2026)",
    "https://iimranchi.ac.in/media/2026/11/Concept_Note_IIMRanchi-Startup-Conclave_19-Dec-2026_FV-1.pdf": "Startup Conclave 2026",
    "https://iimranchi.ac.in/nad/": "NAD",
    "https://iimranchi.ac.in/newsletter/": "Newsletter",
@@ -2794,9 +2794,9 @@
    "https://iimranchi.ac.in/pay-online/": "Pay Online",
    "https://iimranchi.ac.in/phd": "Ph.D",
    "https://iimranchi.ac.in/phd-scholars/": "Our Scholars",
-   "https://iimranchi.ac.in/phd/": "Ph.D. Admissions for the 2027–31 Batch are now OPEN",
+   "https://iimranchi.ac.in/phd/": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "https://iimranchi.ac.in/placements": "Corporate Relations",
-   "https://iimranchi.ac.in/placements/": "Placements",
+   "https://iimranchi.ac.in/placements/": "Summer Internship Placements",
    "https://iimranchi.ac.in/publication/": "Publications",
    "https://iimranchi.ac.in/publication/2026/08/25501/": "Priya Premi, Keyoor Purani (2026). Confiding in a maven or a charmer? Impression management behavior of artificially intelligent conversational agents and consumer self-disclosure. European Journal of",
    "https://iimranchi.ac.in/publication/2026/09/24404/": "Ponymythili Muralidharan, Deva Rangarajan, Arun Sharma, Rajeshwari Krishnamurthy & Shibashish Chakraborty (2026). Examining the antecedents and manifestations of customer advocacy by salespeople. Jour",
@@ -2817,7 +2817,7 @@
    "https://iimranchi.ac.in/rti/": "RTI",
    "https://iimranchi.ac.in/screen-reader-access/": "Screen Reader Access",
    "https://iimranchi.ac.in/sitemap.xml": "Sitemap",
-   "https://iimranchi.ac.in/social-impact/": "Social Impact",
+   "https://iimranchi.ac.in/social-impact/": "Young Changemakers Programme",
    "https://iimranchi.ac.in/space-conclave-2026/": "",
    "https://iimranchi.ac.in/sscv/": "Student Services",
    "https://iimranchi.ac.in/sslp/": "SSLP-Cohort 02",
@@ -2832,7 +2832,7 @@
    "https://smf2026.iimranchi.ac.in/": "SMF Conference – 2026"
   },
   "name": "IIM Ranchi IPM",
-  "via": "reader"
+  "via": "direct"
  },
  "https://iimrohtak.ac.in/ipm-admission.php": {
   "fails": 0,
@@ -3921,7 +3921,7 @@
  },
  "https://nta.ac.in/": {
   "fails": 0,
-  "hash": "0146f19ec2a1ebbd099f2b5a52da3a30bb334fbdbf08ee3985faed8daa67537a",
+  "hash": "f86276cf277737e4ad559a86fb33c7dd55a695be48ae182cb3e0b4494fdc26cc",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -4786,6 +4786,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261126205025.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261127125048.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261127225543.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261128230042.PDF": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -4821,7 +4822,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 4,
+  "fails": 5,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4835,7 +4836,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 4,
+  "fails": 5,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4863,7 +4864,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 4,
+  "fails": 5,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -4956,7 +4957,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "6ad6245526be0546ea52579a3a9d0399686d0dfc2999b26b5ea226ce39e0ea0b",
+  "hash": "1ea85542287fa95671369dfe44b83b76d09d08b53ec1b8fa3d474e4625480429",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -6955,7 +6956,7 @@
  },
  "https://www.nmims.edu/": {
   "fails": 0,
-  "hash": "672ab241f90e7456d71ed6197f01c31c59a8dd4fb5064c4cd9e36ed6f7767419",
+  "hash": "6be954e37b5aa782415c1a3676cc69921abfb5444dfa16500c5db048dc50be2e",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://aoa.nmims.edu/": "Aviation",
