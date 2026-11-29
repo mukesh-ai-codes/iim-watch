@@ -42,7 +42,7 @@
   "via": "direct"
  },
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
-  "fails": 0,
+  "fails": 1,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -164,7 +164,7 @@
  },
  "https://christuniversity.in/": {
   "fails": 0,
-  "hash": "465e04fd535c97680d6a2b4844130950699f1d792d255e3de20d3455917311eb",
+  "hash": "40b6d33c598a1a0663f8c9d07566d789fd9026bbd28cfa4b1721a83a1d908308",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -279,6 +279,7 @@
    "https://christuniversity.in/news": "VIEW ALL ARCHIVES",
    "https://christuniversity.in/news/QWRkLW9uIENvdXJzZSBvZiBTdG9jayBNYXJrZXQgUHJpY2UgQWN0aW9u": "Read Full Story",
    "https://christuniversity.in/news/UGhEIEFkbWlzc2lvbnMgZm9yIHRoZSBEZWNlbWJlciAyMDI2IENvaG9ydCAoRnVsbC1UaW1lIGFuZCBQYXJ0LVRpbWUp": "Read Full Story",
+   "https://christuniversity.in/news/UmVnaXN0ZXIgZm9yIENIUklTVCBVbml2ZXJzaXR5IE1pY3JvLUNyZWRlbnRpYWwgQ291cnNlcyBvbiBvciBiZWZvcmUgMzAgTm92IDIwMjY=": "Read Full Story",
    "https://christuniversity.in/newsletters": "Newsletters",
    "https://christuniversity.in/notices": "Notices and Circulars",
    "https://christuniversity.in/online-payment-portal": "Certificates / Events - Online Payment Portal",
@@ -4833,7 +4834,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 8,
+  "fails": 9,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4847,7 +4848,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 8,
+  "fails": 9,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4875,7 +4876,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 8,
+  "fails": 9,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -4968,7 +4969,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "2df91d45e332a8f5b0d7826912717d01e8cf77a60e355e2d995c5fba0507738a",
+  "hash": "54eb21c5a9d13879f80b2b28396ba84ffe4bb9338a2430071fe09292e729ab43",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -6968,7 +6969,7 @@
  },
  "https://www.nmims.edu/": {
   "fails": 0,
-  "hash": "0b4bf7fc7d39566878816d1a575380b3442c9aeaa2c0d5cf78d7692dcb4271f9",
+  "hash": "1be08ccb58e1041de7d202f1d3de3d87d2d7bf9e87f81498bbf45777c44068d8",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://aoa.nmims.edu/": "Aviation",
