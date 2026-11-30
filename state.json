@@ -42,7 +42,7 @@
   "via": "direct"
  },
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
-  "fails": 1,
+  "fails": 0,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -4834,7 +4834,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 9,
+  "fails": 10,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4848,7 +4848,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 9,
+  "fails": 10,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4876,7 +4876,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 9,
+  "fails": 10,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -4969,7 +4969,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "54eb21c5a9d13879f80b2b28396ba84ffe4bb9338a2430071fe09292e729ab43",
+  "hash": "2b2560aab33e0eeb81b2455b58bf94ce078368b80fe363bf0e7b5f1220351429",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -5273,7 +5273,7 @@
  },
  "https://www.iimb.ac.in/": {
   "fails": 0,
-  "hash": "ddd1e3b84dc7b526405d9b7db85358074f75420bea154132ca4ae6bb9b993b5e",
+  "hash": "c8474d2ad2862bd47543b8ff04a9f44ce76d729253f2b66c1acbd5266a8244a9",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -5290,8 +5290,8 @@
    "https://www.iimb.ac.in/about-institute": "About IIMB",
    "https://www.iimb.ac.in/about-institute/board": "Board",
    "https://www.iimb.ac.in/about-institute/equal-opportunity": "Office of Diversity and Inclusion",
-   "https://www.iimb.ac.in/about-institute/iimb-policy": "IIMB Policies",
-   "https://www.iimb.ac.in/about-institute/life-iimb": "life-iimb",
+   "https://www.iimb.ac.in/about-institute/iimb-policy": "Internal Committee",
+   "https://www.iimb.ac.in/about-institute/life-iimb": "Life @IIMB",
    "https://www.iimb.ac.in/about-institute/life-iimb/student-life": "student-life",
    "https://www.iimb.ac.in/about-institute/life-iimb/swo": "Student Welfare Office",
    "https://www.iimb.ac.in/about-institute/sustainability-iimb": "Sustainability",
@@ -5354,7 +5354,7 @@
    "https://www.iimb.ac.in/iimb-host-india-strategy-conference-2026": "13 th Dec IIM Bangalore to host 2026 edition of India Strategy Conference from 13-15 December Read More",
    "https://www.iimb.ac.in/iimb-igbc-green-campus-rating-system": "IIM Bangalore sets a new benchmark in green campus excellence",
    "https://www.iimb.ac.in/iimb-joins-cobs": "Council on Business & Society (CoBS)",
-   "https://www.iimb.ac.in/iimb-research": "View all",
+   "https://www.iimb.ac.in/iimb-research": "Research",
    "https://www.iimb.ac.in/iimb-research/about-irb": "IIMB Institutional Review Board (IRB)",
    "https://www.iimb.ac.in/iimb-research/iimb-institutional-review-board": "IIMB Institutional Review Board (IRB)",
    "https://www.iimb.ac.in/iimb_conferences": "UPCOMING EVENTS",
@@ -5473,7 +5473,7 @@
    "https://www.iimb.ac.in/production-operations": "Production & Operations Management",
    "https://www.iimb.ac.in/programmes": "View all programmes",
    "https://www.iimb.ac.in/programmes/": "MBA & Masters Programmes",
-   "https://www.iimb.ac.in/programmes/doctoral-programme": "Doctoral Programme",
+   "https://www.iimb.ac.in/programmes/doctoral-programme": "Doctor of Philosophy (PhD), Five-year fulltime programme",
    "https://www.iimb.ac.in/programmes/epgp": "Master of Business Administration (MBA), One-year fulltime residential programme for Experienced Professionals (EPGP)",
    "https://www.iimb.ac.in/programmes/nsrpredoc": "N. S. Ramaswamy Pre-doctoral Fellowship (NSR Pre-doc)",
    "https://www.iimb.ac.in/programmes/pgp": "Master of Business Administration (MBA), Two-year fulltime programme (PGP)",
