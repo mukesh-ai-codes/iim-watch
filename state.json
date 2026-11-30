@@ -3947,7 +3947,7 @@
  },
  "https://nta.ac.in/": {
   "fails": 0,
-  "hash": "506aee5defbd20f756f11d5ae5a85176f925a490598ecc12b974809386a53d37",
+  "hash": "ae5b0c585faf0f4ec18a1f0963152a6a8f0bc9a700f636ed55f8e8966a2f4786",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -4818,6 +4818,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261130194535.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261130194632.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261130194711.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261130212307.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -4853,7 +4854,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 11,
+  "fails": 12,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4867,7 +4868,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 11,
+  "fails": 12,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4895,7 +4896,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 11,
+  "fails": 12,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -6994,7 +6995,7 @@
  },
  "https://www.nmims.edu/": {
   "fails": 0,
-  "hash": "b57faa0e2edc5fdcd901dc8a82872780093c730ed57eba3304bbe7760f48a3f3",
+  "hash": "a9d80934f6abcfa33e72968d982710d9df8a628754c7a36f73c104781157a2a4",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Sanand, Ahmedabad",
