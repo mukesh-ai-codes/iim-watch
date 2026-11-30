@@ -164,7 +164,7 @@
  },
  "https://christuniversity.in/": {
   "fails": 0,
-  "hash": "40b6d33c598a1a0663f8c9d07566d789fd9026bbd28cfa4b1721a83a1d908308",
+  "hash": "ffcb5e892f4fd9f444f35d4e9cd5f75cfe981bbd1acf2b7cd4f248a50c0a240a",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -253,6 +253,10 @@
    "https://christuniversity.in/events/37489": "Nov 26 2026 Guest Lecture on The better Constitution we almost had, and we still can have 26 Nov 02:30 PM - 04:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37493": "Dec 03 2026 eROSITA Science and Data Analysis Workshop 03 Dec - 04 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37494": "Dec 02 2026 Intra Christ Debating Tournament 2026 02 Dec - 03 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37503": "Nov 30 2026 India Gateway Program - Australian Catholic University, Australia 30 Nov - 15 Dec 09:41 AM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37505": "Dec 01 2026 Book Launch and Author Talk - Grandfathers Moon 01 Dec 04:00 PM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37509": "Nov 30 2026 Australian Catholic University, Australia - India Gateway Program 2026 30 Nov - 12 Dec 01:07 PM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37510": "Dec 01 2026 CHORDS OF CHRISTMAS - AN OPEN MIC 01 Dec 03:45 PM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -2586,7 +2590,7 @@
  },
  "https://iimranchi.ac.in/": {
   "fails": 0,
-  "hash": "023ff9e5d5946c26ab6440e403104e686769b08944a6d9065d9ee6aa8d421d59",
+  "hash": "8d4ee8253915f92d777c95e2db18dce3cd83a0e5155d69293fc1028124592bf6",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -2655,6 +2659,10 @@
    "https://iimranchi.ac.in/media-coverage/2026/11/26579/": "मैनेजमेंट की बारीकियों समझीं",
    "https://iimranchi.ac.in/media-coverage/2026/11/27090/": "IIM Ranchi Concludes MDP on Project Management and Execution Excellence",
    "https://iimranchi.ac.in/media-coverage/2026/11/27091/": "आईआईएम रांची में पीवीयुएनएल और एनटीपीसी के अधिकारियों के लिए पांच दिवसीय एमडीपी शुरू",
+   "https://iimranchi.ac.in/media-coverage/2026/11/27294/": "आईआईएम रांची में संविधान दिवस पर कार्यक्रम आयोजित",
+   "https://iimranchi.ac.in/media-coverage/2026/11/27295/": "सीसीएल और आईआईएम रांची के बीच ऐतिहासिक एमओयू , 240 अधिकारियों को मिलेगा नेतृत्व बिकास प्रशिक्षण",
+   "https://iimranchi.ac.in/media-coverage/2026/11/27296/": "IIM Ranchi Observes Constitution Day with Focus on Constitutional Values & Nation-Building",
+   "https://iimranchi.ac.in/media-coverage/2026/11/27297/": "CCL, IIM Ranchi Join Hands to Strengthen Executive Leadership Skills",
    "https://iimranchi.ac.in/media/2025/06/Home-Page-Video-1.mp4": "Video 6",
    "https://iimranchi.ac.in/media/2025/06/IIM-Ranchi-Logo-White-1024x714-1.png": "Image 9",
    "https://iimranchi.ac.in/media/2025/11/AMBA-1024x301.webp": "Image 10",
@@ -2717,7 +2725,7 @@
  },
  "https://iimranchi.ac.in/p/ipm": {
   "fails": 0,
-  "hash": "023ff9e5d5946c26ab6440e403104e686769b08944a6d9065d9ee6aa8d421d59",
+  "hash": "8d4ee8253915f92d777c95e2db18dce3cd83a0e5155d69293fc1028124592bf6",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -2786,6 +2794,10 @@
    "https://iimranchi.ac.in/media-coverage/2026/11/26579/": "मैनेजमेंट की बारीकियों समझीं",
    "https://iimranchi.ac.in/media-coverage/2026/11/27090/": "IIM Ranchi Concludes MDP on Project Management and Execution Excellence",
    "https://iimranchi.ac.in/media-coverage/2026/11/27091/": "आईआईएम रांची में पीवीयुएनएल और एनटीपीसी के अधिकारियों के लिए पांच दिवसीय एमडीपी शुरू",
+   "https://iimranchi.ac.in/media-coverage/2026/11/27294/": "आईआईएम रांची में संविधान दिवस पर कार्यक्रम आयोजित",
+   "https://iimranchi.ac.in/media-coverage/2026/11/27295/": "सीसीएल और आईआईएम रांची के बीच ऐतिहासिक एमओयू , 240 अधिकारियों को मिलेगा नेतृत्व बिकास प्रशिक्षण",
+   "https://iimranchi.ac.in/media-coverage/2026/11/27296/": "IIM Ranchi Observes Constitution Day with Focus on Constitutional Values & Nation-Building",
+   "https://iimranchi.ac.in/media-coverage/2026/11/27297/": "CCL, IIM Ranchi Join Hands to Strengthen Executive Leadership Skills",
    "https://iimranchi.ac.in/media/2025/06/Home-Page-Video-1.mp4": "Video 6",
    "https://iimranchi.ac.in/media/2025/06/IIM-Ranchi-Logo-White-1024x714-1.png": "Image 9",
    "https://iimranchi.ac.in/media/2025/11/AMBA-1024x301.webp": "Image 10",
@@ -2969,7 +2981,7 @@
  },
  "https://iimsambalpur.ac.in/": {
   "fails": 0,
-  "hash": "f7d7aff76b23d9893037bc51345668409897286465cdfd8b0b53649377103bd8",
+  "hash": "6f0fd86c99da0a0e3e27ad746db2491678d1d1f97a55a7c9186af828cb046313",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -3085,7 +3097,7 @@
  },
  "https://iimsambalpur.ac.in/?p=17022": {
   "fails": 0,
-  "hash": "f7d7aff76b23d9893037bc51345668409897286465cdfd8b0b53649377103bd8",
+  "hash": "6f0fd86c99da0a0e3e27ad746db2491678d1d1f97a55a7c9186af828cb046313",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -3907,9 +3919,10 @@
  },
  "https://npat.nmims.edu/": {
   "fails": 0,
-  "hash": "83267b48ad16997737d064daec175e215e39565bbd16fce19e41ffb6cc53a42d",
+  "hash": "62e5b43e426269f87908728631b9701fceffcd2bf77f30cc2b757b56c1b1130e",
   "links": {
    "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf": "View Dates",
+   "https://nmims.edu/docs/2027/NPAT_NCET_MST_NLAT-2027.pdf": "View Dates",
    "https://npat.nmims.edu/": "Home",
    "https://npat.nmims.edu/ahmedabad-campus.php": "Ahmedabad",
    "https://npat.nmims.edu/bengaluru-campus.php": "Bengaluru Campus",
@@ -3919,6 +3932,7 @@
    "https://npat.nmims.edu/contact.php": "Contact us",
    "https://npat.nmims.edu/doc/NMIMS-Sample-Paper-Web-Copy-26122023.pdf": "Download",
    "https://npat.nmims.edu/economics.php": "Click to Begin",
+   "https://npat.nmims.edu/hospitality-management.php": "Hospitality Management",
    "https://npat.nmims.edu/hyderabad-campus.php": "Hyderabad Campus",
    "https://npat.nmims.edu/indore-campus.php": "Indore Campus",
    "https://npat.nmims.edu/international-business.php": "International studies",
@@ -3933,7 +3947,7 @@
  },
  "https://nta.ac.in/": {
   "fails": 0,
-  "hash": "f86276cf277737e4ad559a86fb33c7dd55a695be48ae182cb3e0b4494fdc26cc",
+  "hash": "506aee5defbd20f756f11d5ae5a85176f925a490598ecc12b974809386a53d37",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -4799,6 +4813,11 @@
    "https://nta.ac.in/Download/Notice/Notice_20261127125048.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261127225543.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261128230042.PDF": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261130122913.PDF": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261130194535.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261130194632.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261130194711.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -4834,7 +4853,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 10,
+  "fails": 11,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4848,7 +4867,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 10,
+  "fails": 11,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4876,7 +4895,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 10,
+  "fails": 11,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -4969,7 +4988,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "2b2560aab33e0eeb81b2455b58bf94ce078368b80fe363bf0e7b5f1220351429",
+  "hash": "246944f4616da2d1339eeb2524f91f9c497224422d2db6c928ad19928836ef7c",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -5107,9 +5126,12 @@
    "https://www.alliance.edu.in/mandatory-disclosure/": "Mandatory Disclosures",
    "https://www.alliance.edu.in/news/alliance-university-celebrates-71st-kannada-rajyotsava-with-cultural-and-literary-activities": "NEWS | 1 min read Alliance University Celebrates 71st Kannada Rajyotsava with Cultural and Literary Activities",
    "https://www.alliance.edu.in/news/alliance-university-celebrates-national-library-week-2026-with-workshop-on-artificial-intelligence-for-librarians": "NEWS | 1 min read Alliance University Celebrates National Library Week 2026 with Workshop on Artificial Intelligence for Librarians 20 Nov 2026 3k Views",
+   "https://www.alliance.edu.in/news/alliance-university-hosted-the-international-conference-on-ic-engine-propulsion-and-combustion-2-0": "NEWS | 1 min read Alliance University Hosted the International Conference on IC Engine, Propulsion and Combustion 2.0 27 Nov 2026 3k Views",
    "https://www.alliance.edu.in/news/alliance-university-hosts-guest-lecture-on-game-theory-and-its-applications-in-business-decision-making": "NEWS | 1 min read Alliance University Hosts Guest Lecture on Game Theory and Its Applications in Business Decision-Making",
    "https://www.alliance.edu.in/news/alliance-university-participates-in-roundtable-discussion-on-future-employability-at-bengaluru-skill-summit-2026": "NEWS | 1 min read Alliance University Participates in Roundtable Discussion on Future Employability at Bengaluru Skill Summit 2026",
+   "https://www.alliance.edu.in/news/alliance-university-showcased-hands-on-learning-and-technological-innovation-at-didac-india-2026": "NEWS | 1 min read Alliance University Showcased Hands-on Learning and Technological Innovation at DIDAC India 2026",
    "https://www.alliance.edu.in/news/alliance-university-showcases-innovation-research-and-student-entrepreneurship-at-bengaluru-tech-summit-2026": "NEWS | 1 min read Alliance University Showcases Innovation, Research and Student Entrepreneurship at Bengaluru Tech Summit 2026",
+   "https://www.alliance.edu.in/news/alliance-university-signs-mou-with-young-indians-cii-to-foster-student-leadership-and-nation-building": "NEWS | 1 min read Alliance University Signs MoU with Young Indians (CII) to Foster Student Leadership and Nation-Building",
    "https://www.alliance.edu.in/opportunities/": "Opportunities",
    "https://www.alliance.edu.in/placements/": "Placements",
    "https://www.alliance.edu.in/right-to-information/": "Right to Information (RTI)",
@@ -5273,7 +5295,7 @@
  },
  "https://www.iimb.ac.in/": {
   "fails": 0,
-  "hash": "c8474d2ad2862bd47543b8ff04a9f44ce76d729253f2b66c1acbd5266a8244a9",
+  "hash": "59fcbaee538761190c5586efa94a6f98c08b67cb411362f1184614a319439e9a",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -5462,7 +5484,7 @@
    "https://www.iimb.ac.in/node/757": "11 th Mar CSITM to host first Doctoral Consortium under InCIS 2027 on 11th March Read More",
    "https://www.iimb.ac.in/node/762": "12 th Dec IIM Bangalore to host AIB South Asia Chapter & AIB Sustainability Shared Interest Group paper development workshop Read More",
    "https://www.iimb.ac.in/node/768": "1 st Dec CSITM to host 'The India Lens: Building Theory from Indian Phenomena', a two-day Scholarly Advancement Mentorship Workshop Read More",
-   "https://www.iimb.ac.in/node/7716": "3 rd Dec Research & Publications Office to host seminar on ‘Agency in Medical Skilling: Defiantly Human and Reliably Artificial’ Read More",
+   "https://www.iimb.ac.in/node/7716": "3 rd Dec CSITM with Research & Publications Office to host seminar on ‘Agency in Medical Skilling: Defiantly Human and Reliably Artificial’ Read More",
    "https://www.iimb.ac.in/node/780": "26 th Nov Centre for Capital Markets & Risk Management to conduct Bloomberg certificate programme on 26 & 27 November Read More",
    "https://www.iimb.ac.in/node/833": "11 th Jan IIM Bangalore to host 18th IMR Doctoral Conference on 11-12 January 2027 Read More",
    "https://www.iimb.ac.in/node/9855": "Photo Gallery",
@@ -5520,7 +5542,7 @@
  },
  "https://www.iimj.ac.in/": {
   "fails": 0,
-  "hash": "fabdc0fcb510818b6893d0c3a7aff55919a7faefe6d780253dd4612cb54a40f4",
+  "hash": "64feef2b04580febf98a35df3a88939340ec28ec447ad2925cd52920d8db430b",
   "links": {
    "https://edegrees.iimj.ac.in/executive-mba/?utm_content=iimj-embapartner_referralprograms_list": "View More",
    "https://edegrees.iimj.ac.in/online-bba/?utm_content=iimj-ebbapartner_referralprograms_list": "View More",
@@ -5841,7 +5863,7 @@
  },
  "https://www.iiml.ac.in/": {
   "fails": 0,
-  "hash": "b0d2e9109f5b14260c10d3968c05e74c3371e1a54581ab740ee329706f28cb1a",
+  "hash": "ac7e27687398d6608757efbb9451e9065640d1381116fc8270185c48ef41bc9c",
   "links": {
    "http://www.iiml.ac.in/admission/mdp/mdpCalendar": "Short Duration Programmes",
    "http://www.iiml.ac.in/centres-excellence-introduction": "Centres of Excellence",
@@ -5942,6 +5964,7 @@
    "https://www.iiml.ac.in/sites/default/files/2025-12/IIM%20Lucknow%20is%20now%20EQUIS%20Accredited.pdf": "IIM Lucknow Achieves EQUIS Accreditation",
    "https://www.iiml.ac.in/sites/default/files/2026-05/policy.pdf": "Equality, Diversity & Inclusion Policy",
    "https://www.iiml.ac.in/sites/default/files/2026-07/ANTI%20RAGGING%20COMMITTEE%20AND%20ANTI%20RAGGING%20SQUAD%20DETAILS.pdf": "Anti-Ragging Helpline",
+   "https://www.iiml.ac.in/sites/default/files/2026-11/India%E2%80%93Japan%20Centre%208-panel%20brochure.jpg": "One-year Basic + Business Japanese Language Certificate",
    "https://www.iiml.ac.in/sites/default/files/upload/news/130385418NIRF%202025.pdf": "IIM Lucknow Secures 5th Position in NIRF Rankings 2025",
    "https://www.iiml.ac.in/sites/default/files/upload/news/1365283596Industry Academia Collaboration.pdf": "Apr 15 2026 IIM Lucknow enters into a strategic partnership with AIDA and UPPCL Size: 540 kb | Language: English",
    "https://www.iiml.ac.in/sites/default/files/upload/news/1865882257Advertisement for admisions of PhD 28th Batch.pdf": "Nov 23 2026 Doctoral Programme in Management (PhD) Admission-2027 Size: 187 kb | Language: English",
@@ -6395,7 +6418,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "fails": 0,
-  "hash": "204dbd4f38b58b284ef7546e7b5417c4b916f901796c34f9ef52cf430a1f089b",
+  "hash": "8d06737e2541aff9efee062fa3f1db1f3826f71ffb4bfe9a589eb9c206d4cf1e",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
    "https://admissions.jagsom.edu.in/post-graduate-management-programs": "PGDM/MBA",
@@ -6430,6 +6453,7 @@
    "https://jagsom.edu.in/events/international-conference-on-sustainable-india/": "Click here",
    "https://jagsom.edu.in/events/kanyathon-2026-first-chapter-in-jammu/": "Click here",
    "https://jagsom.edu.in/events/kanyathon-2026/": "Click here",
+   "https://jagsom.edu.in/executive-phd/": "Executive PHD",
    "https://jagsom.edu.in/happenings-at-jagsom/": "View All Events",
    "https://jagsom.edu.in/helpline/": "Helpline",
    "https://jagsom.edu.in/industry-connect/partner-with-jagsom/capstone-project-request-for-problem/": "Capstone Project (Request for Problem)",
@@ -6455,6 +6479,7 @@
    "https://jagsom.edu.in/placement-report": "Career Outcomes",
    "https://jagsom.edu.in/placement-report/": "Placement Report 2026",
    "https://jagsom.edu.in/privacy-policy/": "Privacy Policy",
+   "https://jagsom.edu.in/school-leaders/": "School Leaders",
    "https://jagsom.edu.in/terms-conditions/": "Terms & Conditions",
    "https://jagsom.edu.in/wp-content/uploads/2025/07/JAGSoM-IFIM-Institution-Student-Code-of-Conduct-Policy-Vesion-2.0-July-2025.pdf": "Student Handbook"
   },
@@ -6969,9 +6994,10 @@
  },
  "https://www.nmims.edu/": {
   "fails": 0,
-  "hash": "1be08ccb58e1041de7d202f1d3de3d87d2d7bf9e87f81498bbf45777c44068d8",
+  "hash": "b57faa0e2edc5fdcd901dc8a82872780093c730ed57eba3304bbe7760f48a3f3",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
+   "https://ahmedabad.nmims.edu/": "Sanand, Ahmedabad",
    "https://aoa.nmims.edu/": "Aviation",
    "https://architecture.nmims.edu/": "Architecture",
    "https://bengaluru.nmims.edu/": "Bengaluru",
@@ -7007,7 +7033,9 @@
    "https://navimumbai.nmims.edu/academics/programs/ba-llb-bba-llb/": "SOL Navi Mumbai",
    "https://navimumbai.nmims.edu/sptm/": "SPTM Navi Mumbai",
    "https://navimumbai.nmims.edu/stme": "STME Navi Mumbai",
+   "https://ncet.nmims.edu/": "",
    "https://ndat.nmims.edu/": "",
+   "https://nlat.nmims.edu/": "",
    "https://nmat.nmims.edu/": "",
    "https://nmims.edu/": "NMIMS Management Review",
    "https://nmims.edu/ahmedabadcampus": "Sanand, Ahmedabad",
@@ -7018,6 +7046,7 @@
    "https://nmims.edu/mtech-mca/": "",
    "https://nmims.edu/science-lp/bsc-biomedical-science.php": "bsc-biomedical-science.php",
    "https://nmims.edu/virtual-tour-nmims-main-mumbai.php": "Vitrtual Campus Tour",
+   "https://npat.nmims.edu/": "",
    "https://online.nmims.edu/": "Distance & Online Education",
    "https://performingarts.nmims.edu/": "Performing Arts",
    "https://pharmacy-shirpur.nmims.edu/": "SPTM Shirpur",
