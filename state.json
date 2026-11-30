@@ -4854,7 +4854,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 15,
+  "fails": 16,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4868,7 +4868,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 15,
+  "fails": 16,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4896,7 +4896,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 15,
+  "fails": 16,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -6761,6 +6761,7 @@
   "fails": 0,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
+   "https://apply.niituniversity.in/": "Apply Now",
    "https://niituniversity.in": "niituniversity.in",
    "https://niituniversity.in/": "",
    "https://niituniversity.in/?page_id=1018386": "BBA Artificial Intelligence",
