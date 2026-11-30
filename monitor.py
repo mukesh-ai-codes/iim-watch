@@ -12,7 +12,8 @@ import smtplib
 import sys
 import time
 import urllib.parse
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, wait
+from datetime import datetime, timedelta, timezone
 from email.mime.text import MIMEText
 
 import requests
@@ -31,6 +32,7 @@ URLS_FILE = os.path.join(BASE, "urls.txt")
 STATE_FILE = os.path.join(BASE, "state.json")
 
 FAIL_ALERT_AFTER = 4        # consecutive failed checks before a "site down" alert
+TIME_BUDGET = 6 * 60       # seconds; slow sites past this count as "failed" so the run still finishes
 BIG_CHANGE = 30             # more new links than this = probably a redesign
 MAX_LINKS_PER_SITE = 12     # cap links listed per site in one alert
 HEADERS = {
@@ -62,6 +64,21 @@ def load_state():
         with open(STATE_FILE, encoding="utf-8") as f:
             return json.load(f)
     return {}
+
+
+GENERIC_TEXT = re.compile(r"^(view|download|click|read|more|here|link|details|know|pdf|open|notice)\b", re.I)
+
+
+def label(u, t):
+    """Make vague link text ("View Dates", "Download") useful by adding the file name."""
+    fname = urllib.parse.unquote(u.rstrip("/").rsplit("/", 1)[-1])
+    if fname and fname not in t and (len(t) < 25 or GENERIC_TEXT.match(t)):
+        return f"{t} — {fname}"
+    return t
+
+
+def ist_now():
+    return (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).strftime("%d %b, %I:%M %p IST")
 
 
 def save_state(state):
@@ -289,8 +306,19 @@ def main():
     sites = load_urls()
     state = load_state()
     first_run = not state
-    with ThreadPoolExecutor(max_workers=10) as pool:
-        results = list(pool.map(check, sites))
+    pool = ThreadPoolExecutor(max_workers=10)
+    futs = [(pool.submit(check, site), site) for site in sites]
+    done, pending = wait([f for f, _ in futs], timeout=TIME_BUDGET)
+    results = []
+    for f, (name, url, mode) in futs:
+        if f in done:
+            results.append(f.result())
+        else:
+            results.append((name, url, mode, None, None, None, None,
+                            f"Timeout: still loading after {TIME_BUDGET // 60} min"))
+    pool.shutdown(wait=False, cancel_futures=True)
+    if pending:
+        print(f"{len(pending)} page(s) still loading after {TIME_BUDGET}s — counted as failed this run")
 
     updates, down, recovered, ok, failed = [], [], [], 0, []
     for name, url, mode, links, h, lines, via, err in results:
@@ -325,11 +353,11 @@ def main():
             elif new or renamed:
                 msg_lines = [f"📢 {name}"]
                 for u, t in list(new.items())[:MAX_LINKS_PER_SITE]:
-                    msg_lines.append(f"  • {t}\n    {u}")
+                    msg_lines.append(f"  • {label(u, t)}\n    {u}")
                 if len(new) > MAX_LINKS_PER_SITE:
                     msg_lines.append(f"  …and {len(new) - MAX_LINKS_PER_SITE} more: {url}")
                 for u, (old_t, t) in list(renamed.items())[:MAX_LINKS_PER_SITE]:
-                    msg_lines.append(f"  ✏️ {t}\n    (was: {old_t})\n    {u}")
+                    msg_lines.append(f"  ✏️ {label(u, t)}\n    (was: {old_t})\n    {u}")
                 updates.append("\n".join(msg_lines))
             elif h != s.get("hash") and not links:
                 updates.append(f"📄 {name}: file/page content changed\n  {url}")
@@ -374,12 +402,12 @@ def main():
     if updates:
         parts.append("🚨 NEW OFFICIAL UPDATES\n\n" + "\n\n".join(updates))
     if down:
-        parts.append("⚠️ Not reachable for ~1 hour:\n" + "\n".join(down))
+        parts.append(f"⚠️ Not reachable ({FAIL_ALERT_AFTER} checks in a row):\n" + "\n".join(down))
     if recovered:
         parts.append("✅ Back online:\n" + "\n".join(recovered))
     if parts:
         notify("IPM/IIM official update", "\n\n".join(parts) +
-               "\n\n(Always open the official link before posting.)")
+               f"\n\nChecked: {ist_now()}\n(Always open the official link before posting.)")
     else:
         print(f"No changes. {ok}/{len(sites)} reachable.")
         if failed:
@@ -387,4 +415,7 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    rc = main()
+    sys.stdout.flush()
+    # don't wait for stuck downloads — state is saved and alerts are sent already
+    os._exit(rc or 0)
