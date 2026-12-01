@@ -46,6 +46,7 @@ STATE_FILE = os.path.join(BASE, "state.json")
 PDF_FILE = os.path.join(BASE, "pdfs.json")
 
 FAIL_ALERT_AFTER = 4        # consecutive failed checks before a "site down" alert
+DOWN_ALERT_GAP_HOURS = 24   # a flaky site sends at most one "not reachable" (+ "back online") per day
 TIME_BUDGET = 6 * 60       # seconds; slow sites past this count as "failed" so the run still finishes
 BIG_CHANGE = 30             # more new links than this = probably a redesign
 MAX_LINKS_PER_SITE = 12     # cap links listed per site in one alert
@@ -548,12 +549,19 @@ def main():
         if err:
             s["fails"] = s.get("fails", 0) + 1
             failed.append(f"• {name} — {err}")
-            if s["fails"] == FAIL_ALERT_AFTER:
+            # flaky sites: at most one "not reachable" alert per site per DOWN_ALERT_GAP_HOURS
+            last = s.get("down_alert_at")
+            quiet = last and (now - datetime.fromisoformat(last)).total_seconds() < DOWN_ALERT_GAP_HOURS * 3600
+            if s["fails"] == FAIL_ALERT_AFTER and not quiet:
                 down.append(f"• {name}\n  {url}\n  ({err})")
+                s["down_alert_at"] = now.isoformat()
+                s["down_open"] = True
             continue
         ok += 1
-        if s.get("fails", 0) >= FAIL_ALERT_AFTER:
+        # "back online" only follows a "not reachable" alert that was actually sent
+        if s.get("down_open", s.get("fails", 0) >= FAIL_ALERT_AFTER):
             recovered.append(f"• {name}")
+        s["down_open"] = False
         s["fails"] = 0
         if s.get("via") != via:
             # read through a different route than last time: re-learn the page quietly
