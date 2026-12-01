@@ -289,7 +289,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-01T19:31:23.840528+00:00",
   "down_open": true,
-  "fails": 9,
+  "fails": 10,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -1073,7 +1073,7 @@
  },
  "https://dbe.iimb.ac.in/admissions": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "a655e0ceceef50dc42d88b2e8b027c743bbda73acbe65e52437b8e821265d16f",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -1408,7 +1408,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -9386,7 +9386,7 @@
  },
  "https://iimranchi.ac.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "6f894d23f0dc757641629e3b647ba52f1f4d0b6decf014931e844f5a8a353920",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9522,7 +9522,7 @@
  },
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "6f894d23f0dc757641629e3b647ba52f1f4d0b6decf014931e844f5a8a353920",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -14205,7 +14205,7 @@
  },
  "https://npat.nmims.edu/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "62e5b43e426269f87908728631b9701fceffcd2bf77f30cc2b757b56c1b1130e",
   "links": {
    "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf": "View Dates",
@@ -15555,7 +15555,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 17,
+  "fails": 18,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15569,7 +15569,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 14,
+  "fails": 15,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15597,7 +15597,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 18,
+  "fails": 19,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18755,7 +18755,7 @@
  },
  "https://www.nmims.edu/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "0dfb58b1780573695d098cbe061a8d67788920272d8c944301a7eff4b3d39e49",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
