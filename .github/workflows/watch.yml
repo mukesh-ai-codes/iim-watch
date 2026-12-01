@@ -15,13 +15,13 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests beautifulsoup4 curl_cffi
+      - run: pip install requests beautifulsoup4 curl_cffi pypdf
       - name: Check official pages
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -31,11 +31,14 @@ jobs:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           WA_PHONE: ${{ secrets.WA_PHONE }}
           WA_APIKEY: ${{ secrets.WA_APIKEY }}
+          GREEN_API_URL: ${{ secrets.GREEN_API_URL }}
+          GREEN_ID_INSTANCE: ${{ secrets.GREEN_ID_INSTANCE }}
+          GREEN_API_TOKEN: ${{ secrets.GREEN_API_TOKEN }}
         run: python monitor.py
       - name: Save state
         run: |
           git config user.name "iim-watch-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add state.json
+          git add state.json pdfs.json
           git diff --cached --quiet || git commit -m "update state"
           git push
