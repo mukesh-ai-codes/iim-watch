@@ -289,7 +289,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-01T19:31:23.840528+00:00",
   "down_open": true,
-  "fails": 10,
+  "fails": 11,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -15555,7 +15555,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 18,
+  "fails": 19,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15569,7 +15569,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 15,
+  "fails": 16,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15597,7 +15597,8 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 19,
+  "down_open": false,
+  "fails": 0,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15629,6 +15630,63 @@
    "https://www.iimb.ac.in/hi": "Hindi"
   },
   "name": "IIMB UG admissions 2027",
+  "seen": [
+   "0a4470d64e",
+   "c9e6b253fc",
+   "d0847bb604",
+   "3482df7087",
+   "df8581422f",
+   "67e31fe4cf",
+   "dfd1f5a711",
+   "57f5f5efbc",
+   "00e7d92541",
+   "91ed504b8d",
+   "7f9e5f717b",
+   "f14a263f9c",
+   "c6e11840d7",
+   "9a46db36b2",
+   "d299875ae8",
+   "b56f177bf9",
+   "a561d5f6d1",
+   "9ae1680022",
+   "d994a4d1c5",
+   "60e61173cc",
+   "69c924c7f0",
+   "7c3780ae57",
+   "76441aedbf",
+   "83a5413151",
+   "1095567b31",
+   "a4ae79395b",
+   "f3b7fccded",
+   "6ce0de9400",
+   "111f751d04",
+   "b80be3a3cd",
+   "398be67eb7",
+   "b7bcef3b4d",
+   "f32ce7a111",
+   "40c5db1f93",
+   "ac162d5dbe",
+   "bf955303f2",
+   "878ac56f54",
+   "6e2d24d446",
+   "ef1a7194e7",
+   "02ab1a8d09",
+   "d09826262a",
+   "17fe774caf",
+   "ca374b80e3",
+   "66480c2fd2",
+   "46362a7503",
+   "ce174fa8a7",
+   "d8431bf017",
+   "d62838564d",
+   "0904a65dbb",
+   "84fadc2d20",
+   "a3eda954eb",
+   "cfb45752e8",
+   "4c4a2e80cc",
+   "8fa1a2dcf5",
+   "a55a275aa6"
+  ],
   "text": [
    "Skip to content",
    "Hindi",
@@ -15691,7 +15749,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "6a5ae3f383dd71e265f3cc3d0a83aa471901d12f8b3d13e2ec29708b7f6e2b9b",
+  "hash": "9684446450901b564676400463101929f14e9a7e5d4a66244af97e9576c631a4",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
