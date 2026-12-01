@@ -50,7 +50,8 @@ IIM Lucknow (home) | https://www.iiml.ac.in/
 IIM Udaipur news | https://news.iimu.ac.in/
 
 # --- NPAT / SET / Christ ---
-NMIMS NPAT | https://npat.nmims.edu/
+NMIMS NPAT | https://npat.nmims.edu/ | text
+NMIMS NPAT 2027 dates PDF | https://nmims.edu/docs/2027/NPAT_NCET_MST_NLAT-2027.pdf
 NMIMS (home) | https://www.nmims.edu/
 Symbiosis SET | https://www.set-test.org/
 Christ University | https://christuniversity.in/
