@@ -3963,7 +3963,7 @@
  },
  "https://nta.ac.in/": {
   "fails": 0,
-  "hash": "ae5b0c585faf0f4ec18a1f0963152a6a8f0bc9a700f636ed55f8e8966a2f4786",
+  "hash": "5624f21bce8625fde04ccfdda54c795f46403c818b49ce49dd4eda8c568e8398",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -4835,6 +4835,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261130194632.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261130194711.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261130212307.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261201132332.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -4870,7 +4871,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 72,
+  "fails": 73,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4884,7 +4885,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 72,
+  "fails": 73,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4912,7 +4913,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 72,
+  "fails": 73,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -5005,7 +5006,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "53dcf2a9b341b1b7568c543a3b3a3215a6ef3c8ad03ea0388fb9ab97b26cf9e8",
+  "hash": "246944f4616da2d1339eeb2524f91f9c497224422d2db6c928ad19928836ef7c",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
