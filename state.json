@@ -4871,7 +4871,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 2,
+  "fails": 3,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4885,7 +4885,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 78,
+  "fails": 79,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4913,7 +4913,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 2,
+  "fails": 3,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -7205,7 +7205,7 @@
  },
  "https://www.srcc.edu/": {
   "fails": 0,
-  "hash": "1ee5b21d9e999ac21c24e7434e828410e25ca125fee4bf577959a693cc737897",
+  "hash": "d14ce3cf53844f897377816123b02b50cf66cc8b7edc2661aaed04e908bf46a5",
   "links": {
    "http://online.srcc.edu/": "Faculty",
    "https://srcc.edu/sites/default/files/AbridgedStrategicPlan_DeploymentDocument.pdf": "Strategic Plan Deployment",
@@ -7265,6 +7265,7 @@
    "https://www.srcc.edu/library": "Read more",
    "https://www.srcc.edu/naac": "SRCC AWARDED A++ GRADE IN THE SECOND CYCLE GRADING BY THE NAAC",
    "https://www.srcc.edu/nirf": "NIRF",
+   "https://www.srcc.edu/notice-collection-admit-card-ug-students-semester-i-and-v": "Notice-Collection of Admit Card of UG Students Semester I and V",
    "https://www.srcc.edu/notice-practical-examination-schedule-brm-mcom-sem-1": "Notice-Practical Examination Schedule for BRM M.COM SEM 1",
    "https://www.srcc.edu/notice-practical-examination-schedule-numerical-methods-bch-sem-v": "Notice-Practical Examination Schedule for Numerical Methods BCH Sem-V",
    "https://www.srcc.edu/notice-screening-applications-post-assistant-professor-department-commerce-2": "Notice-Screening of Applications for the post of Assistant Professor in the Department of Commerce",
