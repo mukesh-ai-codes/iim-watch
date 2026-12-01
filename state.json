@@ -4871,8 +4871,8 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 75,
-  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
+  "fails": 0,
+  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -4885,7 +4885,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 75,
+  "fails": 76,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4913,7 +4913,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 75,
+  "fails": 0,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -5006,7 +5006,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "53dcf2a9b341b1b7568c543a3b3a3215a6ef3c8ad03ea0388fb9ab97b26cf9e8",
+  "hash": "246944f4616da2d1339eeb2524f91f9c497224422d2db6c928ad19928836ef7c",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -6508,7 +6508,7 @@
  },
  "https://www.nalsar.ac.in/": {
   "fails": 0,
-  "hash": "17de43c38fe97119d8833626bf7d4a9d29a730b35391341095dc2145e24861a1",
+  "hash": "9a64b62c781715bb94ae40764085744c6f68bf51fcc3c7fdac0982d80dda6f3a",
   "links": {
    "https://nalsar.ac.in/": "",
    "https://nalsar.ac.in/about/annual-reports-and-financial-statements/": "Annual Reports and Financial Statements",
@@ -6551,6 +6551,7 @@
    "https://nalsar.ac.in/news/nalsar-and-igap-publish-joint-report-on-age-appropriate-digital-pathways-in-india/": "NALSAR and IGAP Publish Report on Age-Appropriate Digital Pathways in India",
    "https://nalsar.ac.in/news/nalsar-establishes-dr-b-r-ambedkar-chair-on-constitutional-law-and-social-inclusion/": "NALSAR Establishes Dr. B.R. Ambedkar Chair on Constitutional Law and Social Inclusion",
    "https://nalsar.ac.in/news/nalsar-marks-upsc-centenary-through-collaborative-book-on-100-landmark-judgments-that-shaped-public-service-commissions/": "NALSAR marks UPSC Centenary through Collaborative Book on 100 Landmark Judgments that shaped Public Service Commissions",
+   "https://nalsar.ac.in/news/nalsar-student-scholarships-2026-27/": "Applications Open for NALSAR Student Scholarships 2026-27",
    "https://nalsar.ac.in/news/nalsar-university-launches-odr-centre-for-mediation-to-resolve-consumer-disputes/": "NALSAR launches ODR Centre for Mediation to resolve consumer disputes 13 Nov 2026",
    "https://nalsar.ac.in/news/nalsar-university-of-law-hyderabad-and-kshetra-foundation-for-dialogues-2-day-online-workshop-on-conflict-transformation-through-the-dialogic-method-12-13-december-2026/": "Directorate of Distance Education",
    "https://nalsar.ac.in/news/notification-for-the-online-course-on-indian-electricity-law/": "Admissions Notification for the Online Course on Indian Electricity Law",
