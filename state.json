@@ -289,7 +289,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-01T19:31:23.840528+00:00",
   "down_open": true,
-  "fails": 16,
+  "fails": 17,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -15555,8 +15555,9 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 24,
-  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
+  "down_open": false,
+  "fails": 0,
+  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15566,10 +15567,52 @@
    "https://ug.iimb.ac.in/wp-content/uploads/2026/11/Axis-Bank.jpg": "Image 5"
   },
   "name": "IIMB UG (UGAT/BSc)",
+  "seen": [
+   "f99588c240",
+   "b3df7f5ba8",
+   "0ade3de42d",
+   "73f5ec903d",
+   "fa74fedb38",
+   "aef82a8a0e",
+   "87ab59859e",
+   "3015e4f076",
+   "37cda95e77",
+   "a29d86b4be",
+   "d67ced7c80",
+   "c6e11840d7",
+   "398be67eb7",
+   "6b6933ccd1",
+   "4659058591",
+   "8076b3a0bc",
+   "198d99b015",
+   "f8c7b146f0",
+   "06571f0fd9"
+  ],
+  "text": [
+   "IIMB - Dorabji Tata School of Undergraduate Studies",
+   "!Image 1",
+   "## Overview",
+   "Today’s market challenges demand empathetic, insightful and highly skilled leaders. To engage with evolving socio-economic contexts requires a collaborative, creative, and data-driven approach that combines analytical thinking with problem-solving and decision-making capabilities. These are the hall",
+   "The BSc (Hons) programmes in Data Sciences and Economics at the IIMB – Dorabji Tata School of Undergraduate Studies foster future-ready professionals who can engage with complex real-world challenges. With globally benchmarked learning, research and innovation at its core, the School offers world-cl",
+   "## Admissions",
+   "Through a highly competitive selection process, the four-year, full-time BSc (Hons) Programmes in Data Sciences and Economics will admit 80 students in total, with 40 seats in each programme. The small batch size at the IIMB – Dorabji Tata School of Undergraduate Studies enables focused learning, cl",
+   "The programmes integrate economics and data sciences with complementary learning in emerging fields such as Artificial Intelligence, algorithmic design, Indian Knowledge Systems, and applied business learning. The programmes also provide opportunities for faculty-guided research, industry projects, ",
+   "## Undergraduate Programmes",
+   "## BSc Honours - Economics",
+   "This full-time undergraduate Economics programme (with a Data Sciences minor) embodies IIMB’s broader goal of providing high-quality undergraduate education in India, maintaining the same academic excellence found in its graduate and executive education programmes.",
+   "!Image 2",
+   "!Image 3",
+   "## BSc Honours - Data Sciences",
+   "This full-time undergraduate Data Sciences programme (with an Economics minor) embodies IIMB’s broader goal of providing high-quality undergraduate education in India, maintaining the same academic excellence found in its graduate and executive education programmes.",
+   "## In The News",
+   "![Image 4](https://ug.iimb.ac.in/iim-bangalore-undergraduate-admission-test-2026-conducted-successfully/)",
+   "![Image 5](https://www.iimb.ac.in/iimb-partner-axisbank-centre-economics-ug-campus)",
+   "![Image 6](https://www.iimb.ac.in/iimb-inaugurates-first-batch-undergraduate-studies-2026)"
+  ],
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 21,
+  "fails": 22,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15599,7 +15642,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": true,
-  "fails": 5,
+  "fails": 6,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
