@@ -4855,7 +4855,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 63,
+  "fails": 64,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4869,7 +4869,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 63,
+  "fails": 64,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4897,7 +4897,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 63,
+  "fails": 64,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -4990,7 +4990,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "edc64d31c03e530004e99ef6524b7c45548de82052204f0f93d2eec4714ef634",
+  "hash": "beefd0b405cec545cc7011aea8267f0f144d933083298118959df7a22a287f09",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -6761,7 +6761,7 @@
   "via": "direct"
  },
  "https://www.niituniversity.in/": {
-  "fails": 29,
+  "fails": 30,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
@@ -7008,7 +7008,7 @@
  },
  "https://www.nmims.edu/": {
   "fails": 0,
-  "hash": "a9d80934f6abcfa33e72968d982710d9df8a628754c7a36f73c104781157a2a4",
+  "hash": "b9d676389c19d504d28031e6a277c35061242ed2bf12cb0fed2ed937a49f599a",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Sanand, Ahmedabad",
