@@ -4855,7 +4855,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 66,
+  "fails": 67,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4869,7 +4869,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 66,
+  "fails": 67,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4897,7 +4897,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 66,
+  "fails": 67,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -4990,7 +4990,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "beefd0b405cec545cc7011aea8267f0f144d933083298118959df7a22a287f09",
+  "hash": "edc64d31c03e530004e99ef6524b7c45548de82052204f0f93d2eec4714ef634",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -5178,7 +5178,7 @@
  },
  "https://www.iift.ac.in/": {
   "fails": 0,
-  "hash": "8294727daa202604076a421038d3fa214ef98013ce7268c1dccd63dc520d3a9e",
+  "hash": "8e8a51ebcc71cbd2921e9fc053294da9352991fe289f3e1c93c7c411025d046f",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
    "https://cc.iift.ac.in/library/index.asp": "Library Resources",
@@ -5297,7 +5297,7 @@
  },
  "https://www.iimb.ac.in/": {
   "fails": 0,
-  "hash": "47121414d8fc663758230cd0a86035a3151f04421c675a678248f251858a0937",
+  "hash": "7da51ca0dbc243d0e2fb68140fd6013838dc796dcae0b5ab83e6a37807af80d6",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
