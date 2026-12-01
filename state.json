@@ -3260,7 +3260,7 @@
  },
  "https://krea.edu.in/": {
   "fails": 0,
-  "hash": "b02751d9ac5a7614dbf18eafc4be0b04377991ae77a6aec33bc1504c13a0e92b",
+  "hash": "f5f569464e5d8fe9eff74d9de1dc8947ec0c8556fad6fc0e86ee92fea6d3e9c4",
   "links": {
    "https://ifmrgsbadmissions.krea.edu.in/ifmr-bba-programme-applynow": "BBA | BBA (Hons) | Integrated MBA",
    "https://ifmrgsbadmissions.krea.edu.in/ifmr-mba-programme-applynow": "MBA",
@@ -3302,12 +3302,13 @@
    "https://krea.edu.in/school-discover-ifmr/": "IFMR Graduate School of Business (GSB)",
    "https://krea.edu.in/school/ifmr-gsb/": "IFMR GSB",
    "https://krea.edu.in/school/sias/": "SIAS",
+   "https://krea.edu.in/schools-event/ifmr-gsb/": "IFMR GSB",
    "https://krea.edu.in/schools-event/sias/": "SIAS",
    "https://krea.edu.in/schools-krea-news/ifmr-gsb/": "IFMR GSB",
    "https://krea.edu.in/schools-krea-news/sias/": "SIAS",
    "https://krea.edu.in/schools/doctoral-college/": "Krea Doctoral College",
    "https://krea.edu.in/schools/ifmr-gsb/executive-education-programmes/": "Executive Education Programmes",
-   "https://krea.edu.in/schools/ifmr-gsb/executive-education-programmes/lt-mba-programme/": "Explore L&T MBA",
+   "https://krea.edu.in/schools/ifmr-gsb/executive-education-programmes/lt-mba-programme/": "L&T MBA",
    "https://krea.edu.in/schools/sias/": "School of Interwoven Arts and Sciences (SIAS)",
    "https://krea.edu.in/sias-krea-macquarie/admission-2027/": "Krea-Macquarie 2+2 Dual Degree",
    "https://krea.edu.in/sias/admissions/ba-bsc/honours/how-to-apply/": "BA | BA (Hons) | BSc | BSc (Hons)",
@@ -3351,7 +3352,21 @@
    "https://krea.edu.in/spotlight/varuvaaiy-nominated-at-the-grammy-awards/": "November 27, 2026 SIAS Varuvaaiy nominated at the Grammy Awards Varuvaaiy, by Devan Ekambaram and Subhiksha Rangarajan, has been nominated for Best Global Music Performance at the 69th Annual Grammy…",
    "https://krea.edu.in/tag/blogs/": "Blogs",
    "https://krea.edu.in/working-papers": "Working papers and Case Studies",
-   "https://siasadmissions.krea.edu.in/applynow": "BA | BA (Hons) | BSc | BSc (Hons)"
+   "https://siasadmissions.krea.edu.in/applynow": "BA | BA (Hons) | BSc | BSc (Hons)",
+   "https://staging.krea.edu.in//sias/postgraduate-programmes/pg-diploma-in-digital-media-and-contemporary-journalism": "PG Diploma in Digital Media and Contemporary Journalism",
+   "https://staging.krea.edu.in/2-2-dual-degree/": "Krea-Macquarie 2+2 Dual Degree",
+   "https://staging.krea.edu.in/ifmr-gsb/doctoral-programmes/phd/": "IFMR GSB PhD",
+   "https://staging.krea.edu.in/ifmr-gsb/postgraduate-programmes/mba/": "MBA",
+   "https://staging.krea.edu.in/ifmr-gsb/undergraduate-programmes/imba/": "BBA | BBA (Hons) | Integrated MBA",
+   "https://staging.krea.edu.in/programmes/krea-summer-school/": "Krea Summer School",
+   "https://staging.krea.edu.in/schools/ifmr-gsb/executive-education-programmes/": "Executive Education Programme",
+   "https://staging.krea.edu.in/schools/ifmr-gsb/executive-education-programmes/lt-mba-programme/": "Explore L&T MBA",
+   "https://staging.krea.edu.in/sias/doctoral-programmes/phd/": "SIAS PhD",
+   "https://staging.krea.edu.in/sias/postgraduate-programmes/masters/msc-finance/": "MSc Finance",
+   "https://staging.krea.edu.in/sias/postgraduate-programmes/msc/https://staging.krea.edu.in/sias/postgraduate-programmes/msc/clinical-psychology/": "MSc Clinical Psychology",
+   "https://staging.krea.edu.in/sias/postgraduate-programmes/pg-diploma-in-digital-media-and-contemporary-journalism/": "PG Diploma in Digital Media and Contemporary Journalism",
+   "https://staging.krea.edu.in/sias/undergraduate-programmes/ba-bsc/": "BA | BA (Hons) | BSc | BSc (Hons)",
+   "https://staging.krea.edu.in/sias/undergraduate-programmes/krea-macquaire-dual-degree/": "Krea-Macquarie 2+2 Dual Degree"
   },
   "name": "IFMR Krea",
   "via": "direct"
@@ -4855,7 +4870,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 68,
+  "fails": 69,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4869,7 +4884,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 68,
+  "fails": 69,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4897,7 +4912,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 68,
+  "fails": 69,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -4990,7 +5005,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "4c8fe9d9f89612e2979a25d97a04fa8c04bb4aaa967fefcb0569813a70668417",
+  "hash": "5734817afd1c83527182e057c6b2da38fbea5eafa3af14b17e5a5ba1f0b1859d",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -5297,7 +5312,7 @@
  },
  "https://www.iimb.ac.in/": {
   "fails": 0,
-  "hash": "7da51ca0dbc243d0e2fb68140fd6013838dc796dcae0b5ab83e6a37807af80d6",
+  "hash": "33bf9f7ce758b9eeea94b9bf70f0b30181fd07a548812629452c651b8892d02f",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
