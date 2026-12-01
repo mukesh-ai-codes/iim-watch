@@ -4855,7 +4855,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 62,
+  "fails": 63,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4869,7 +4869,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 62,
+  "fails": 63,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4897,7 +4897,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 62,
+  "fails": 63,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -4990,7 +4990,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "ef0f5f527a4e188e131b842a679322486981872645ee1990610963a6501810a5",
+  "hash": "edc64d31c03e530004e99ef6524b7c45548de82052204f0f93d2eec4714ef634",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -6256,7 +6256,7 @@
  },
  "https://www.iimshillong.ac.in/": {
   "fails": 0,
-  "hash": "e3377fbd22e15e20131896f243c4a8e7abb99cfc99a0ebecf8604169e0b0cf9c",
+  "hash": "cdb4f47ffc7f958fe52f3e141640f4184ef12a71768a7cbc518b8d669591b407",
   "links": {
    "http://lms.iimshillong.ac.in/": "LMS",
    "https://alumni.iimshillong.ac.in/": "Alumni Portal",
@@ -6288,8 +6288,9 @@
    "https://www.iimshillong.ac.in/events-and-conferences/conferences/imarc/about": "Events & Conferences",
    "https://www.iimshillong.ac.in/events-and-conferences/conferences/imarc6/about": "IMARC 2025",
    "https://www.iimshillong.ac.in/events-and-conferences/conferences/lead-2027": "lead-2027",
-   "https://www.iimshillong.ac.in/events-and-conferences/conferences/suscon": "SUSCON XIII",
+   "https://www.iimshillong.ac.in/events-and-conferences/conferences/suscon": "suscon",
    "https://www.iimshillong.ac.in/events-and-conferences/conferences/upcoming": "Events & Conferences",
+   "https://www.iimshillong.ac.in/events-and-conferences/conferences/youth-for-impact": "youth-for-impact",
    "https://www.iimshillong.ac.in/executive-education/certificate-courses/programs": "Certificate Programs",
    "https://www.iimshillong.ac.in/executive-education/fdps/programs/": "Faculty Development Programs",
    "https://www.iimshillong.ac.in/executive-education/mdp/programs/": "Explore More",
@@ -6760,7 +6761,7 @@
   "via": "direct"
  },
  "https://www.niituniversity.in/": {
-  "fails": 28,
+  "fails": 29,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
