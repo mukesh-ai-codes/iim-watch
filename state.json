@@ -2725,7 +2725,7 @@
   "via": "direct"
  },
  "https://iimranchi.ac.in/p/ipm": {
-  "fails": 5,
+  "fails": 0,
   "hash": "6f894d23f0dc757641629e3b647ba52f1f4d0b6decf014931e844f5a8a353920",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -4871,7 +4871,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 12,
+  "fails": 13,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4885,7 +4885,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 88,
+  "fails": 89,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4913,7 +4913,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 12,
+  "fails": 13,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -5006,7 +5006,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "334e8bc10ce5b777833ec12ea8a652d8881830e3890a72d0b9d071a0e8e0421a",
+  "hash": "aaf9ad202e2e6688310786554d54225c16d350a0a0bade52d700b876f79495d7",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -6274,7 +6274,7 @@
  },
  "https://www.iimshillong.ac.in/": {
   "fails": 0,
-  "hash": "cdb4f47ffc7f958fe52f3e141640f4184ef12a71768a7cbc518b8d669591b407",
+  "hash": "c407bec8d67d3be89eb50dff96360731dd1ec99be772bf009fda2715bcfcfb41",
   "links": {
    "http://lms.iimshillong.ac.in/": "LMS",
    "https://alumni.iimshillong.ac.in/": "Alumni Portal",
