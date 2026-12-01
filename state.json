@@ -4871,7 +4871,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 16,
+  "fails": 17,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4885,7 +4885,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 92,
+  "fails": 93,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4913,7 +4913,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 16,
+  "fails": 17,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -5006,7 +5006,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "998efae85f836d0bcee673b54800382dc741c3e23902c268ac7cd603c74a2e9f",
+  "hash": "aaf9ad202e2e6688310786554d54225c16d350a0a0bade52d700b876f79495d7",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
