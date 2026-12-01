@@ -1,6 +1,9 @@
 # IPMAT / IIM UG official-update watch list
 # Format:  Name | URL            (lines starting with # are ignored)
-#          Name | URL | text     (also alert when dates/wording on the page change)
+#          Name | URL | text     (force wording/date watching, e.g. on an exam-portal homepage)
+#          Name | URL | links    (links only, for a noisy page)
+# Blank = automatic: exact pages get wording/date watching + their important PDFs
+#         are watched inside; bare homepages get new-link watching only.
 
 # --- IPMAT Indore + colleges using its score ---
 IIM Indore IPM admissions | https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/
@@ -13,7 +16,7 @@ IIM Shillong IPM | https://www.iimshillong.ac.in/ipm/admission-process
 IIM Shillong portal | https://apps.iimshillong.ac.in/admission/
 IIM Shillong (home) | https://www.iimshillong.ac.in/
 IIM Amritsar IPM (BSQFE) | https://iimamritsar.ac.in/academics/ipm/about-program
-IIM Sirmaur admissions | https://admissions.iimsirmaur.ac.in/
+IIM Sirmaur admissions | https://admissions.iimsirmaur.ac.in/ | text
 IIFT Kakinada IPM (home) | https://www.iift.ac.in/
 IIM Sambalpur BS MPP | https://iimsambalpur.ac.in/?p=17022
 IIM Sambalpur BS portal | https://registration.iimsambalpur.ac.in/portal/SignIn/MPPolicy-SD
@@ -31,7 +34,7 @@ IIM Jammu IPM policy | https://iimj.ac.in/programs/ipm/ipm-admission-policy.php
 IIM Jammu (home) | https://www.iimj.ac.in/
 
 # --- IIM Bangalore ---
-IIMB UG (UGAT/BSc) | https://ug.iimb.ac.in/
+IIMB UG (UGAT/BSc) | https://ug.iimb.ac.in/ | text
 IIMB UG admissions 2027 | https://ug.iimb.ac.in/ug-admissions-2027/ | text
 IIMB UG FAQ | https://ug.iimb.ac.in/faq/
 IIMB BBA DBE admissions | https://dbe.iimb.ac.in/admissions
@@ -51,9 +54,8 @@ IIM Udaipur news | https://news.iimu.ac.in/
 
 # --- NPAT / SET / Christ ---
 NMIMS NPAT | https://npat.nmims.edu/ | text
-NMIMS NPAT 2027 dates PDF | https://nmims.edu/docs/2027/NPAT_NCET_MST_NLAT-2027.pdf
 NMIMS (home) | https://www.nmims.edu/
-Symbiosis SET | https://www.set-test.org/
+Symbiosis SET | https://www.set-test.org/ | text
 Christ University | https://christuniversity.in/
 
 # --- Other IPMAT-score colleges (homepages; exact pages to be pinned) ---
@@ -68,10 +70,8 @@ JAGSoM | https://www.jagsom.edu.in/
 NIIT University | https://www.niituniversity.in/
 NFSU | https://www.nfsu.ac.in/
 
-# --- Added Nov 21: Ashoka, Jindal, Mumbai & Delhi colleges ---
+# --- Added Nov 21: Jindal, Mumbai colleges (SRCC/CUET removed 1 Dec) ---
 Jindal JGBS BBA (Hons) | https://jgu.edu.in/jgbs/admissions/bbahons
 Jindal JGBS BBA+MBA | https://jgu.edu.in/jgbs/admissions/integrated-bba-hons-mba
 Mithibai College | https://mithibai.ac.in/
 MAH BBA/BMS CET (Maharashtra CET Cell) | https://cetcell.mahacet.org/
-SRCC Delhi | https://www.srcc.edu/
-CUET UG (NTA) | https://cuet.nta.nic.in/

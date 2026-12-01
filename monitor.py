@@ -2,9 +2,17 @@
 
 Checks every page in urls.txt, finds NEW links/notices since the last run,
 and alerts via Telegram / Email / WhatsApp (whichever secrets are set).
-State is kept in state.json (committed back to the repo by the workflow).
+
+Deep watch:
+  * exact pages (anything that is not a bare homepage) are also watched for
+    wording/date changes in their text;
+  * important PDFs linked from those pages (current cycle, or brochure / dates /
+    notice / admission / fee / prospectus ...) are downloaded every run, and the
+    alert lists the lines that changed inside the PDF.
+State is kept in state.json and pdfs.json (committed back by the workflow).
 """
 import hashlib
+import io
 import json
 import os
 import re
@@ -25,16 +33,30 @@ try:  # browser-like fetcher: gets past many "403 Forbidden" bot blocks
 except Exception:  # noqa: BLE001
     cffi_requests = None
 
+try:  # reads the text inside PDFs so alerts can show what changed
+    from pypdf import PdfReader
+except Exception:  # noqa: BLE001
+    PdfReader = None
+
 urllib3.disable_warnings()
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 URLS_FILE = os.path.join(BASE, "urls.txt")
 STATE_FILE = os.path.join(BASE, "state.json")
+PDF_FILE = os.path.join(BASE, "pdfs.json")
 
 FAIL_ALERT_AFTER = 4        # consecutive failed checks before a "site down" alert
 TIME_BUDGET = 6 * 60       # seconds; slow sites past this count as "failed" so the run still finishes
 BIG_CHANGE = 30             # more new links than this = probably a redesign
 MAX_LINKS_PER_SITE = 12     # cap links listed per site in one alert
+MAX_TEXT_LINES = 8          # cap changed text lines listed per page in one alert
+BIG_TEXT_CHANGE = 40        # more new lines than this = probably a redesign
+SEEN_CAP = 1500             # remembered text lines per page (stops rotating text re-alerting)
+MAX_PDFS = 80               # most PDFs downloaded per run
+PDF_MAX_BYTES = 25 * 1024 * 1024
+PDF_MAX_PAGES = 80          # pages of each PDF read for text
+PDF_FORGET_DAYS = 14        # stop tracking a PDF no page has linked to for this long
+PDF_DROP_AFTER = 96         # stop tracking a PDF after this many failed downloads in a row (~1 day)
 HEADERS = {
     "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"),
@@ -53,10 +75,18 @@ def load_urls():
                 continue
             parts = [p.strip() for p in line.split("|")]
             name, url = parts[0], parts[1]
-            # optional 3rd field "text": also alert when the page's wording/dates change
+            # optional 3rd field: "text" = always watch wording/dates, "links" = links only.
+            # Left blank: exact pages get text watching, bare homepages get links only.
             mode = parts[2].lower() if len(parts) > 2 else ""
+            if mode not in ("text", "links"):
+                mode = "links" if is_homepage(url) else "text"
             sites.append((name, url, mode))
     return sites
+
+
+def is_homepage(url):
+    p = urllib.parse.urlsplit(url)
+    return p.path in ("", "/") and not p.query
 
 
 def load_state():
@@ -149,7 +179,9 @@ def fetch(url):
 
 
 # lines that change on their own (site-wide stamps) — never alert on these
-NOISE_LINE = re.compile(r"last\s*updated|visitor|hit\s*count|copyright|©|all rights reserved", re.I)
+NOISE_LINE = re.compile(r"last\s*updated|last\s*modified|visitor|hit\s*count|copyright|©|"
+                        r"all rights reserved|\b(days?|hours?|hrs?|mins?|minutes?|seconds?)\s*(left|ago|to go)\b|"
+                        r"countdown|today is|current time|page\s*views?", re.I)
 
 
 def parse_html(html, base_url, page_url):
@@ -251,6 +283,143 @@ def check(site):
         return name, url, mode, None, None, None, None, f"{type(e).__name__}: {str(e)[:120]}"
 
 
+# ---------------------------------------------------------------- deep watch: PDFs
+PDF_CURRENT = re.compile(r"(?<!\d)(?:2027|2026[-_ ]?(?:20)?27|26[-_]27)(?!\d)")
+PDF_OLD = re.compile(r"(?<!\d)20(?:0\d|1\d|2[0-6])(?!\d)")
+PDF_KEY = re.compile(r"date|schedule|brochure|prospectus|notice|notification|admission|merit|shortlist|"
+                     r"result|interview|eligib|fee|bulletin|guideline|instruction|selection|counsel|"
+                     r"wait.?list|offer|seat|ipm|ipmat|bba|bms|faq|(?<![a-z])ug(?![a-z])|undergrad", re.I)
+PDF_SKIP = re.compile(r"sample|placement|annual.?report|nirf|tender|recruit|job|vacanc|(?<![a-z])rti(?![a-z])|"
+                      r"naac|iqac|audit|minutes|newsletter|faculty|phd|fpm|(?<![a-z])mba(?![a-z])|pgp|epgp|"
+                      r"exec|water|ragging|data.?pro|research|biodivers|conclave|yearbook|(?<![a-z])act(?![a-z])|"
+                      r"rules|degree|certificate|form(?![a-z])|affidavit|affadavit|billdesk|terms|"
+                      r"academic.?calendar|coffee|reservation", re.I)
+
+
+def pdf_kind(u, text):
+    """'current' (this cycle), 'keyword' (brochure/dates/fee... with no old year) or None."""
+    if ".pdf" not in u.lower():
+        return None
+    fname = urllib.parse.unquote(urllib.parse.urlsplit(u).path.rsplit("/", 1)[-1])
+    words = f"{fname} {text}"
+    if PDF_SKIP.search(words):
+        return None
+    if PDF_CURRENT.search(f"{urllib.parse.unquote(u)} {text}"):
+        return "current"
+    if PDF_OLD.search(words):
+        return None
+    return "keyword" if PDF_KEY.search(words) else None
+
+
+def load_pdfs():
+    if os.path.exists(PDF_FILE):
+        with open(PDF_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+def save_pdfs(pdfs):
+    with open(PDF_FILE, "w", encoding="utf-8") as f:
+        json.dump(pdfs, f, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+
+
+def line_id(ln):
+    return hashlib.sha1(ln.encode()).hexdigest()[:10]
+
+
+def pdf_lines(data):
+    """Text lines inside a PDF (empty list if it can't be read, e.g. a scanned image)."""
+    if PdfReader is None:
+        return []
+    try:
+        reader = PdfReader(io.BytesIO(data))
+        raw = []
+        for page in reader.pages[:PDF_MAX_PAGES]:
+            raw.append(page.extract_text() or "")
+        return text_lines("\n".join(raw))
+    except Exception as e:  # noqa: BLE001
+        print("  PDF text read failed:", str(e)[:100])
+        return []
+
+
+def check_pdf(u, rec):
+    """Download one tracked PDF. Returns (url, status, info): status is
+    'same' (server says unchanged), 'got' (info = (bytes_hash, lines, etag, last_modified)) or 'fail'."""
+    hdrs = dict(HEADERS)
+    if rec.get("etag"):
+        hdrs["If-None-Match"] = rec["etag"]
+    if rec.get("lm"):
+        hdrs["If-Modified-Since"] = rec["lm"]
+    try:
+        r = None
+        try:
+            r = requests.get(u, headers=hdrs, timeout=60, verify=False, stream=True)
+            if r.status_code in (401, 403, 406, 429) and cffi_requests is not None:
+                r = None
+        except Exception:  # noqa: BLE001
+            r = None
+        if r is None and cffi_requests is not None:
+            r = cffi_requests.get(u, impersonate="chrome", timeout=60, verify=False,
+                                  allow_redirects=True)
+        if r is None:
+            raise RuntimeError("no response")
+        if r.status_code == 304:
+            return u, "same", None
+        r.raise_for_status()
+        if hasattr(r, "iter_content"):
+            buf = io.BytesIO()
+            for chunk in r.iter_content(65536):
+                buf.write(chunk)
+                if buf.tell() > PDF_MAX_BYTES:
+                    raise RuntimeError("file too big")
+            data = buf.getvalue()
+        else:
+            data = r.content
+        if b"%PDF" not in data[:1024]:
+            raise RuntimeError("not a PDF (maybe blocked or moved)")
+        etag, lm = r.headers.get("ETag"), r.headers.get("Last-Modified")
+        return u, "got", (hashlib.sha256(data).hexdigest(), pdf_lines(data), etag, lm)
+    except Exception as e:  # noqa: BLE001
+        return u, "fail", f"{type(e).__name__}: {str(e)[:100]}"
+
+
+def pdf_update(u, rec, status, info):
+    """Apply one download result to the PDF's record; return alert text or None."""
+    if status == "same":
+        rec["fails"] = 0
+        return None
+    if status == "fail":
+        rec["fails"] = rec.get("fails", 0) + 1
+        print(f"  PDF failed ({rec['fails']}x): {u} — {info}")
+        return None
+    rec["fails"] = 0
+    h, lines, etag, lm = info
+    rec["etag"], rec["lm"] = etag, lm
+    old_hash, old_ids = rec.get("hash"), rec.get("lines")
+    rec["hash"] = h
+    new_ids = [line_id(ln) for ln in lines]
+    rec["lines"] = new_ids[:3000] if lines else None
+    if old_hash is None or h == old_hash:
+        return None  # first look (learn quietly) or identical file
+    title = f"📄 {rec.get('page', 'PDF')} — PDF updated: {label(u, rec.get('name') or '')}\n  {u}"
+    if not lines:
+        return title + "\n  (couldn't read its text — open the PDF to see what changed)"
+    if not old_ids:
+        return title + "\n  (open the PDF to see what changed)"
+    old_set, new_set = set(old_ids), set(new_ids)
+    added = [ln for ln, i in zip(lines, new_ids) if i not in old_set]
+    gone = sum(1 for i in old_ids if i not in new_set)
+    if not added and not gone:
+        return None  # same text, file just re-saved
+    msg = [title]
+    msg += [f"  ➕ {ln}" for ln in added[:10]]
+    if len(added) > 10:
+        msg.append(f"  …and {len(added) - 10} more new lines")
+    if gone:
+        msg.append(f"  ➖ {gone} old line(s) removed or changed")
+    return "\n".join(msg)
+
+
 # ---------------------------------------------------------------- notify
 def send_telegram(msg):
     tok, chat = os.getenv("TELEGRAM_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
@@ -281,8 +450,26 @@ def send_email(subject, msg):
 
 
 def send_whatsapp(msg):
-    phone, key = os.getenv("WA_PHONE"), os.getenv("WA_APIKEY")
-    if not phone or not key:
+    """WhatsApp via GREEN-API (preferred) or CallMeBot (old fallback)."""
+    phone = "".join(c for c in (os.getenv("WA_PHONE") or "") if c.isdigit())
+    if not phone:
+        return
+    g_url = (os.getenv("GREEN_API_URL") or "").rstrip("/")
+    g_id, g_tok = os.getenv("GREEN_ID_INSTANCE"), os.getenv("GREEN_API_TOKEN")
+    if g_url and g_id and g_tok:
+        for i in range(0, len(msg), 4000):
+            try:
+                r = requests.post(f"{g_url}/waInstance{g_id}/sendMessage/{g_tok}",
+                                  json={"chatId": f"{phone}@c.us", "message": msg[i:i + 4000]},
+                                  timeout=40)
+                if r.status_code != 200:
+                    print("WhatsApp (GREEN-API) error:", r.status_code, r.text[:200])
+                time.sleep(2)
+            except Exception as e:  # noqa: BLE001
+                print("WhatsApp (GREEN-API) error:", e)
+        return
+    key = os.getenv("WA_APIKEY")
+    if not key:
         return
     for i in range(0, len(msg), 1500):
         try:
@@ -302,13 +489,46 @@ def notify(subject, msg):
 
 
 # ---------------------------------------------------------------- main
+def text_changes(name, url, s, lines, new_link_texts):
+    """Compare a page's text with what was seen before; return alert text or None."""
+    old_lines = s.get("text")
+    seen = s.get("seen")
+    if seen is None and old_lines is not None:
+        seen = [line_id(ln) for ln in old_lines]
+    s["text"] = lines
+    if seen is None:  # first look at this page's text: learn quietly
+        s["seen"] = [line_id(ln) for ln in lines][-SEEN_CAP:]
+        return None
+    seen_set = set(seen)
+    added = [ln for ln in lines if line_id(ln) not in seen_set]
+    seen += [line_id(ln) for ln in added]
+    s["seen"] = seen[-SEEN_CAP:]
+    # a new notice already listed as a new link doesn't need repeating
+    added = [ln for ln in added if ln.lower() not in new_link_texts]
+    if not added:
+        return None
+    if len(added) > BIG_TEXT_CHANGE:
+        return f"🔄 {name}: page text changed a lot ({len(added)} new lines — possibly a redesign). Check: {url}"
+    new_set = set(lines)
+    removed = [ln for ln in (old_lines or []) if ln not in new_set]
+    msg = [f"🗓️ {name}: page text changed\n  {url}"]
+    msg += [f"  ➕ {ln}" for ln in added[:MAX_TEXT_LINES]]
+    msg += [f"  ➖ {ln}" for ln in removed[:MAX_TEXT_LINES]]
+    if len(added) > MAX_TEXT_LINES or len(removed) > MAX_TEXT_LINES:
+        msg.append("  …more changes — open the page")
+    return "\n".join(msg)
+
+
 def main():
     sites = load_urls()
     state = load_state()
+    pdfs = load_pdfs()
     first_run = not state
-    pool = ThreadPoolExecutor(max_workers=10)
+    now = datetime.now(timezone.utc)
+    pool = ThreadPoolExecutor(max_workers=16)
     futs = [(pool.submit(check, site), site) for site in sites]
-    done, pending = wait([f for f, _ in futs], timeout=TIME_BUDGET)
+    pdf_futs = {pool.submit(check_pdf, u, rec): u for u, rec in pdfs.items()}
+    done, pending = wait([f for f, _ in futs] + list(pdf_futs), timeout=TIME_BUDGET)
     results = []
     for f, (name, url, mode) in futs:
         if f in done:
@@ -318,9 +538,10 @@ def main():
                             f"Timeout: still loading after {TIME_BUDGET // 60} min"))
     pool.shutdown(wait=False, cancel_futures=True)
     if pending:
-        print(f"{len(pending)} page(s) still loading after {TIME_BUDGET}s — counted as failed this run")
+        print(f"{len(pending)} page(s)/PDF(s) still loading after {TIME_BUDGET}s — counted as failed this run")
 
     updates, down, recovered, ok, failed = [], [], [], 0, []
+    found_pdfs = {}  # PDF links seen on exact pages this run: url -> (kind, link text, page name)
     for name, url, mode, links, h, lines, via, err in results:
         s = state.setdefault(url, {"name": name, "links": {}, "hash": None, "fails": 0})
         s["name"] = name
@@ -339,6 +560,7 @@ def main():
             if s.get("via") is not None or via != "direct":
                 s["hash"] = None
                 s.pop("text", None)
+                s.pop("seen", None)
             s["via"] = via
         old_links = s.get("links", {})
         new = {u: t for u, t in links.items() if u not in old_links}
@@ -346,7 +568,8 @@ def main():
         renamed = {u: (old_links[u], t) for u, t in links.items()
                    if u in old_links and t and old_links[u]
                    and t.lower() != old_links[u].lower()}
-        if s.get("hash") is not None and not first_run:
+        learning = s.get("hash") is None or first_run
+        if not learning:
             if len(new) + len(renamed) > BIG_CHANGE:
                 updates.append(f"🔄 {name}: page changed a lot ({len(new) + len(renamed)} "
                                f"links new/changed — possibly a redesign). Check: {url}")
@@ -361,22 +584,22 @@ def main():
                 updates.append("\n".join(msg_lines))
             elif h != s.get("hash") and not links:
                 updates.append(f"📄 {name}: file/page content changed\n  {url}")
-        if mode == "text":
-            old_lines = s.get("text")
-            if old_lines is not None and not first_run:
-                old_set, new_set = set(old_lines), set(lines)
-                added = [ln for ln in lines if ln not in old_set]
-                removed = [ln for ln in old_lines if ln not in new_set]
-                if added or removed:
-                    msg = [f"🗓️ {name}: page text changed\n  {url}"]
-                    msg += [f"  ➕ {ln}" for ln in added[:8]]
-                    msg += [f"  ➖ {ln}" for ln in removed[:8]]
-                    if len(added) > 8 or len(removed) > 8:
-                        msg.append("  …more changes — open the page")
-                    updates.append("\n".join(msg))
-            s["text"] = lines
+        if mode == "text" and via != "file":
+            if learning:
+                s.pop("seen", None)
+                s.pop("text", None)
+            new_texts = {t.lower() for t in new.values()} | {t.lower() for _, t in renamed.values()}
+            change = text_changes(name, url, s, lines, new_texts)
+            if change:
+                updates.append(change)
+            for u, t in links.items():
+                kind = pdf_kind(u, t)
+                twin = u.replace("://www.", "://", 1) if "://www." in u else u.replace("://", "://www.", 1)
+                if kind and twin not in found_pdfs and twin not in pdfs:
+                    found_pdfs.setdefault(u, (kind, t, name))
         else:
             s.pop("text", None)
+            s.pop("seen", None)
         # keep union of links so items that flicker don't re-alert
         merged = dict(old_links)
         merged.update(links)
@@ -387,8 +610,37 @@ def main():
     current = {u for _, u, _ in sites}
     for u in list(state):
         if u not in current:
-            del state[u]
+            old = state.pop(u)
+            # a PDF that was listed by hand: hand its saved fingerprint to the PDF watcher
+            if old.get("via") == "file" and ".pdf" in u.lower() and u not in pdfs and old.get("hash"):
+                pdfs[u] = {"added": now.strftime("%Y-%m-%d"), "hash": old["hash"], "fails": 0,
+                           "kind": "current", "name": old.get("name", ""), "page": old.get("name", "PDF"),
+                           "seen_on": now.strftime("%Y-%m-%d")}
     save_state(state)
+
+    # ---- deep watch: PDFs
+    stamp = now.strftime("%Y-%m-%d")
+    for f, u in pdf_futs.items():
+        rec = pdfs[u]
+        if f in done:
+            alert = pdf_update(u, rec, *f.result()[1:])
+            if alert and not first_run:
+                updates.append(alert)
+    for u, (kind, t, page) in found_pdfs.items():
+        rec = pdfs.setdefault(u, {"added": stamp, "hash": None, "fails": 0})
+        rec.update({"kind": kind, "name": t, "page": page, "seen_on": stamp})
+    for u in list(pdfs):  # stop tracking PDFs no page links to any more, or that keep failing
+        rec = pdfs[u]
+        last = datetime.strptime(rec.get("seen_on", stamp), "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        if (now - last).days > PDF_FORGET_DAYS or rec.get("fails", 0) >= PDF_DROP_AFTER:
+            del pdfs[u]
+    if len(pdfs) > MAX_PDFS:  # keep this cycle's PDFs first, then the newest
+        order = sorted(pdfs, key=lambda u: (pdfs[u].get("kind") == "current", pdfs[u].get("added", "")),
+                       reverse=True)
+        for u in order[MAX_PDFS:]:
+            del pdfs[u]
+    save_pdfs(pdfs)
+    print(f"PDFs tracked: {len(pdfs)}")
 
     if first_run:
         msg = (f"✅ theIPMlabs watcher is LIVE\n{ok}/{len(sites)} pages reachable.\n"
