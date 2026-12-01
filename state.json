@@ -2725,7 +2725,7 @@
   "via": "direct"
  },
  "https://iimranchi.ac.in/p/ipm": {
-  "fails": 0,
+  "fails": 1,
   "hash": "6f894d23f0dc757641629e3b647ba52f1f4d0b6decf014931e844f5a8a353920",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -3963,7 +3963,7 @@
  },
  "https://nta.ac.in/": {
   "fails": 0,
-  "hash": "5624f21bce8625fde04ccfdda54c795f46403c818b49ce49dd4eda8c568e8398",
+  "hash": "98279b88fc2ed01f2e4210935095c4db747e256459e61113df7cb71aeb8f470d",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -4871,7 +4871,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 7,
+  "fails": 8,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -4885,7 +4885,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 83,
+  "fails": 84,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -4913,7 +4913,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 7,
+  "fails": 8,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -5006,7 +5006,7 @@
  },
  "https://www.alliance.edu.in/": {
   "fails": 0,
-  "hash": "334e8bc10ce5b777833ec12ea8a652d8881830e3890a72d0b9d071a0e8e0421a",
+  "hash": "aaf9ad202e2e6688310786554d54225c16d350a0a0bade52d700b876f79495d7",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
