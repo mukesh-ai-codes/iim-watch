@@ -1,5 +1,6 @@
 {
  "https://admissions.iimsirmaur.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "6f9634608121a078f1df82b7e74db0ec85cc9986b60c4ca0627302878825bbdc",
   "links": {
@@ -286,6 +287,7 @@
   "via": "direct"
  },
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
+  "down_open": false,
   "fails": 0,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
@@ -688,6 +690,7 @@
   "via": "direct"
  },
  "https://apps.iimshillong.ac.in/admission/": {
+  "down_open": false,
   "fails": 0,
   "hash": "a916c870cbf005876e1d904416187abc84917035f102e41fdb290f6e46a3e593",
   "links": {
@@ -754,6 +757,7 @@
   "via": "direct"
  },
  "https://cetcell.mahacet.org/": {
+  "down_open": false,
   "fails": 0,
   "hash": "f2c74168da5f1d05999ae85f4f42d1677c64fc78b63181768c716f247aafb075",
   "links": {
@@ -849,8 +853,9 @@
   "via": "direct"
  },
  "https://christuniversity.in/": {
+  "down_open": false,
   "fails": 0,
-  "hash": "5a689d23683fb809f332e264c7b1d40105434fbd96cfc7eda9401381afb25938",
+  "hash": "6980e99e095234934a4abbc2c69429c57a23fd90683d1374beef58e7f35c30dd",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -937,10 +942,13 @@
    "https://christuniversity.in/events/37484": "Dec 01 2026 Generative AI for All - An Engaging Workshop 01 Dec 09:00 AM - 04:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37487": "Nov 30 2026 Public Viva-Voce Examination - Liya Joseph 30 Nov 09:45 AM - 12:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37489": "Nov 26 2026 Guest Lecture on The better Constitution we almost had, and we still can have 26 Nov 02:30 PM - 04:30 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37491": "Dec 03 2026 eROSITA Science and Data Analysis Workshop 03 Dec - 04 Dec 09:30 AM - 04:30 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37492": "Dec 03 2026 Auditions for Sham-E-Ghazal, CHUP 03 Dec - 04 Dec 03:00 PM - 06:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37493": "Dec 03 2026 eROSITA Science and Data Analysis Workshop 03 Dec - 04 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37494": "Dec 02 2026 Intra Christ Debating Tournament 2026 02 Dec - 03 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37503": "Nov 30 2026 India Gateway Program - Australian Catholic University, Australia 30 Nov - 15 Dec 09:41 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37505": "Dec 01 2026 Book Launch and Author Talk - Grandfathers Moon 01 Dec 04:00 PM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37508": "Dec 04 2026 Annual Athletic Meet 2026 04 Dec - 05 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37509": "Nov 30 2026 Australian Catholic University, Australia - India Gateway Program 2026 30 Nov - 12 Dec 01:07 PM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37510": "Dec 01 2026 CHORDS OF CHRISTMAS - AN OPEN MIC 01 Dec 03:45 PM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
@@ -971,6 +979,7 @@
    "https://christuniversity.in/news/T25saW5lIERlZ3JlZSBQcm9ncmFtbWVzIC0gQWRtaXNzaW9ucyBhcmUgT3BlbiBmb3IgRmVicnVhcnkgMjAyNyBCYXRjaA==": "Read Full Story",
    "https://christuniversity.in/news/UGhEIEFkbWlzc2lvbnMgZm9yIHRoZSBEZWNlbWJlciAyMDI2IENvaG9ydCAoRnVsbC1UaW1lIGFuZCBQYXJ0LVRpbWUp": "Read Full Story",
    "https://christuniversity.in/news/UmVnaXN0ZXIgZm9yIENIUklTVCBVbml2ZXJzaXR5IE1pY3JvLUNyZWRlbnRpYWwgQ291cnNlcyBvbiBvciBiZWZvcmUgMzAgTm92IDIwMjY=": "Read Full Story",
+   "https://christuniversity.in/news/VW5pdmVyc2l0eSBBdWRpdGlvbnMgZm9yIE5yaXR0YSAtIDIwMjc=": "Read Full Story",
    "https://christuniversity.in/newsletters": "Newsletters",
    "https://christuniversity.in/notices": "Notices and Circulars",
    "https://christuniversity.in/online-payment-portal": "Certificates / Events - Online Payment Portal",
@@ -1062,6 +1071,7 @@
   "via": "direct"
  },
  "https://dbe.iimb.ac.in/admissions": {
+  "down_open": false,
   "fails": 0,
   "hash": "a655e0ceceef50dc42d88b2e8b027c743bbda73acbe65e52437b8e821265d16f",
   "links": {
@@ -1396,6 +1406,7 @@
   "via": "direct"
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
+  "down_open": false,
   "fails": 0,
   "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
@@ -1555,6 +1566,7 @@
   "via": "direct"
  },
  "https://exams.nta.nic.in/jipmat/": {
+  "down_open": false,
   "fails": 0,
   "hash": "9d914f25d94d0f04253404091f534b3959baa14222fcc555a5bda709b0976afd",
   "links": {
@@ -1742,6 +1754,7 @@
   "via": "direct"
  },
  "https://iimamritsar.ac.in/academics/ipm/about-program": {
+  "down_open": false,
   "fails": 0,
   "hash": "c7f4211a622547785c941711a5a6189a20af6fb32dad9afa090b2a1ecb6c2467",
   "links": {
@@ -2451,6 +2464,7 @@
   "via": "direct"
  },
  "https://iimbg.ac.in/programs/ipm": {
+  "down_open": false,
   "fails": 0,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
@@ -2836,6 +2850,7 @@
   "via": "direct"
  },
  "https://iimidr.ac.in/announcements/": {
+  "down_open": false,
   "fails": 0,
   "hash": "144184be1601fd2232ddb21370a483b4f2301258e1854c3ca69027e4492c1b6f",
   "links": {
@@ -3147,6 +3162,7 @@
   "via": "direct"
  },
  "https://iimidr.ac.in/placements/final-placement/": {
+  "down_open": false,
   "fails": 0,
   "hash": "031f86a6af02492600c8ec5cd36099a303a7c7601404727d2d8a0b767c35e6b5",
   "links": {
@@ -3512,6 +3528,7 @@
   "via": "direct"
  },
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/": {
+  "down_open": false,
   "fails": 0,
   "hash": "30eefd216fd08eac6cb99f5dbb1ad03c24bc443458ae13ee8310049e486e2dec",
   "links": {
@@ -4041,6 +4058,7 @@
   "via": "direct"
  },
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/": {
+  "down_open": false,
   "fails": 0,
   "hash": "e77299700a6f01abc961b15377b1e35c53bf031ea0348829016cf9ac49e4603c",
   "links": {
@@ -4608,6 +4626,7 @@
   "via": "direct"
  },
  "https://iimj.ac.in/programs/ipm/ipm-admission-policy.php": {
+  "down_open": false,
   "fails": 0,
   "hash": "bbe4cb7dc15631d1fc9eab030a1656a364b8655e306d21c4af7483990b974d44",
   "links": {
@@ -5457,6 +5476,7 @@
   "via": "direct"
  },
  "https://iimk.ac.in/academic-programmes/BMS": {
+  "down_open": false,
   "fails": 0,
   "hash": "27c36e1a1a25568ba8fb7ceb50103eb803a94d4b0626a46c73f00eca10316428",
   "links": {
@@ -6081,6 +6101,7 @@
   "via": "direct"
  },
  "https://iimk.ac.in/academic-programmes/BMS/bms-admission-overview": {
+  "down_open": false,
   "fails": 0,
   "hash": "0aea1e1c9331212cc7491a8d20cb349d682c939f7d6f2aadd8522b105cc6b5f1",
   "links": {
@@ -6774,6 +6795,7 @@
   "via": "direct"
  },
  "https://iimk.ac.in/academic-programmes/BMS/bms-key-dates": {
+  "down_open": false,
   "fails": 0,
   "hash": "bb9ef4373a9b88e39426713c88a0cc9daac300406478883b9dbd96c938fd6d83",
   "links": {
@@ -7437,6 +7459,7 @@
   "via": "direct"
  },
  "https://iimk.ac.in/academic-programmes/BMS/bms-overview": {
+  "down_open": false,
   "fails": 0,
   "hash": "8a4c2289f3e636ed5e611ac4dd8688dcff86b7003a490ca95f0d74a8423df24c",
   "links": {
@@ -8064,6 +8087,7 @@
   "via": "direct"
  },
  "https://iimmumbai.ac.in/admissions/": {
+  "down_open": false,
   "fails": 0,
   "hash": "77a1e43490db719af327f5208710f04161d54390ecb05649f9d3d2b7dacb56a9",
   "links": {
@@ -8667,6 +8691,7 @@
   "via": "direct"
  },
  "https://iimmumbai.ac.in/ug-programme-overview": {
+  "down_open": false,
   "fails": 0,
   "hash": "09f1d6e2cccb31e2db9005caa0c10fafcccc277a7914865bdef35dca4882ee46",
   "links": {
@@ -9359,6 +9384,7 @@
   "via": "direct"
  },
  "https://iimranchi.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "6f894d23f0dc757641629e3b647ba52f1f4d0b6decf014931e844f5a8a353920",
   "links": {
@@ -9494,6 +9520,7 @@
   "via": "direct"
  },
  "https://iimranchi.ac.in/p/ipm": {
+  "down_open": false,
   "fails": 0,
   "hash": "6f894d23f0dc757641629e3b647ba52f1f4d0b6decf014931e844f5a8a353920",
   "links": {
@@ -10159,6 +10186,7 @@
   "via": "direct"
  },
  "https://iimrohtak.ac.in/ipm-admission.php": {
+  "down_open": false,
   "fails": 0,
   "hash": "cdbf0122c585e47ef1ccbc89053710963bf38b133f75f2211efe4beeb3a9d0b1",
   "links": {
@@ -10802,6 +10830,7 @@
   "via": "direct"
  },
  "https://iimsambalpur.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "c7deac13006764f1efb4c410494c290adbb4769d9bd9cd61e42227434c92ef75",
   "links": {
@@ -10918,6 +10947,7 @@
   "via": "direct"
  },
  "https://iimsambalpur.ac.in/?p=17022": {
+  "down_open": false,
   "fails": 0,
   "hash": "c7deac13006764f1efb4c410494c290adbb4769d9bd9cd61e42227434c92ef75",
   "links": {
@@ -12030,6 +12060,7 @@
   "via": "direct"
  },
  "https://jgu.edu.in/jgbs/admissions/bbahons": {
+  "down_open": false,
   "fails": 0,
   "hash": "32ab8c304bf8407232d4bcdf5baf2f60d7a406f2afb778993a32da4a29a0fd6e",
   "links": {
@@ -12439,6 +12470,7 @@
   "via": "direct"
  },
  "https://jgu.edu.in/jgbs/admissions/integrated-bba-hons-mba": {
+  "down_open": false,
   "fails": 0,
   "hash": "ce7305293b156084002a61b0bce54bcf7b5f1528c77bb9a0aa45d03e49560b22",
   "links": {
@@ -12926,6 +12958,7 @@
   "via": "direct"
  },
  "https://krea.edu.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "f5f569464e5d8fe9eff74d9de1dc8947ec0c8556fad6fc0e86ee92fea6d3e9c4",
   "links": {
@@ -13039,6 +13072,7 @@
   "via": "direct"
  },
  "https://management.nirmauni.ac.in/admission-aid/undergraduate/bba-mba-five-year-integrated/": {
+  "down_open": false,
   "fails": 0,
   "hash": "72361b7327b5606ef45905693653171a5cd2f69f500842cbb8ff427aa084acdf",
   "links": {
@@ -13650,6 +13684,7 @@
   "via": "direct"
  },
  "https://mithibai.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "1c857679f1b203fa36599f5c991fb5bd07112e349c94c22d7446c21142f7ee52",
   "links": {
@@ -13854,6 +13889,7 @@
   "via": "direct"
  },
  "https://news.iimu.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "fe69efd5a1a4ba9cb48e1721270953e29e3a9f2225efd14cb9293fdffd06f0cf",
   "links": {
@@ -14167,6 +14203,7 @@
   "via": "direct"
  },
  "https://npat.nmims.edu/": {
+  "down_open": false,
   "fails": 0,
   "hash": "62e5b43e426269f87908728631b9701fceffcd2bf77f30cc2b757b56c1b1130e",
   "links": {
@@ -14575,6 +14612,7 @@
   "via": "direct"
  },
  "https://nta.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "378152cb534f04133de22afb333f74443a0ddfb6917ccf609088e60fb5895e24",
   "links": {
@@ -15473,6 +15511,7 @@
   "via": "direct"
  },
  "https://registration.iimsambalpur.ac.in/portal/SignIn/MPPolicy-SD": {
+  "down_open": false,
   "fails": 0,
   "hash": "768489de64437b4805dcfb9c2514e5f989d03397de6867e994d89b1249097025",
   "links": {
@@ -15515,7 +15554,7 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "fails": 7,
+  "fails": 8,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15529,7 +15568,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 4,
+  "fails": 5,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15557,7 +15596,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "fails": 8,
+  "fails": 9,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15649,8 +15688,9 @@
   "via": "reader"
  },
  "https://www.alliance.edu.in/": {
+  "down_open": false,
   "fails": 0,
-  "hash": "9684446450901b564676400463101929f14e9a7e5d4a66244af97e9576c631a4",
+  "hash": "e91bbf9c7d0f711ce4b89b5d33f98fcabc067c82c3cb348eee14b41063c81c1b",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -15839,6 +15879,7 @@
   "via": "direct"
  },
  "https://www.iift.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "cb060c8c335e2e199434a3003fd6e4251dd10dafc95d5b67adb67d3ae5adb145",
   "links": {
@@ -15959,6 +16000,7 @@
   "via": "direct"
  },
  "https://www.iimb.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "47121414d8fc663758230cd0a86035a3151f04421c675a678248f251858a0937",
   "links": {
@@ -16207,6 +16249,7 @@
   "via": "direct"
  },
  "https://www.iimj.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "64feef2b04580febf98a35df3a88939340ec28ec447ad2925cd52920d8db430b",
   "links": {
@@ -16347,6 +16390,7 @@
   "via": "direct"
  },
  "https://www.iimk.ac.in/admission_announcements": {
+  "down_open": false,
   "fails": 0,
   "hash": "6f7e97bc028738de448efe5d4da8ed8e717898f894facba2c50e040a742bbda6",
   "links": {
@@ -16926,6 +16970,7 @@
   "via": "direct"
  },
  "https://www.iiml.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "ac7e27687398d6608757efbb9451e9065640d1381116fc8270185c48ef41bc9c",
   "links": {
@@ -17047,6 +17092,7 @@
   "via": "direct"
  },
  "https://www.iimrohtak.ac.in/ipm-important-date.php": {
+  "down_open": false,
   "fails": 0,
   "hash": "6f663e3686a25d3978f6487e91a7944e5d27886dc9f86343d62c4412a660c7d1",
   "links": {
@@ -17466,6 +17512,7 @@
   "via": "direct"
  },
  "https://www.iimshillong.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "c407bec8d67d3be89eb50dff96360731dd1ec99be772bf009fda2715bcfcfb41",
   "links": {
@@ -17552,6 +17599,7 @@
   "via": "direct"
  },
  "https://www.iimshillong.ac.in/ipm/admission-process": {
+  "down_open": false,
   "fails": 0,
   "hash": "f36983dd521573b46b99e721eccb4d00567ff9d3aab1884edef655f85c374b76",
   "links": {
@@ -18112,6 +18160,7 @@
   "via": "direct"
  },
  "https://www.jagsom.edu.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "8d06737e2541aff9efee062fa3f1db1f3826f71ffb4bfe9a589eb9c206d4cf1e",
   "links": {
@@ -18182,6 +18231,7 @@
   "via": "direct"
  },
  "https://www.nalsar.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "9a64b62c781715bb94ae40764085744c6f68bf51fcc3c7fdac0982d80dda6f3a",
   "links": {
@@ -18255,6 +18305,7 @@
   "via": "direct"
  },
  "https://www.nfsu.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "c32a250774c9ec32ce4b4dbded2f2e626c3cd764115e942ee50b411ff828dab3",
   "links": {
@@ -18378,6 +18429,7 @@
   "via": "direct"
  },
  "https://www.nicmar.ac.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "2635ae5b7a76d3218d5e4d32034e122d38d25b80bbd94405aa03237c69c8b9b0",
   "links": {
@@ -18454,6 +18506,7 @@
   "via": "direct"
  },
  "https://www.niituniversity.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
@@ -18700,6 +18753,7 @@
   "via": "direct"
  },
  "https://www.nmims.edu/": {
+  "down_open": false,
   "fails": 0,
   "hash": "9ee37b8ff2d8774125c072c71c84110890f711bcf62365d9e341bdd95cbecdbb",
   "links": {
@@ -18839,6 +18893,7 @@
   "via": "direct"
  },
  "https://www.set-test.org/": {
+  "down_open": false,
   "fails": 0,
   "hash": "4dda997d4df9d511e6999ddc5b0b24eff7047d38368a036ebabab1904bf5dc74",
   "links": {
@@ -19418,6 +19473,7 @@
   "via": "direct"
  },
  "https://www.tapmi.edu.in/": {
+  "down_open": false,
   "fails": 0,
   "hash": "e78e8b397a8f013138e9141db2961a22df7b404816d0f0c95f3eab8710f53652",
   "links": {
