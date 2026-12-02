@@ -15562,7 +15562,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-01T23:45:50.885836+00:00",
   "down_open": false,
-  "fails": 5,
+  "fails": 6,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15620,7 +15620,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 65,
+  "fails": 66,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15650,7 +15650,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
-  "fails": 42,
+  "fails": 43,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15801,7 +15801,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d61250f82e17a9c89ce1cdf4a754587838f8cff0ffd8d5e3e16dc8d74c037195",
+  "hash": "c6b90a8a2dc50dd5305c2d76ac9037728d2c6996121f1c4e2cb5d357839cfd04",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -17712,7 +17712,7 @@
  "https://www.iimshillong.ac.in/ipm/admission-process": {
   "down_open": false,
   "fails": 0,
-  "hash": "f36983dd521573b46b99e721eccb4d00567ff9d3aab1884edef655f85c374b76",
+  "hash": "108cce2501f1512147749863088ccf906cee183704e02e64c11265fafbc02e75",
   "links": {
    "http://lms.iimshillong.ac.in/": "LMS",
    "https://alumni.iimshillong.ac.in/": "Alumni Portal",
@@ -17752,6 +17752,7 @@
    "https://www.iimshillong.ac.in/iim-journal-of-management/": "IIMS Journal of Management Science",
    "https://www.iimshillong.ac.in/iimsfie": "IIMS Foundation for Incubation and Enterprises",
    "https://www.iimshillong.ac.in/ipm/admission-process": "Admission Process",
+   "https://www.iimshillong.ac.in/ipm/batchprofile": "Batch Profile",
    "https://www.iimshillong.ac.in/ipm/enquiry-form": "Enquiry Form",
    "https://www.iimshillong.ac.in/ipm/faq": "FAQ",
    "https://www.iimshillong.ac.in/ipm/finances": "Finances",
@@ -18026,7 +18027,8 @@
    "3ea1b454f6",
    "50eedb3cfb",
    "f384cee901",
-   "0589495ca8"
+   "0589495ca8",
+   "cb9b0ec986"
   ],
   "text": [
    "IPM Admission Process - IIM",
@@ -18108,6 +18110,7 @@
    "TRANSFORMATION",
    "Program Structure",
    "Finances",
+   "Batch Profile",
    "Admission Process",
    "Enquiry Form",
    "FAQ",
