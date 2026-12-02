@@ -13690,7 +13690,7 @@
  "https://mithibai.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "1c857679f1b203fa36599f5c991fb5bd07112e349c94c22d7446c21142f7ee52",
+  "hash": "2b09ad45bc8bc05f13b73a094fb22608e0843a092e02b611769d8b81c5ccc6c3",
   "links": {
    "http://www.mithibai.ac.in/naac/Website/Degree%20College_Prospectus_2023-24.pdf": "Prospectus",
    "https://mithibai.ac.in/academic-calendar/": "Academic Calendar",
@@ -13887,7 +13887,8 @@
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Time-Table-of-Regular-Practical-Examination-Bachelor-of-Arts-Sem-VII-November-2026.pdf": "Time Table of Regular Practical Examination Bachelor of Arts Sem – VII November, 2026.",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Time-Table-of-Regular-Practical-Examination-Bachelor-of-Science-Sem-VII-Oct-Nov-Dec-2026.pdf": "Time Table of Regular Practical Examination Bachelor of Science Sem – VII Oct, Nov, Dec, 2026",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Time-Table-of-Regular-Practical-Examination-Master-of-Arts-Sem-I-November-2026.pdf": "Time Table of Regular Practical Examination Master of Arts Sem – I November, 2026.",
-   "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Time-Table-of-Regular-Practical-Examination-Master-of-Science-Sem-I-Oct-Nov-Dec-2026.pdf": "Time Table of Regular Practical Examination Master of Science Sem – I Oct, Nov, Dec, 2026"
+   "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Time-Table-of-Regular-Practical-Examination-Master-of-Science-Sem-I-Oct-Nov-Dec-2026.pdf": "Time Table of Regular Practical Examination Master of Science Sem – I Oct, Nov, Dec, 2026",
+   "https://www.mithibai.ac.in/wp-content/uploads/2026/12/Physical-Education-HSC-Board-Examination-.pdf": "Physical Education HSC Board Examination"
   },
   "name": "Mithibai College",
   "via": "direct"
@@ -15560,7 +15561,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-01T23:45:50.885836+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15618,7 +15619,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 62,
+  "fails": 63,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15648,7 +15649,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
-  "fails": 39,
+  "fails": 40,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15799,7 +15800,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "9684446450901b564676400463101929f14e9a7e5d4a66244af97e9576c631a4",
+  "hash": "6a5ae3f383dd71e265f3cc3d0a83aa471901d12f8b3d13e2ec29708b7f6e2b9b",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
