@@ -2,7 +2,7 @@
  "https://admissions.iimsirmaur.ac.in/": {
   "down_alert_at": "2026-12-02T06:01:23.958750+00:00",
   "down_open": true,
-  "fails": 7,
+  "fails": 8,
   "hash": "6f9634608121a078f1df82b7e74db0ec85cc9986b60c4ca0627302878825bbdc",
   "links": {
    "https://admissions.iimsirmaur.ac.in/": "भारतीय प्रबंधन संस्थान सिरमौर INDIAN INSTITUTE OF MANAGEMENT SIRMAUR",
@@ -13011,7 +13011,7 @@
    "https://krea.edu.in/schools-krea-news/sias/": "SIAS",
    "https://krea.edu.in/schools/doctoral-college/": "Krea Doctoral College",
    "https://krea.edu.in/schools/ifmr-gsb/executive-education-programmes/": "Executive Education Programmes",
-   "https://krea.edu.in/schools/ifmr-gsb/executive-education-programmes/lt-mba-programme/": "L&T MBA",
+   "https://krea.edu.in/schools/ifmr-gsb/executive-education-programmes/lt-mba-programme/": "Explore L&T MBA",
    "https://krea.edu.in/schools/sias/": "School of Interwoven Arts and Sciences (SIAS)",
    "https://krea.edu.in/sias-krea-macquarie/admission-2027/": "Krea-Macquarie 2+2 Dual Degree",
    "https://krea.edu.in/sias/admissions/ba-bsc/honours/how-to-apply/": "BA | BA (Hons) | BSc | BSc (Hons)",
@@ -13893,7 +13893,7 @@
  },
  "https://news.iimu.ac.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "fe69efd5a1a4ba9cb48e1721270953e29e3a9f2225efd14cb9293fdffd06f0cf",
   "links": {
    "https://iimu.ac.in/": "",
@@ -15559,7 +15559,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-01T23:45:50.885836+00:00",
   "down_open": true,
-  "fails": 33,
+  "fails": 34,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15615,7 +15615,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 55,
+  "fails": 56,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15645,7 +15645,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
-  "fails": 32,
+  "fails": 33,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18413,7 +18413,7 @@
  "https://www.nfsu.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c32a250774c9ec32ce4b4dbded2f2e626c3cd764115e942ee50b411ff828dab3",
+  "hash": "4ae3c9f81cbcf631f3103bee51689dd32615186937ba57c8a43ea67c0289de07",
   "links": {
    "https://alumni.nfsu.ac.in/": "Alumni Read More",
    "https://beta.nfsu.ac.in/Uploads/Academic Calender 2022 - 2023.pdf": "Academic Calendar",
@@ -18431,6 +18431,7 @@
    "https://beta.nfsu.ac.in/Uploads/liaison_officer.pdf": "Liaison Officer",
    "https://beta.nfsu.ac.in/Uploads/news/Advertisement%20for%20inviting%20applications%20under%20NOS%202026-27%20(1).pdf": "National Overseas Scholarship Scheme (NOS) for ST candidates for the Selection year 2026-27",
    "https://beta.nfsu.ac.in/Uploads/news/Dual Degree LLM - Admission 26-27.pdf": "Admissions open for Dual Degree Programme \"LL.M. Cyber Crime Law & Digital Forensics\" (AY 2026–27)",
+   "https://beta.nfsu.ac.in/Uploads/news/Public Advisory issued by the UGC regarding verification of the authenticity and recognition status of educational institutions.pdf": "Public Advisory issued by the UGC regarding verification of the authenticity and recognition status of educational institutions - dissemination thereof",
    "https://beta.nfsu.ac.in/Uploads/news/Public Advisory_UGC.pdf": "UGC Public Advisory",
    "https://beta.nfsu.ac.in/Uploads/news/Public%20Advisory_UGC.pdf": "UGC Public Advisory",
    "https://beta.nfsu.ac.in/data/pdfs/NON_CSAS_Portal/Admission%20AY%202027-28%20Law.pdf": "Admission Announcements for School of Law, Foensic Justice and Policy Studies (AY 2027-28)",
