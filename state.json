@@ -857,7 +857,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "6980e99e095234934a4abbc2c69429c57a23fd90683d1374beef58e7f35c30dd",
+  "hash": "ff4d5aae70753c1b648d3b918828d27e0b40422b8f6b18f8043b9a0bc27e3a8a",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -1057,6 +1057,7 @@
    "https://espro.christuniversity.in/Application/": "Apply Online",
    "https://espro.christuniversity.in/Careers/": "Explore Careers CURRENT JOB OPENINGS",
    "https://holistichighered.christuniversity.in/": "Holistic Higher Ed",
+   "https://ibsc.christuniversity.in/": "Institutional Biosafety Committee",
    "https://journals.christuniversity.in/": "Journals",
    "https://kp.christuniversity.in/KnowledgePro/Login.do": "Staff Login",
    "https://kp.christuniversity.in/KnowledgePro/StudentLogin.do": "Student Portal",
@@ -15561,7 +15562,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-01T23:45:50.885836+00:00",
   "down_open": false,
-  "fails": 4,
+  "fails": 5,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15619,7 +15620,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 64,
+  "fails": 65,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15649,7 +15650,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
-  "fails": 41,
+  "fails": 42,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15800,7 +15801,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "9684446450901b564676400463101929f14e9a7e5d4a66244af97e9576c631a4",
+  "hash": "d61250f82e17a9c89ce1cdf4a754587838f8cff0ffd8d5e3e16dc8d74c037195",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
