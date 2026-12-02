@@ -2,7 +2,7 @@
  "https://admissions.iimsirmaur.ac.in/": {
   "down_alert_at": "2026-12-02T06:01:23.958750+00:00",
   "down_open": true,
-  "fails": 4,
+  "fails": 5,
   "hash": "6f9634608121a078f1df82b7e74db0ec85cc9986b60c4ca0627302878825bbdc",
   "links": {
    "https://admissions.iimsirmaur.ac.in/": "भारतीय प्रबंधन संस्थान सिरमौर INDIAN INSTITUTE OF MANAGEMENT SIRMAUR",
@@ -15559,7 +15559,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-01T23:45:50.885836+00:00",
   "down_open": true,
-  "fails": 30,
+  "fails": 31,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15615,7 +15615,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 52,
+  "fails": 53,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15645,7 +15645,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
-  "fails": 29,
+  "fails": 30,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15796,7 +15796,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "2f4c1e47c096274be1381798377fffcf3ece7037e1032d8d7c1fe23ccb15cb65",
+  "hash": "e91bbf9c7d0f711ce4b89b5d33f98fcabc067c82c3cb348eee14b41063c81c1b",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
