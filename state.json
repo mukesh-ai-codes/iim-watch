@@ -857,7 +857,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "ff4d5aae70753c1b648d3b918828d27e0b40422b8f6b18f8043b9a0bc27e3a8a",
+  "hash": "ec5f5b721f98cc8f4c66e41790ff41381a0589f45d9d4da9741f6258767a245a",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -942,6 +942,7 @@
    "https://christuniversity.in/events/37460": "Dec 07 2026 Workshop on Artificial Intelligence in Chemistry 07 Dec - 11 Dec 07:00 PM - 08:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37476": "Dec 02 2026 Beyond Dashboards: AI-Driven Enterprise Analytics 02 Dec - 04 Dec 09:00 AM - 04:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37484": "Dec 01 2026 Generative AI for All - An Engaging Workshop 01 Dec 09:00 AM - 04:30 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37486": "Dec 07 2026 FDP - Workshop on Artificial Intelligence in Chemistry 07 Dec - 11 Dec 07:00 PM - 08:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37487": "Nov 30 2026 Public Viva-Voce Examination - Liya Joseph 30 Nov 09:45 AM - 12:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37489": "Nov 26 2026 Guest Lecture on The better Constitution we almost had, and we still can have 26 Nov 02:30 PM - 04:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37491": "Dec 03 2026 eROSITA Science and Data Analysis Workshop 03 Dec - 04 Dec 09:30 AM - 04:30 PM Bangalore Central Campus",
@@ -950,6 +951,7 @@
    "https://christuniversity.in/events/37494": "Dec 02 2026 Intra Christ Debating Tournament 2026 02 Dec - 03 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37503": "Nov 30 2026 India Gateway Program - Australian Catholic University, Australia 30 Nov - 15 Dec 09:41 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37505": "Dec 01 2026 Book Launch and Author Talk - Grandfathers Moon 01 Dec 04:00 PM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37506": "Dec 06 2026 ULLAS - CELEBRATION OF JOY 06 Dec 06:00 AM - 06:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37508": "Dec 04 2026 Annual Athletic Meet 2026 04 Dec - 05 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37509": "Nov 30 2026 Australian Catholic University, Australia - India Gateway Program 2026 30 Nov - 12 Dec 01:07 PM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37510": "Dec 01 2026 CHORDS OF CHRISTMAS - AN OPEN MIC 01 Dec 03:45 PM - 05:00 PM Bangalore Central Campus",
@@ -15566,7 +15568,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-01T23:45:50.885836+00:00",
   "down_open": false,
-  "fails": 41,
+  "fails": 42,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15624,7 +15626,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 101,
+  "fails": 102,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15654,7 +15656,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
-  "fails": 14,
+  "fails": 15,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15805,7 +15807,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "5e916b5b542340da2735adbeb611e8231dc38a019e165fb2d77756ff36d5ca22",
+  "hash": "e91bbf9c7d0f711ce4b89b5d33f98fcabc067c82c3cb348eee14b41063c81c1b",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
