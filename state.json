@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "ab57adebf3379e3db8b533bde5d8a35e2d1807a6bde43bc73c406ba09e2f4beb",
+  "hash": "1d7e0f500211ef3f67c36f333c7c95aaef51fe5a188932863ec79b9da505c71e",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -15598,7 +15598,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": false,
-  "fails": 7,
+  "fails": 8,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15657,7 +15657,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": false,
-  "fails": 17,
+  "fails": 18,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15772,7 +15772,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-03T14:15:52.391535+00:00",
   "down_open": false,
-  "fails": 13,
+  "fails": 14,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
