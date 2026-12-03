@@ -15584,7 +15584,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": true,
-  "fails": 40,
+  "fails": 41,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15643,7 +15643,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": false,
-  "fails": 3,
+  "fails": 4,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15757,9 +15757,9 @@
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-03T14:15:52.391535+00:00",
-  "down_open": true,
-  "fails": 6,
-  "hash": "5a2c4dee63ff4aabbd3277649e297b97b071bcfae9e5dfb00dbe7b010be92194",
+  "down_open": false,
+  "fails": 0,
+  "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://ug.iimb.ac.in/": "Home",
@@ -15897,7 +15897,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
