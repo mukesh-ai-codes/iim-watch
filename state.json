@@ -8708,8 +8708,9 @@
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "2c1c07d2fe7dfedb788c06712c87dff0886f398294edc47f3eaeed9b801b4fd8",
+  "hash": "d8fdae2224ba289c85c13f9e2afdfe5dfe2fec40f94ed2ccd0e55fd5102d594c",
   "links": {
+   "https://cehub.iimmumbai.ac.in/": "Circular Economy Hub",
    "https://dic.iimmumbai.ac.in/": "AI & Agentic AI for Business Leaders new-notification",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/entrepreneurship-innovation-management": "Post Graduate Program for Executive in Entrepreneurship and Innovation Management (PGPEx-EIM) new-notification",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/mba": "MBA - Wealth Management new-notification",
@@ -9145,7 +9146,8 @@
    "d44ec4c14f",
    "a4d76cb9ce",
    "a5d1fa8441",
-   "a3608b1909"
+   "a3608b1909",
+   "474b1ffb3b"
   ],
   "text": [
    "IIM Mumbai - Programme Overview",
@@ -9205,6 +9207,8 @@
    "Shri Ajit Singhvi Centre for Management Literacy",
    "Digital Trust Lab",
    "Data Science -Analytics related Projects and Facilities",
+   "Circular Economy",
+   "Circular Economy Hub",
    "Programs",
    "Master of Business Administration (MBA)",
    "Program Overview",
@@ -9246,7 +9250,6 @@
    "AEP-DDSCT'24",
    "Digital Twins 2024",
    "Gen-AI SCM 2024",
-   "Circular Economy",
    "RBODA-2023",
    "Digital Supply Chain Twins - 2023",
    "Data-Driven Supply Chain Transformation 2023",
@@ -15581,7 +15584,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": true,
-  "fails": 39,
+  "fails": 40,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15640,7 +15643,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15755,7 +15758,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-03T14:15:52.391535+00:00",
   "down_open": true,
-  "fails": 5,
+  "fails": 6,
   "hash": "5a2c4dee63ff4aabbd3277649e297b97b071bcfae9e5dfb00dbe7b010be92194",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15907,7 +15910,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "7b434ed96eba113fd4a15c3a934ec43263a573902ee1800c0d676960531263ed",
+  "hash": "66fb4fbd5b810020fe45f1d814a31dafc2b2667678fb4f81b511b38f0eb48745",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
