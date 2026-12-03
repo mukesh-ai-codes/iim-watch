@@ -15579,7 +15579,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": true,
-  "fails": 32,
+  "fails": 33,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15905,7 +15905,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "66fb4fbd5b810020fe45f1d814a31dafc2b2667678fb4f81b511b38f0eb48745",
+  "hash": "b7866cefcd28e737cadfe4deb7b5f49fce3f6d90149e806f31b866c5536751ea",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
