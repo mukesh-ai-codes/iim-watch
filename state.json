@@ -9408,7 +9408,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "6f894d23f0dc757641629e3b647ba52f1f4d0b6decf014931e844f5a8a353920",
+  "hash": "3b8cbbaa30b3a02e9e354fd8336e3a15ad773dff7977d5ba33abceb31555da4d",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9418,6 +9418,10 @@
    "https://iimranchi.ac.in/achievement/": "Achievements",
    "https://iimranchi.ac.in/achievement/2026/09/25649/": "Mohan Raina, Mohammad Tahir Khan and Ayush Sharma got selected as National Finalists for V-Guard’s Big Idea 2026",
    "https://iimranchi.ac.in/achievement/2026/09/25701/": "Ashish Malla was named a Major League Hacking (MLH) Top 50 honoree for his contributions to hackathons, hacker empowerment, and student tech communities.",
+   "https://iimranchi.ac.in/achievement/2026/11/27386/": "Ronak Jain, Arnav Bansal and Arnav Jain secured the first runner-up position (National Rank 2) in War of Wits, the HR case competition at XLRI’s Ensemble Valhalla fest.",
+   "https://iimranchi.ac.in/achievement/2026/11/27387/": "Akshad Padmawar, M S Vikram, and Yamini Tumu secured the 3rd position nationally in the Finshots x IIM Lucknow equity research case competition on Ditto.",
+   "https://iimranchi.ac.in/achievement/attribution/ipm-2025-30/": "IPM 2025-30",
+   "https://iimranchi.ac.in/achievement/attribution/ipm-2026-31/": "IPM 2026-31",
    "https://iimranchi.ac.in/achievement/attribution/mba-2025-27/": "MBA 2025-27",
    "https://iimranchi.ac.in/achievement/attribution/mba-ba-2025-27/": "MBA BA 2025-27",
    "https://iimranchi.ac.in/admissions/": "Admissions",
@@ -9544,7 +9548,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "6f894d23f0dc757641629e3b647ba52f1f4d0b6decf014931e844f5a8a353920",
+  "hash": "3b8cbbaa30b3a02e9e354fd8336e3a15ad773dff7977d5ba33abceb31555da4d",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9554,6 +9558,10 @@
    "https://iimranchi.ac.in/achievement/": "Achievements",
    "https://iimranchi.ac.in/achievement/2026/09/25649/": "Mohan Raina, Mohammad Tahir Khan and Ayush Sharma got selected as National Finalists for V-Guard’s Big Idea 2026",
    "https://iimranchi.ac.in/achievement/2026/09/25701/": "Ashish Malla was named a Major League Hacking (MLH) Top 50 honoree for his contributions to hackathons, hacker empowerment, and student tech communities.",
+   "https://iimranchi.ac.in/achievement/2026/11/27386/": "Ronak Jain, Arnav Bansal and Arnav Jain secured the first runner-up position (National Rank 2) in War of Wits, the HR case competition at XLRI’s Ensemble Valhalla fest.",
+   "https://iimranchi.ac.in/achievement/2026/11/27387/": "Akshad Padmawar, M S Vikram, and Yamini Tumu secured the 3rd position nationally in the Finshots x IIM Lucknow equity research case competition on Ditto.",
+   "https://iimranchi.ac.in/achievement/attribution/ipm-2025-30/": "IPM 2025-30",
+   "https://iimranchi.ac.in/achievement/attribution/ipm-2026-31/": "IPM 2026-31",
    "https://iimranchi.ac.in/achievement/attribution/mba-2025-27/": "MBA 2025-27",
    "https://iimranchi.ac.in/achievement/attribution/mba-ba-2025-27/": "MBA BA 2025-27",
    "https://iimranchi.ac.in/admissions/": "Admissions",
@@ -9938,7 +9946,13 @@
    "feffc88e2e",
    "61303e339e",
    "a6b66074ba",
-   "b3c8e61a94"
+   "b3c8e61a94",
+   "7d31da3609",
+   "5157d64e02",
+   "845af1b427",
+   "09feac12ce",
+   "e5f3520688",
+   "3532d2684f"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10074,12 +10088,12 @@
    "Placements",
    "Where potential meets opportunity. Crafting destinies and propelling careers towards an extraordinary future",
    "Achievements",
-   "Mohan Raina, Mohammad Tahir Khan and Ayush Sharma got selected as National Finalists for V-Guard’s Big Idea 2026",
-   "26 September 2026",
-   "MBA 2025-27",
-   "Ashish Malla was named a Major League Hacking (MLH) Top 50 honoree for his contributions to hackathons, hacker empowerment, and student tech communities.",
-   "21 September 2026",
-   "MBA BA 2025-27",
+   "Ronak Jain, Arnav Bansal and Arnav Jain secured the first runner-up position (National Rank 2) in War of Wits, the HR case competition at XLRI’s Ensemble Valhalla fest.",
+   "23 November 2026",
+   "IPM 2026-31",
+   "Akshad Padmawar, M S Vikram, and Yamini Tumu secured the 3rd position nationally in the Finshots x IIM Lucknow equity research case competition on Ditto.",
+   "22 November 2026",
+   "IPM 2025-30",
    "Hardeep Singh Mundi, Deepak Kumar, Jagan Kumar Sur (2026). Literature review of market sentiment: definitions, determinants, outcomes, and key research gaps. Asia-Pacific Journal of Business Administration. Page: 1-24. DOI: https://doi.org/10.1108/APJBA-11-2024-0616",
    "19 September 2026",
    "Books Review",
@@ -15584,7 +15598,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15643,7 +15657,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": false,
-  "fails": 11,
+  "fails": 12,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15758,7 +15772,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-03T14:15:52.391535+00:00",
   "down_open": false,
-  "fails": 7,
+  "fails": 8,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
