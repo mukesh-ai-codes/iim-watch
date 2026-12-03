@@ -8094,8 +8094,8 @@
  },
  "https://iimmumbai.ac.in/admissions/": {
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
-  "down_open": true,
-  "fails": 19,
+  "down_open": false,
+  "fails": 0,
   "hash": "77a1e43490db719af327f5208710f04161d54390ecb05649f9d3d2b7dacb56a9",
   "links": {
    "https://iimmumbai.ac.in/admission-2025/candidate/check-result": "Login",
@@ -8699,9 +8699,9 @@
  },
  "https://iimmumbai.ac.in/ug-programme-overview": {
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
-  "down_open": true,
-  "fails": 19,
-  "hash": "09f1d6e2cccb31e2db9005caa0c10fafcccc277a7914865bdef35dca4882ee46",
+  "down_open": false,
+  "fails": 0,
+  "hash": "ab3dd36e778f08899de4622d3d8a240805a1e615e0a043703f5fb28593bb03b3",
   "links": {
    "https://dic.iimmumbai.ac.in/": "AI & Agentic AI for Business Leaders new-notification",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/entrepreneurship-innovation-management": "Post Graduate Program for Executive in Entrepreneurship and Innovation Management (PGPEx-EIM) new-notification",
@@ -8713,7 +8713,7 @@
    "https://iimmumbai.ac.in": "IIM Mumbai",
    "https://iimmumbai.ac.in/": "",
    "https://iimmumbai.ac.in/:;javascript": "Executive Education Program",
-   "https://iimmumbai.ac.in/InnovateX-Foundation/": "AIC - NITIE Incubation Foundation for Innovation and Entrepreneurship",
+   "https://iimmumbai.ac.in/InnovateX-Foundation/": "IIM Mumbai InnovateX-Foundation",
    "https://iimmumbai.ac.in/about-iim-mumbai": "About IIM Mumbai",
    "https://iimmumbai.ac.in/act-rules-regulations": "Act, Rules Regulations",
    "https://iimmumbai.ac.in/admission-mba-pgpex/storage/pdf/academic_calendar.pdf": "Academic Calendar",
@@ -9136,7 +9136,8 @@
    "eb166005fe",
    "dd1adb5933",
    "d44ec4c14f",
-   "a4d76cb9ce"
+   "a4d76cb9ce",
+   "a5d1fa8441"
   ],
   "text": [
    "IIM Mumbai - Programme Overview",
@@ -9262,7 +9263,7 @@
    "Centre for Policy and Governance (CPG)",
    "Centre for Environment Studies",
    "Centre for Innovation, Incubation and Entrepreneurship",
-   "AIC - NITIE Incubation Foundation for Innovation and Entrepreneurship",
+   "IIM Mumbai InnovateX-Foundation",
    "PLACEMENTS",
    "STUDENT ACTIVITY",
    "COMMMITTEES",
@@ -15570,7 +15571,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-01T23:45:50.885836+00:00",
   "down_open": false,
-  "fails": 82,
+  "fails": 83,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15628,7 +15629,7 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "fails": 142,
+  "fails": 143,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15658,7 +15659,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
-  "fails": 55,
+  "fails": 56,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16121,7 +16122,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "99b3dccaae64dc50450bb3ecd05024deb29196babb345b2ff8eae95708320f3a",
+  "hash": "3d0ebee775a2d3767ed194a589b6420951840a3dbbff63b9e5cc6049b415efde",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16301,6 +16302,7 @@
    "https://www.iimb.ac.in/node/10200": "18 th Jan Centre for Teaching & Learning invites applications for Doctoral Consortium on Teaching 2027 Read More",
    "https://www.iimb.ac.in/node/11002": "3 rd Dec Research & Publications Office to host seminar on ‘Limits to VAT Self-Enforcement: Role of Network Frictions in Compliance’ Read More",
    "https://www.iimb.ac.in/node/12074": "Celebrating Team India’s Ultra Running feat: IIMB hosts panel discussion with 2026 IAU 24H Asia and Oceania champions",
+   "https://www.iimb.ac.in/node/12828": "7 th Dec R&P Office to host seminar on ‘Pricing Disadvantages Faced by Migrant Entrepreneurs: Evidence from South Africa’ held on 07 December Read More",
    "https://www.iimb.ac.in/node/13522": "Carbon Footprint Report",
    "https://www.iimb.ac.in/node/14826": "Journal Article: 'Unpacking the Speed of MNE Internationalization: Theoretical Insights and Future Directions' Prof. Sandeep Yadav",
    "https://www.iimb.ac.in/node/14837": "Journal Article: 'Why Your Change Champions Are Burning Out: CARE Framework for Emotionally Sustainable Change' Prof. Neha Bellamkonda",
