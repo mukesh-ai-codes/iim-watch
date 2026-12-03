@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c8dfae4a38610e5cbc8b3c50b4051c3d8df61b895afdd5553c85a19650505343",
+  "hash": "698bc84ac1a5d8f9e2380dbeaa62153ea948edf160b8afbe26da493fd2728f58",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -959,6 +959,7 @@
    "https://christuniversity.in/events/37510": "Dec 01 2026 CHORDS OF CHRISTMAS - AN OPEN MIC 01 Dec 03:45 PM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37544": "Dec 04 2026 Coral Jubilee - Celebrating 35 Remarkable Years 04 Dec 05:30 PM - 08:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37546": "Dec 04 2026 Inauguration of 17th Annual Athletic Meet 2026 04 Dec 11:45 AM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37547": "Dec 04 2026 Reclaim Constitution - Guest Lecture and Exhibition 04 Dec 09:45 AM - 12:45 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -15576,7 +15577,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": true,
-  "fails": 28,
+  "fails": 29,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15635,7 +15636,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": true,
-  "fails": 19,
+  "fails": 20,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15749,7 +15750,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
-  "fails": 85,
+  "fails": 86,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15900,7 +15901,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "b7866cefcd28e737cadfe4deb7b5f49fce3f6d90149e806f31b866c5536751ea",
+  "hash": "d2693d54f31d015c7d8754998fc80192824bcd4b95badc4e018fcbc05793fbe0",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
