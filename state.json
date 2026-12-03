@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "ec5f5b721f98cc8f4c66e41790ff41381a0589f45d9d4da9741f6258767a245a",
+  "hash": "406e92cc5ff53f1c86f9b8785baf5e4e3ca9b44f0b0f2b4723a1cf27dbe5389b",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -957,6 +957,7 @@
    "https://christuniversity.in/events/37508": "Dec 04 2026 Annual Athletic Meet 2026 04 Dec - 05 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37509": "Nov 30 2026 Australian Catholic University, Australia - India Gateway Program 2026 30 Nov - 12 Dec 01:07 PM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37510": "Dec 01 2026 CHORDS OF CHRISTMAS - AN OPEN MIC 01 Dec 03:45 PM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37544": "Dec 04 2026 Coral Jubilee - Celebrating 35 Remarkable Years 04 Dec 05:30 PM - 08:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -15573,7 +15574,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": true,
-  "fails": 23,
+  "fails": 24,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15632,7 +15633,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": true,
-  "fails": 14,
+  "fails": 15,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15746,7 +15747,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
-  "fails": 80,
+  "fails": 81,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15897,11 +15898,11 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "5e916b5b542340da2735adbeb611e8231dc38a019e165fb2d77756ff36d5ca22",
+  "hash": "0d1a09a9f0875594e362ebd64bf3bc1a1a5036b9611f1ef306109218e0fcc4a3",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
-   "https://alliance.edu.in/about-us/": "Learn More About AU",
+   "https://alliance.edu.in/about-us/": "Learn About Alliance University",
    "https://alliance.edu.in/about-us/who-we-are/": "The University",
    "https://alliance.edu.in/admissions": "Admissions",
    "https://alliance.edu.in/admissions/": "More Details",
