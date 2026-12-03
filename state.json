@@ -8708,7 +8708,7 @@
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "ab3dd36e778f08899de4622d3d8a240805a1e615e0a043703f5fb28593bb03b3",
+  "hash": "2c1c07d2fe7dfedb788c06712c87dff0886f398294edc47f3eaeed9b801b4fd8",
   "links": {
    "https://dic.iimmumbai.ac.in/": "AI & Agentic AI for Business Leaders new-notification",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/entrepreneurship-innovation-management": "Post Graduate Program for Executive in Entrepreneurship and Innovation Management (PGPEx-EIM) new-notification",
@@ -9144,7 +9144,8 @@
    "dd1adb5933",
    "d44ec4c14f",
    "a4d76cb9ce",
-   "a5d1fa8441"
+   "a5d1fa8441",
+   "a3608b1909"
   ],
   "text": [
    "IIM Mumbai - Programme Overview",
@@ -9245,6 +9246,7 @@
    "AEP-DDSCT'24",
    "Digital Twins 2024",
    "Gen-AI SCM 2024",
+   "Circular Economy",
    "RBODA-2023",
    "Digital Supply Chain Twins - 2023",
    "Data-Driven Supply Chain Transformation 2023",
@@ -15579,7 +15581,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": true,
-  "fails": 38,
+  "fails": 39,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15638,7 +15640,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15753,7 +15755,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-03T14:15:52.391535+00:00",
   "down_open": true,
-  "fails": 4,
+  "fails": 5,
   "hash": "5a2c4dee63ff4aabbd3277649e297b97b071bcfae9e5dfb00dbe7b010be92194",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
