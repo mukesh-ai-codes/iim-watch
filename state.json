@@ -15573,7 +15573,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": true,
-  "fails": 10,
+  "fails": 11,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15631,7 +15631,7 @@
  },
  "https://ug.iimb.ac.in/faq/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15745,7 +15745,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
-  "fails": 67,
+  "fails": 68,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16211,7 +16211,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "b23ca913d8e07018c2763151795601389fc6ba4ecdc46e9d24416998e5ce39ea",
+  "hash": "70172cc9e47bb6bf62cd2307f82fb8b916145b63798c2c7f5a5ae842063005be",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16605,7 +16605,7 @@
  "https://www.iimk.ac.in/admission_announcements": {
   "down_open": false,
   "fails": 0,
-  "hash": "6f7e97bc028738de448efe5d4da8ed8e717898f894facba2c50e040a742bbda6",
+  "hash": "c14bd701a1b396a6c841af29fa662791d1078ea6a5257881d15ba34af5629b9d",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
    "https://aims.iimk.ac.in/Login/Student": "Stage 03: Offer / Waitlist Status",
@@ -16626,7 +16626,7 @@
    "https://iimk.ac.in/academic-area/Marketing-Management": "Marketing Management",
    "https://iimk.ac.in/academic-area/Organizational-Behaviour-and-Human-Resources-Area": "Organizational Behavior and Human Resource Management",
    "https://iimk.ac.in/academic-area/Strategic-Management": "Strategic Management",
-   "https://iimk.ac.in/academic-programmes/BMS/bms-overview": "Registration open for IIMK BMS AT 2025",
+   "https://iimk.ac.in/academic-programmes/BMS/bms-overview": "Bachelor of Management Studies (BMS)",
    "https://iimk.ac.in/academic-programmes/EPGP-KOCHI": "Executive Post Graduate Programme ( Kochi Campus )",
    "https://iimk.ac.in/academic-programmes/Executive": "MBA for Working Executives (IL - Kozhikode)",
    "https://iimk.ac.in/academic-programmes/Faculty-Development-Programme-(FDP)": "Faculty Development Programme (FDP)",
@@ -16679,6 +16679,7 @@
    "https://www.iimk.ac.in/RTI": "Right To Information (RTI)",
    "https://www.iimk.ac.in/academic-areas": "Academic Areas",
    "https://www.iimk.ac.in/academic-programmes": "Programmes",
+   "https://www.iimk.ac.in/academic-programmes/DP/dp-admission": "Doctoral Programme in Management (DPM) 2027-28 Full Time",
    "https://www.iimk.ac.in/accreditation-and-ranking": "Accreditation & Ranking",
    "https://www.iimk.ac.in/achievements": "Achievements",
    "https://www.iimk.ac.in/alumni": "Alumni",
@@ -16979,7 +16980,10 @@
    "5a6cb58efd",
    "97738411d6",
    "1ec0b00d7e",
-   "caebf822e2"
+   "caebf822e2",
+   "f4354feb30",
+   "e44436cbfb",
+   "2885d95ab2"
   ],
   "text": [
    "Indian Institute of Management Kozhikode - IIMK",
@@ -17155,12 +17159,10 @@
    "OLIC Portal",
    "Admission Announcements",
    "Home",
+   "Doctoral Programme in Management (DPM)",
+   "Doctoral Programme in Management (DPM) 2027-28 Full Time",
    "Executive Post Graduate Programme-Interactive Learning",
-   "Registration open for IIMK BMS AT 2025",
-   "Post Graduate Programme in Finance (PGP-Finance )",
-   "Stage 03: Offer / Waitlist Status",
-   "Stage 02 Score & PI Status",
-   "Post Graduate Programme in Liberal Studies & Management (PGP-LSM )",
+   "Registration open for IIMK BMS AT 2026",
    "Indian Institute of Management Kozhikode",
    "IIMK Campus P. O, Kozhikode, Kerala, India,",
    "PIN - 673 570",
