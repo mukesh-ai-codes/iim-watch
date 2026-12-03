@@ -13910,7 +13910,7 @@
  "https://news.iimu.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "fe69efd5a1a4ba9cb48e1721270953e29e3a9f2225efd14cb9293fdffd06f0cf",
+  "hash": "1ae679ece9c23115aad9603610ede1f1697e6e4e20075401df0a6cc262998276",
   "links": {
    "https://iimu.ac.in/": "",
    "https://news.iimu.ac.in/": "IIMU News",
@@ -14150,6 +14150,7 @@
    "https://news.iimu.ac.in/prof-saurabh-guptas-co-authored-research-paper-june-05/": "Prof. Saurabh Gupta’s Research Paper titled “Agri-tech startups in India: Knowledge recombination under resource constraints” has been accepted for publication in the academic journal Journal of Rural",
    "https://news.iimu.ac.in/prof-saurabh-guptas-research-paper-has-been-recognised-as-a-top-cited-article-in-the-academic-journal-journal-of-international-development/": "Prof. Saurabh Gupta’s research paper has been recognised as a Top Cited Article in the academic journal, Journal of International Development.",
    "https://news.iimu.ac.in/prof-ujjwal-das-publishes-research-on-personalized-treatment-methods-in-japanese-journal-of-statistics-and-data-science/": "Prof. Ujjwal Das Publishes Research on Personalized Treatment Methods in Japanese Journal of Statistics and Data Science",
+   "https://news.iimu.ac.in/prof-ujjwal-dass-research-paper-dec-2026/": "Prof. Ujjwal Das’s Research Paper titled “Object detection in videos using hybrid deep gaussian mixture ensembles” has been accepted for publication in the academic journal Scientific Reports",
    "https://news.iimu.ac.in/prof-vijayta-doshis-research-explores-gendered-classed-realities-of-women-entrepreneurs-in-india/": "Prof. Vijayta Doshi’s Research Explores Gendered-Classed Realities of Women Entrepreneurs in India",
    "https://news.iimu.ac.in/prof-vijayta-doshis-research-paper-caste-at-work/": "Prof. Vijayta Doshi’s Research Paper titled “Caste at Work”: Caste Work and Reflexivity to Maintain and Resist Caste in Organizations, has been accepted for publication in the academic journal Busines",
    "https://news.iimu.ac.in/prof-vijayta-doshis-research-paper-titled-precarious-work-a-critical-review-and-a-proposal-for-future-research-has-been-accepted-for-publication-in-the-academic-journal-human-relations/": "Prof. Vijayta Doshi’s critical review of precarious work takes the spotlight with its acceptance in the renowned journal Human Relations.",
@@ -15578,7 +15579,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": true,
-  "fails": 31,
+  "fails": 32,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15904,7 +15905,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "b7866cefcd28e737cadfe4deb7b5f49fce3f6d90149e806f31b866c5536751ea",
+  "hash": "66fb4fbd5b810020fe45f1d814a31dafc2b2667678fb4f81b511b38f0eb48745",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16219,7 +16220,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "70172cc9e47bb6bf62cd2307f82fb8b916145b63798c2c7f5a5ae842063005be",
+  "hash": "acc433fd2967fb7c1a5915d57eee2600e589d8548696a227ee2b9b253856bd94",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16409,6 +16410,7 @@
    "https://www.iimb.ac.in/node/6609": "5 th Dec Centre for Software & IT Management jointly with IEEE CEDA Bangalore Chapter to host Semiconductor Conclave 2026 on 5th December Read More",
    "https://www.iimb.ac.in/node/7073": "26 th Nov CSITM to host 'Follow the Money' on Financial and Digital Fraud on 26 November Read More",
    "https://www.iimb.ac.in/node/7313": "IIMB hosts imaginATe showcase featuring ten ventures led by entrepreneurs with disabilities",
+   "https://www.iimb.ac.in/node/7315": "Office of Diversity & Inclusion at IIM Bangalore releases a song on International Day of Persons with Disabilities",
    "https://www.iimb.ac.in/node/7337": "30 th Nov Research & Publications Office to host seminar on ‘Economic Benchmarks, Material Disadvantage and Redistributive Preferences’ on 30 November Read More",
    "https://www.iimb.ac.in/node/757": "11 th Mar CSITM to host first Doctoral Consortium under InCIS 2027 on 11th March Read More",
    "https://www.iimb.ac.in/node/762": "12 th Dec IIM Bangalore to host AIB South Asia Chapter & AIB Sustainability Shared Interest Group paper development workshop Read More",
