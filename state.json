@@ -15573,7 +15573,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": true,
-  "fails": 9,
+  "fails": 10,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15631,7 +15631,7 @@
  },
  "https://ug.iimb.ac.in/faq/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15745,7 +15745,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
-  "fails": 66,
+  "fails": 67,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15896,7 +15896,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "5e916b5b542340da2735adbeb611e8231dc38a019e165fb2d77756ff36d5ca22",
+  "hash": "e91bbf9c7d0f711ce4b89b5d33f98fcabc067c82c3cb348eee14b41063c81c1b",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16087,7 +16087,7 @@
  "https://www.iift.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "3479849981d168c4e7ed3f8fb32e9a4ba524b7122f1efc2fcfa858175dd98784",
+  "hash": "08b8cfe74bbcfdc8b78253c52cf4e10f7f2bc90affdcb181592dc116ec1622b3",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
    "https://cc.iift.ac.in/library/index.asp": "Library Resources",
@@ -16196,6 +16196,7 @@
    "https://www.iift.ac.in/uploads/manage-files/2026/11/certificate-programme-brochuer.pdf": "Brochure",
    "https://www.iift.ac.in/uploads/manage-files/2026/11/pgdmib.pdf": "Brochure",
    "https://www.iift.ac.in/uploads/manage-files/2026/12/ocpeim-batch-9.pdf": "Brochure",
+   "https://www.iift.ac.in/uploads/manage-files/2026/12/pgdm-ib-hrm-entrance-paper.pdf": "Sample Question Paper",
    "https://www.iift.ac.in/uploads/manage-files/2026/12/selection_criteria_mba_2027-29-final.pdf": "Selection Criteria for Full Time MBA(IB) and MBA(BA) 2027-29 Programmes",
    "https://www.iift.ac.in/vice-chancellors-message": "Vice Chancellor's Message",
    "https://www.iift.ac.in/vision-mission": "Vision & Mission",
