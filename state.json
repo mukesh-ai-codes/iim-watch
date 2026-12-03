@@ -15578,7 +15578,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": true,
-  "fails": 30,
+  "fails": 31,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15638,7 +15638,7 @@
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
+  "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -15702,7 +15702,8 @@
    "cfb45752e8",
    "4c4a2e80cc",
    "8fa1a2dcf5",
-   "a55a275aa6"
+   "a55a275aa6",
+   "c4bb2fc4d7"
   ],
   "text": [
    "Skip to content",
@@ -15738,7 +15739,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/faq/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -15752,7 +15753,7 @@
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
+  "hash": "5a2c4dee63ff4aabbd3277649e297b97b071bcfae9e5dfb00dbe7b010be92194",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://ug.iimb.ac.in/": "Home",
@@ -15838,7 +15839,8 @@
    "cfb45752e8",
    "4c4a2e80cc",
    "8fa1a2dcf5",
-   "a55a275aa6"
+   "a55a275aa6",
+   "f0ccc2cc52"
   ],
   "text": [
    "Skip to content",
@@ -15889,7 +15891,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16217,7 +16219,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c5ee6d1faba844e62b4de03a78eab1fed4ccc7e0372ed759dd0e4189243f8037",
+  "hash": "70172cc9e47bb6bf62cd2307f82fb8b916145b63798c2c7f5a5ae842063005be",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -18531,12 +18533,13 @@
  "https://www.nfsu.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "e925c879a71f402e134768246334134bd19ab2412e780b690c95e65e7e0d866a",
+  "hash": "c695e552f223162f47d868c95510ba7b5517b7179ba9f914ff4aec5acf664798",
   "links": {
    "https://alumni.nfsu.ac.in/": "Alumni Read More",
    "https://beta.nfsu.ac.in/Uploads/Academic Calender 2022 - 2023.pdf": "Academic Calendar",
    "https://beta.nfsu.ac.in/Uploads/Consultancy_Work.pdf": "Consultancy",
    "https://beta.nfsu.ac.in/Uploads/Department/event/Brochure CEC2026.pdf": "Brochure CEC2026.pdf",
+   "https://beta.nfsu.ac.in/Uploads/Department/event/ICFR-Flyer_re.jpeg": "ICFR-Flyer_re.jpeg",
    "https://beta.nfsu.ac.in/Uploads/Department/event/NFSU_Nagpur_Conference_EFFSC_2027_Jan19-20.pdf": "NFSU_Nagpur_Conference_EFFSC_2027_Jan19-20.pdf",
    "https://beta.nfsu.ac.in/Uploads/Gazette Notification First Statutes of NFSU.pdf": "Statutes",
    "https://beta.nfsu.ac.in/Uploads/Guidelines_for_PM_Vidyalaxmi_Scheme.pdf": "PM Vidyalaxmi Scheme",
