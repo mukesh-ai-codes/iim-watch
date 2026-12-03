@@ -15573,7 +15573,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": true,
-  "fails": 16,
+  "fails": 17,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15632,7 +15632,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": true,
-  "fails": 7,
+  "fails": 8,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15746,7 +15746,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-01T22:15:59.729556+00:00",
   "down_open": false,
-  "fails": 73,
+  "fails": 74,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16212,7 +16212,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "70172cc9e47bb6bf62cd2307f82fb8b916145b63798c2c7f5a5ae842063005be",
+  "hash": "b23ca913d8e07018c2763151795601389fc6ba4ecdc46e9d24416998e5ce39ea",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16465,7 +16465,7 @@
  "https://www.iimj.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "64feef2b04580febf98a35df3a88939340ec28ec447ad2925cd52920d8db430b",
+  "hash": "81d6d7c4b7c9aa71dcfb3a8f841bf4be96137b5d3563acf9cdec1830e110ae5a",
   "links": {
    "https://edegrees.iimj.ac.in/executive-mba/?utm_content=iimj-embapartner_referralprograms_list": "View More",
    "https://edegrees.iimj.ac.in/online-bba/?utm_content=iimj-ebbapartner_referralprograms_list": "View More",
