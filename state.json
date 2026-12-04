@@ -2479,8 +2479,9 @@
   "via": "direct"
  },
  "https://iimbg.ac.in/programs/ipm": {
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2026-12-04T13:15:50.581906+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "bb7c700ce2fd69aba9cb58539421019a3aed785863499b347b41c6f42843df35",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -12745,7 +12746,7 @@
  "https://krea.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "f5f569464e5d8fe9eff74d9de1dc8947ec0c8556fad6fc0e86ee92fea6d3e9c4",
+  "hash": "87bf1852ba06bf5c8b9d2810b7cf642092f5b03aac6849f39060bac0e181a44e",
   "links": {
    "https://ifmrgsbadmissions.krea.edu.in/ifmr-bba-programme-applynow": "BBA | BBA (Hons) | Integrated MBA",
    "https://ifmrgsbadmissions.krea.edu.in/ifmr-mba-programme-applynow": "MBA",
@@ -12795,6 +12796,7 @@
    "https://krea.edu.in/schools/ifmr-gsb/executive-education-programmes/": "Executive Education Programmes",
    "https://krea.edu.in/schools/ifmr-gsb/executive-education-programmes/lt-mba-programme/": "Explore L&T MBA",
    "https://krea.edu.in/schools/sias/": "School of Interwoven Arts and Sciences (SIAS)",
+   "https://krea.edu.in/search.html": "search.html",
    "https://krea.edu.in/sias-krea-macquarie/admission-2027/": "Krea-Macquarie 2+2 Dual Degree",
    "https://krea.edu.in/sias/admissions/ba-bsc/honours/how-to-apply/": "BA | BA (Hons) | BSc | BSc (Hons)",
    "https://krea.edu.in/sias/admissions/phd/eligibility/": "SIAS PhD",
@@ -12826,11 +12828,15 @@
    "https://krea.edu.in/spotlight/dr-aritra-guptas-article-in-the-european-physical-journal-c/": "November 13, 2026 SIAS Dr Aritra Gupta’s article in The European Physical Journal C Dr Aritra Gupta, Assistant Professor, Physics, SIAS, has published an article titled Dark matter capture in supernov",
    "https://krea.edu.in/spotlight/dr-brijesh-kumar-mishra-co-authors-paper-published-in-chempluschem/": "November 27, 2026 SIAS Dr Brijesh Kumar Mishra co-authors paper published in ChemPlusChem Dr Brijesh Kumar Mishra, Associate Professor, Chemistry, SIAS, has co-authored a research paper titled The Nat",
    "https://krea.edu.in/spotlight/dr-chirag-dharas-article-in-down-to-earth/": "November 17, 2026 SIAS Dr Chirag Dhara’s article in Down to Earth An article by Dr Chirag Dhara, Associate Professor, Environmental Studies, SIAS, co-authored with Shrutee Jalan, Research Scholar at I",
+   "https://krea.edu.in/spotlight/dr-debajit-maiti-delivers-an-invited-talk-at-icgsc-2026/": "December 4, 2026 SIAS Dr Debajit Maiti delivers an invited talk at ICGSC 2026 Dr Debajit Maiti, Assistant Professor, Chemistry, School of Interwoven Arts and Sciences (SIAS) attended and delivered an ",
+   "https://krea.edu.in/spotlight/dr-debankur-saha-presents-his-research-paper-at-the-11th-pan-iim-world-management-conference-2026/": "December 4, 2026 IFMR GSB Dr Debankur Saha presents his research paper at the 11th PAN-IIM World Management Conference 2026 Dr Debankur Saha, Assistant Professor, Marketing, IFMR GSB presented his res",
    "https://krea.edu.in/spotlight/dr-krishna-kumar-balaramans-chapter-in-uttarakhand-at-25-a-himalayan-state-with-infinite-possibilities/": "November 17, 2026 IFMR GSB Dr Krishna Kumar Balaraman’s chapter in Uttarakhand at 25: A Himalayan State with Infinite Possibilities Dr Krishna Kumar Balaraman, Associate Professor, Strategic Managemen",
+   "https://krea.edu.in/spotlight/dr-rakesh-sengupta-and-student-purvikalyani-prasannah-co-author-a-computational-neuroscience-preprint/": "December 4, 2026 SIAS Dr Rakesh Sengupta and student Purvikalyani Prasannah co-author a computational neuroscience preprint Dr Rakesh Sengupta, Assistant Professor, Psychology, SIAS, and Purvikalyani ",
    "https://krea.edu.in/spotlight/dr-srajana-kaikinis-session-for-lecture-on-the-rocks/": "November 17, 2026 SIAS Dr Srajana Kaikini’s session for Lecture on the Rocks Dr Srajana Kaikini, Assistant Professor, Philosophy, SIAS gave a lecture titled ‘Things Come Apart: A Philosophical Excursi",
    "https://krea.edu.in/spotlight/dr-suresh-g-presents-a-working-paper-at-energy-summit-2026-iit-madras/": "November 27, 2026 IFMR GSB Dr Suresh G presents a working paper at Energy Summit 2026, IIT-Madras Dr Suresh G, Assistant Professor, Economics, IFMR GSB, presented a working paper titled ‘Rooftop Solar",
    "https://krea.edu.in/spotlight/ifmr-gsb-mba-team-shortlisted-for-cfa-institute-equity-research-challenge-zonal-finals-2026-27/": "November 12, 2026 IFMR GSB IFMR GSB MBA Team Shortlisted for CFA Institute Equity Research Challenge Zonal Finals 2026–27 aurav Patil, Mahir Mehta, Mohammed Saqlein, Pruthvirajsinh Gadhavi and Sparsh ",
    "https://krea.edu.in/spotlight/neural-signalling-labs-developed-by-dr-rakesh-sengupta-now-a-pedagogical-preprint-and-open-educational-resource/": "November 20, 2026 SIAS ‘Neural Signalling Labs’ developed by Dr Rakesh Sengupta now a pedagogical preprint and open educational resource Dr Rakesh Sengupta, Assistant Professor, Psychology, has develo",
+   "https://krea.edu.in/spotlight/professor-praveen-bhagawan-presents-at-paper-at-iit-bombay/": "December 4, 2026 IFMR GSB Professor Praveen Bhagawan presents a paper at IIT Bombay Professor Praveen Bhagawan M, Professor, Finance, Accounting, and Quantitative Finance, IFMR Graduate School of Busi",
    "https://krea.edu.in/spotlight/sias-faculty-and-alum-co-author-an-article-in-forest-policy-and-economics-journal/": "November 13, 2026 SIAS SIAS Faculty and Alum co-author an article in Forest Policy and Economics journal Dr Bharath Sundaram, Associate Professor, Environmental Studies, SIAS, and Dhriti Hariharan and",
    "https://krea.edu.in/spotlight/sias-phd-scholar-co-authors-paper-published-in-cambridge-journal-of-economics/": "November 3, 2026 SIAS SIAS PhD Scholar Co-authors Paper Published in Cambridge Journal of Economics Pranav Vinod, SIAS PhD Scholar in Sociology and Social Anthropology, co-authored a paper titled Prof",
    "https://krea.edu.in/spotlight/sias-phd-scholar-presents-paper-at-international-symposium-on-intersectionality-and-social-justice/": "November 6, 2026 SIAS SIAS PhD Scholar Presents Paper at International Symposium on Intersectionality and Social Justice Aravind R, PhD Scholar, Sociology and Social Anthropology, SIAS, presented his ",
@@ -15349,7 +15355,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": false,
-  "fails": 42,
+  "fails": 43,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15409,7 +15415,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": false,
-  "fails": 60,
+  "fails": 61,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15524,7 +15530,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-03T14:15:52.391535+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
