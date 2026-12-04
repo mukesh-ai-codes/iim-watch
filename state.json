@@ -15608,7 +15608,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": false,
-  "fails": 27,
+  "fails": 28,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15668,7 +15668,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": false,
-  "fails": 45,
+  "fails": 46,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15783,7 +15783,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-03T14:15:52.391535+00:00",
   "down_open": false,
-  "fails": 73,
+  "fails": 74,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15935,7 +15935,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "57dc00c48fff3275d652ddb18c423fe2a057730b21c4b2ef6d004055ace0cf64",
+  "hash": "06e532d917edea0ccc95eac27b1a5acf16daeb4de0747f391f138b3f8ffc729f",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -19015,7 +19015,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "7084f592a5c290b4b04915bb9781dad7b3412f0c51ef5a35f8236d3a73a74328",
+  "hash": "1ea2b402991c8a736cee3b1cbf470d378d531d09501ed24d601f85a5e5cd4d7b",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Sanand, Ahmedabad",
