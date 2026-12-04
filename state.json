@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "1d7e0f500211ef3f67c36f333c7c95aaef51fe5a188932863ec79b9da505c71e",
+  "hash": "f28289cfeacc837bfdf940104f156c64df5b07deac41b8215bc38f44db6d168a",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -961,6 +961,7 @@
    "https://christuniversity.in/events/37546": "Dec 04 2026 Inauguration of 17th Annual Athletic Meet 2026 04 Dec 11:45 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37547": "Dec 04 2026 Reclaim Constitution - Guest Lecture and Exhibition 04 Dec 09:45 AM - 12:45 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37548": "Dec 04 2026 BENGALURU JATRE 2026 - Celebrating the Spirit of Our City 04 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37556": "Dec 04 2026 Inauguration of the Placement Strategy and Resource Centre 04 Dec 02:45 PM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -15598,7 +15599,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": false,
-  "fails": 7,
+  "fails": 8,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15658,7 +15659,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": false,
-  "fails": 25,
+  "fails": 26,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15773,7 +15774,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-03T14:15:52.391535+00:00",
   "down_open": false,
-  "fails": 53,
+  "fails": 54,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
