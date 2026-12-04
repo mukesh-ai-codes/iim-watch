@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "f28289cfeacc837bfdf940104f156c64df5b07deac41b8215bc38f44db6d168a",
+  "hash": "b819955d24affe708df59cc8fbe9f74ebb4ddf3bd629c97e458c19a13c5c21dc",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -13730,7 +13730,7 @@
  "https://mithibai.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "2b09ad45bc8bc05f13b73a094fb22608e0843a092e02b611769d8b81c5ccc6c3",
+  "hash": "9470c143c0b6ceb8fce3650fdf0d9cfcc01b374e9ed8f91fa61589194c624c2b",
   "links": {
    "http://www.mithibai.ac.in/naac/Website/Degree%20College_Prospectus_2023-24.pdf": "Prospectus",
    "https://mithibai.ac.in/academic-calendar/": "Academic Calendar",
@@ -13917,6 +13917,7 @@
    "https://www.mithibai.ac.in/wp-content/uploads/2026/10/scholarship-notice_261003_130220.pdf": "Scholarship notice – SC / ST / OBC / DT / NT / VJNT / SBC for the academic year 2026-2027",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Christmas-Vacation-Trek-to-Raireshwar-–-Kenjalgad-Sahyadri-Mountain-Ranges.pdf": "Christmas Vacation Trek to Raireshwar – Kenjalgad (Sahyadri Mountain Ranges)",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Diwali-Holiday-Notice.pdf": "Holiday Notice for 9th November 2026",
+   "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Honours-PG-Lecture-Comm.pdf": "Notice for the commencement of regular lectures and practicals for Fourth Year Honours Sem-VIII & PG",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Mumbai-Book-Festival-2026-Notice.pdf": "Mumbai Book Festival 2026 Notice",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Mumbai-Book-Festival-Poster.pdf": "Mumbai Book Festival Poster",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Mumbai-Book-Festival.pdf": "Mumbai Book Festival 2026",
@@ -15606,7 +15607,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": false,
-  "fails": 17,
+  "fails": 18,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15666,7 +15667,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": false,
-  "fails": 35,
+  "fails": 36,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15781,7 +15782,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-03T14:15:52.391535+00:00",
   "down_open": false,
-  "fails": 63,
+  "fails": 64,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -19013,7 +19014,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "018b9726b61a4db26577fbb15207829a41d0b3e3023a674ad649811537d728ee",
+  "hash": "15fe37b35456b9c268cbe604f13e262a761e59a795ca39f4a6669eb53cb62fcd",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Sanand, Ahmedabad",
