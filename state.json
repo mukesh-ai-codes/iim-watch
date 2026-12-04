@@ -9409,7 +9409,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "3b8cbbaa30b3a02e9e354fd8336e3a15ad773dff7977d5ba33abceb31555da4d",
+  "hash": "cb8a2ed836f33218b71eded7fed0291d265fac34a38d41d517aae3403e672ead",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9486,6 +9486,7 @@
    "https://iimranchi.ac.in/media-coverage/2026/11/27295/": "सीसीएल और आईआईएम रांची के बीच ऐतिहासिक एमओयू , 240 अधिकारियों को मिलेगा नेतृत्व बिकास प्रशिक्षण",
    "https://iimranchi.ac.in/media-coverage/2026/11/27296/": "IIM Ranchi Observes Constitution Day with Focus on Constitutional Values & Nation-Building",
    "https://iimranchi.ac.in/media-coverage/2026/11/27297/": "CCL, IIM Ranchi Join Hands to Strengthen Executive Leadership Skills",
+   "https://iimranchi.ac.in/media-coverage/2026/12/27407/": "IIM Ranchi Hosted a Three-Day Management Development Programme on Women-Led Entrepreneurship in Jharkhand",
    "https://iimranchi.ac.in/media/2025/06/Home-Page-Video-1.mp4": "Video 6",
    "https://iimranchi.ac.in/media/2025/06/IIM-Ranchi-Logo-White-1024x714-1.png": "Image 9",
    "https://iimranchi.ac.in/media/2025/11/AMBA-1024x301.webp": "Image 10",
@@ -9549,7 +9550,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "3b8cbbaa30b3a02e9e354fd8336e3a15ad773dff7977d5ba33abceb31555da4d",
+  "hash": "cb8a2ed836f33218b71eded7fed0291d265fac34a38d41d517aae3403e672ead",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9626,6 +9627,7 @@
    "https://iimranchi.ac.in/media-coverage/2026/11/27295/": "सीसीएल और आईआईएम रांची के बीच ऐतिहासिक एमओयू , 240 अधिकारियों को मिलेगा नेतृत्व बिकास प्रशिक्षण",
    "https://iimranchi.ac.in/media-coverage/2026/11/27296/": "IIM Ranchi Observes Constitution Day with Focus on Constitutional Values & Nation-Building",
    "https://iimranchi.ac.in/media-coverage/2026/11/27297/": "CCL, IIM Ranchi Join Hands to Strengthen Executive Leadership Skills",
+   "https://iimranchi.ac.in/media-coverage/2026/12/27407/": "IIM Ranchi Hosted a Three-Day Management Development Programme on Women-Led Entrepreneurship in Jharkhand",
    "https://iimranchi.ac.in/media/2025/06/Home-Page-Video-1.mp4": "Video 6",
    "https://iimranchi.ac.in/media/2025/06/IIM-Ranchi-Logo-White-1024x714-1.png": "Image 9",
    "https://iimranchi.ac.in/media/2025/11/AMBA-1024x301.webp": "Image 10",
@@ -9953,7 +9955,9 @@
    "845af1b427",
    "09feac12ce",
    "e5f3520688",
-   "3532d2684f"
+   "3532d2684f",
+   "dab1860d16",
+   "ffe46a175d"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10132,6 +10136,8 @@
    "Raconteur: Volume 12.3 (Q4 2025)",
    "3 February 2026",
    "Media Coverage",
+   "IIM Ranchi Hosted a Three-Day Management Development Programme on Women-Led Entrepreneurship in Jharkhand",
+   "4 December 2026",
    "CCL, IIM Ranchi Join Hands to Strengthen Executive Leadership Skills",
    "30 November 2026",
    "IIM Ranchi Observes Constitution Day with Focus on Constitutional Values & Nation-Building",
@@ -10139,7 +10145,6 @@
    "आईआईएम रांची में संविधान दिवस पर कार्यक्रम आयोजित",
    "IIM Ranchi Concludes MDP on Project Management and Execution Excellence",
    "25 November 2026",
-   "आईआईएम रांची में पीवीयुएनएल और एनटीपीसी के अधिकारियों के लिए पांच दिवसीय एमडीपी शुरू",
    "भारतीय प्रबन्धन संस्थान राँची",
    "Indian Institute of Management Ranchi",
    "Admissions",
@@ -15599,7 +15604,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": false,
-  "fails": 10,
+  "fails": 11,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15659,7 +15664,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": false,
-  "fails": 28,
+  "fails": 29,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15774,7 +15779,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-03T14:15:52.391535+00:00",
   "down_open": false,
-  "fails": 56,
+  "fails": 57,
   "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15926,7 +15931,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "7ed4d8ab03ab1a965fbd915e3262145c4d83369c75f2cb82065bea5aac1cbe29",
+  "hash": "4feca88b2a34864a9ca835f567e8db0b26256328bfd147c962695f18e3f93eef",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
