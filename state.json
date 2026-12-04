@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "7013c40b439db54bc1d3c1c8632eeeb89f05c03e42a969f1be2a93b74addcc7a",
+  "hash": "b27b9acf686ee2d2b8d710766931cc8450abdd384334626ba61bd1c4de21a895",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -962,6 +962,10 @@
    "https://christuniversity.in/events/37547": "Dec 04 2026 Reclaim Constitution - Guest Lecture and Exhibition 04 Dec 09:45 AM - 12:45 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37548": "Dec 04 2026 BENGALURU JATRE 2026 - Celebrating the Spirit of Our City 04 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37556": "Dec 04 2026 Inauguration of the Placement Strategy and Resource Centre 04 Dec 02:45 PM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37559": "Dec 09 2026 Registrations for MATRIX 2026 - Clash of Clans are now OPEN 09 Dec - 11 Dec 09:00 AM - 04:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37561": "Dec 08 2026 Public Viva-Voce Examination - Anushka 08 Dec 02:00 PM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37562": "Dec 08 2026 Public Viva-Voce Examination - Silpa Joseph 08 Dec 11:00 AM - 01:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37563": "Dec 08 2026 Public Viva-Voce Examination - Tennakoon Mudiyanselage Dinusha Sanjeevani Kumudu Tennakoon 08 Dec 11:30 PM - 02:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37565": "Dec 07 2026 Watson HackLabs 07 Dec - 08 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
@@ -15615,7 +15619,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-04T14:31:14.619463+00:00",
   "down_open": false,
-  "fails": 3,
+  "fails": 4,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15674,7 +15678,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-04T15:15:51.556166+00:00",
   "down_open": true,
-  "fails": 16,
+  "fails": 17,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15789,7 +15793,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-04T16:31:12.649618+00:00",
   "down_open": true,
-  "fails": 11,
+  "fails": 12,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
