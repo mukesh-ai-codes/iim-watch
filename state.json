@@ -15608,7 +15608,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-03T05:45:49.518585+00:00",
   "down_open": false,
-  "fails": 30,
+  "fails": 31,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15668,7 +15668,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-03T08:01:26.616283+00:00",
   "down_open": false,
-  "fails": 48,
+  "fails": 49,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15783,8 +15783,8 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-03T14:15:52.391535+00:00",
   "down_open": false,
-  "fails": 76,
-  "hash": "d01f89d158ddeef7595a1e8800637c46d063e443d4cce26d51ee3cfbf8087158",
+  "fails": 0,
+  "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://ug.iimb.ac.in/": "Home",
@@ -15871,7 +15871,8 @@
    "4c4a2e80cc",
    "8fa1a2dcf5",
    "a55a275aa6",
-   "f0ccc2cc52"
+   "f0ccc2cc52",
+   "1e9f78faad"
   ],
   "text": [
    "Skip to content",
@@ -15891,11 +15892,11 @@
    "Home » **UG Admissions 2027**",
    "## Domestic Admissions",
    "Objections IIMB UG Admissions Test 2026",
+   "UG Admissions Test 2026 scorecard",
    "UG Admissions FAQ's",
-   "UG Admissions Process",
    "Sample Questions",
-   "Mock Test Link- IIMB UG Admissions 2026",
    "Information Session",
+   "UG Admissions Process",
    "**Application Window:****August 17, 2026 -October 17, 2026 (closed)**",
    "**UG Admission Test****November 15, 2026**",
    "**Interview Dates****2 nd and 3 rd Week of January 2027 (Tentative)**",
