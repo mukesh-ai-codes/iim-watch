@@ -14684,7 +14684,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "db71a0748fdf1383a8026e270508d882c19397284ad7999ebad25aa238a37c3a",
+  "hash": "bd341d0e6764a7cd8ecc9269d9c3ec2c038297eae27ce98105028e2970fe15c6",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15561,6 +15561,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261202151527.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261202190130.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261202191413.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261205124428.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -15629,7 +15630,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-04T14:31:14.619463+00:00",
   "down_open": false,
-  "fails": 56,
+  "fails": 57,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15688,7 +15689,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-04T15:15:51.556166+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15803,7 +15804,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-04T16:31:12.649618+00:00",
   "down_open": false,
-  "fails": 3,
+  "fails": 4,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15956,7 +15957,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "9f415891542795cd7e7984dfb48ebda6d3a9a14b78f66b9ba8e182748f868683",
+  "hash": "d2f332afd315c72d0d6aa5f6567e99562ce716bb3ce66c0366a8d3817415eee1",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16271,7 +16272,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "cf50a06610544fb13b1e48e225752497c7c30db3098935a1a86b5f83210e5401",
+  "hash": "70639bffebc7a2b74b02333646cf4630c8506181d0930766e409630c4b6e4d11",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16459,6 +16460,7 @@
    "https://www.iimb.ac.in/node/14841": "Journal Article: 'Different strokes for different folks? Cross-disciplinary syntheses and directions on growth' Prof. Ludvig Levasseur",
    "https://www.iimb.ac.in/node/14845": "Alumni from IIMs, XLRI and ISB come together for sporting extravaganza at IIM Bangalore",
    "https://www.iimb.ac.in/node/14850": "Journal Article: 'Startup multihoming in enterprise software ecosystems: The role of skill breadth and organizational learning' Prof. Vijay Venkataraman",
+   "https://www.iimb.ac.in/node/14852": "9 th Jan IIM Bangalore to host Workshop on Economic Theory on 9-10 January 2027 Read More",
    "https://www.iimb.ac.in/node/6609": "5 th Dec Centre for Software & IT Management jointly with IEEE CEDA Bangalore Chapter to host Semiconductor Conclave 2026 on 5th December Read More",
    "https://www.iimb.ac.in/node/7073": "26 th Nov CSITM to host 'Follow the Money' on Financial and Digital Fraud on 26 November Read More",
    "https://www.iimb.ac.in/node/7313": "IIMB hosts imaginATe showcase featuring ten ventures led by entrepreneurs with disabilities",
