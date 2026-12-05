@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "aa0eeabcf03d4b6fe3c86387926f4441923a25ef122e5de5c93a483f37b006b9",
+  "hash": "5d2173744a451ebe0a85188711c81669f2853c0e6f595e79f969bca0e047dc67",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -969,6 +969,7 @@
    "https://christuniversity.in/events/37565": "Dec 07 2026 Watson HackLabs 07 Dec - 08 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37569": "Dec 08 2026 Session - Nutrition for a healthy life to eat is a necessity, but to eat intelligently is an art 08 Dec 02:00 PM - 04:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37572": "Dec 07 2026 Session on Watson HackLabs: The Ultimate Al Build Challenge 07 Dec - 08 Dec 09:00 AM - 06:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37581": "Dec 07 2026 Prof. Carol D. Ryff – Scholar in Residence (7–18 December 2026) 07 Dec - 18 Dec 09:00 AM - 06:00 AM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -15628,7 +15629,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-04T14:31:14.619463+00:00",
   "down_open": false,
-  "fails": 52,
+  "fails": 53,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15687,7 +15688,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-04T15:15:51.556166+00:00",
   "down_open": false,
-  "fails": 12,
+  "fails": 13,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15802,7 +15803,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-04T16:31:12.649618+00:00",
   "down_open": false,
-  "fails": 30,
+  "fails": 0,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15955,7 +15956,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d2f332afd315c72d0d6aa5f6567e99562ce716bb3ce66c0366a8d3817415eee1",
+  "hash": "9f415891542795cd7e7984dfb48ebda6d3a9a14b78f66b9ba8e182748f868683",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
