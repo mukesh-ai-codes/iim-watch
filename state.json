@@ -9415,7 +9415,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "de62315c4272e847066bfa49af6ac692488ae0b9704975ef3298ce10f286abf9",
+  "hash": "8b282ca531e44d5868db927863c2806b9359e3fa47626aadf7071c371da85c0d",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9458,6 +9458,7 @@
    "https://iimranchi.ac.in/equal-opportunity-cell/": "EOC",
    "https://iimranchi.ac.in/event/15th-convocation/": "",
    "https://iimranchi.ac.in/event/inauguration-of-happiness-corners/": "",
+   "https://iimranchi.ac.in/event/mdoc-case-competition-grand-finale/": "mDoc Case Competition – Grand Finale",
    "https://iimranchi.ac.in/event/space-conclave-2026/": "SC26",
    "https://iimranchi.ac.in/faculty": "Faculty List",
    "https://iimranchi.ac.in/faculty/": "Faculty",
@@ -9542,7 +9543,7 @@
    "https://iimranchi.ac.in/sscv/": "Student Services",
    "https://iimranchi.ac.in/sslp/": "SSLP-Cohort 02",
    "https://iimranchi.ac.in/staff": "Staff",
-   "https://iimranchi.ac.in/startup-conclave-dec2026/": "Startup Conclave 2026",
+   "https://iimranchi.ac.in/startup-conclave-dec2026/": "SC 2026",
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
    "https://iimranchi.ac.in/tender/": "Tender",
    "https://iimranchi.ac.in/tender/2026/11/26589/": "Providing Integrated Services of Catering, Housekeeping, Manpower & Hospitality Management Services at IIM Ranchi",
@@ -9557,7 +9558,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "de62315c4272e847066bfa49af6ac692488ae0b9704975ef3298ce10f286abf9",
+  "hash": "8b282ca531e44d5868db927863c2806b9359e3fa47626aadf7071c371da85c0d",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9600,6 +9601,7 @@
    "https://iimranchi.ac.in/equal-opportunity-cell/": "EOC",
    "https://iimranchi.ac.in/event/15th-convocation/": "",
    "https://iimranchi.ac.in/event/inauguration-of-happiness-corners/": "",
+   "https://iimranchi.ac.in/event/mdoc-case-competition-grand-finale/": "mDoc Case Competition – Grand Finale",
    "https://iimranchi.ac.in/event/space-conclave-2026/": "SC26",
    "https://iimranchi.ac.in/faculty": "Faculty List",
    "https://iimranchi.ac.in/faculty/": "Faculty",
@@ -9684,7 +9686,7 @@
    "https://iimranchi.ac.in/sscv/": "Student Services",
    "https://iimranchi.ac.in/sslp/": "SSLP-Cohort 02",
    "https://iimranchi.ac.in/staff": "Staff",
-   "https://iimranchi.ac.in/startup-conclave-dec2026/": "Startup Conclave 2026",
+   "https://iimranchi.ac.in/startup-conclave-dec2026/": "SC 2026",
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
    "https://iimranchi.ac.in/tender/": "Tender",
    "https://iimranchi.ac.in/tender/2026/11/26589/": "Providing Integrated Services of Catering, Housekeeping, Manpower & Hospitality Management Services at IIM Ranchi",
@@ -9966,7 +9968,10 @@
    "3532d2684f",
    "dab1860d16",
    "ffe46a175d",
-   "3f7914133a"
+   "3f7914133a",
+   "fdd198668f",
+   "87e470ca94",
+   "d41e4f1006"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10063,6 +10068,7 @@
    "3",
    "4",
    "5",
+   "PKPG26",
    "6",
    "7",
    "10",
@@ -10086,12 +10092,12 @@
    "27",
    "28",
    "31",
+   "mDoc Case Competition – Grand Finale",
+   "5 December 2026",
    "SSLP-Cohort 02",
    "6 December 2026",
    "SMF Conference – 2026",
    "10 December 2026",
-   "Startup Conclave 2026",
-   "19 December 2026",
    "Nested in the City of Waterfalls,",
    "our campus inspires transformative",
    "experiences within students",
@@ -15619,7 +15625,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-04T14:31:14.619463+00:00",
   "down_open": false,
-  "fails": 42,
+  "fails": 43,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15678,7 +15684,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-04T15:15:51.556166+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15793,7 +15799,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-04T16:31:12.649618+00:00",
   "down_open": false,
-  "fails": 20,
+  "fails": 21,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
