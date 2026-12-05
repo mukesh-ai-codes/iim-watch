@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "92d36e0253316e0485160c609efee5f8d43c36ab5984adf83b9aafd765b67c0a",
+  "hash": "aa0eeabcf03d4b6fe3c86387926f4441923a25ef122e5de5c93a483f37b006b9",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -968,6 +968,7 @@
    "https://christuniversity.in/events/37563": "Dec 08 2026 Public Viva-Voce Examination - Tennakoon Mudiyanselage Dinusha Sanjeevani Kumudu Tennakoon 08 Dec 11:30 PM - 02:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37565": "Dec 07 2026 Watson HackLabs 07 Dec - 08 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37569": "Dec 08 2026 Session - Nutrition for a healthy life to eat is a necessity, but to eat intelligently is an art 08 Dec 02:00 PM - 04:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37572": "Dec 07 2026 Session on Watson HackLabs: The Ultimate Al Build Challenge 07 Dec - 08 Dec 09:00 AM - 06:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -13748,7 +13749,7 @@
  "https://mithibai.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "293e241c816ab112a8efa0bb20a2f31b0d6b75e6e0531c5c538694e40ff728c2",
+  "hash": "dd82df0c243d18fff817de9d4d00b9bc3854868947e364a47b88ea531d8a1df3",
   "links": {
    "http://www.mithibai.ac.in/naac/Website/Degree%20College_Prospectus_2023-24.pdf": "Prospectus",
    "https://mithibai.ac.in/academic-calendar/": "Academic Calendar",
@@ -13947,6 +13948,7 @@
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Time-Table-of-Regular-Practical-Examination-Bachelor-of-Science-Sem-VII-Oct-Nov-Dec-2026.pdf": "Time Table of Regular Practical Examination Bachelor of Science Sem – VII Oct, Nov, Dec, 2026",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Time-Table-of-Regular-Practical-Examination-Master-of-Arts-Sem-I-November-2026.pdf": "Time Table of Regular Practical Examination Master of Arts Sem – I November, 2026.",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Time-Table-of-Regular-Practical-Examination-Master-of-Science-Sem-I-Oct-Nov-Dec-2026.pdf": "Time Table of Regular Practical Examination Master of Science Sem – I Oct, Nov, Dec, 2026",
+   "https://www.mithibai.ac.in/wp-content/uploads/2026/12/Career-Guidance-Session-for-FYJC-Students.pdf": "Career Guidance Session for F. Y. J. C. Arts / Science / Commerce Students",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/MA-.pdf": "Notice for the commencement of regular lectures and practicals for Fourth Year Honours Sem-VIII & PG",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/P-E-BOARD-EXAM.pdf": "Physical Education HSC Board Examination",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/Physical-Education-HSC-Board-Examination-.pdf": "Physical Education HSC Board Examination"
@@ -15626,7 +15628,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-04T14:31:14.619463+00:00",
   "down_open": false,
-  "fails": 50,
+  "fails": 51,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15685,7 +15687,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-04T15:15:51.556166+00:00",
   "down_open": false,
-  "fails": 10,
+  "fails": 11,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15800,7 +15802,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-04T16:31:12.649618+00:00",
   "down_open": false,
-  "fails": 28,
+  "fails": 29,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
