@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "b27b9acf686ee2d2b8d710766931cc8450abdd384334626ba61bd1c4de21a895",
+  "hash": "92d36e0253316e0485160c609efee5f8d43c36ab5984adf83b9aafd765b67c0a",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -967,6 +967,7 @@
    "https://christuniversity.in/events/37562": "Dec 08 2026 Public Viva-Voce Examination - Silpa Joseph 08 Dec 11:00 AM - 01:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37563": "Dec 08 2026 Public Viva-Voce Examination - Tennakoon Mudiyanselage Dinusha Sanjeevani Kumudu Tennakoon 08 Dec 11:30 PM - 02:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37565": "Dec 07 2026 Watson HackLabs 07 Dec - 08 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37569": "Dec 08 2026 Session - Nutrition for a healthy life to eat is a necessity, but to eat intelligently is an art 08 Dec 02:00 PM - 04:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -2485,7 +2486,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-04T13:15:50.581906+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -15625,7 +15626,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-04T14:31:14.619463+00:00",
   "down_open": false,
-  "fails": 45,
+  "fails": 46,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15684,7 +15685,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-04T15:15:51.556166+00:00",
   "down_open": false,
-  "fails": 5,
+  "fails": 6,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15799,7 +15800,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-04T16:31:12.649618+00:00",
   "down_open": false,
-  "fails": 23,
+  "fails": 24,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
