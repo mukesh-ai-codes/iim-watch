@@ -2489,7 +2489,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-04T13:15:50.581906+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -15659,8 +15659,8 @@
  },
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-05T21:01:19.489869+00:00",
-  "down_open": true,
-  "fails": 68,
+  "down_open": false,
+  "fails": 0,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15719,7 +15719,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 4,
+  "fails": 5,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15834,7 +15834,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-06T03:31:03.738707+00:00",
   "down_open": true,
-  "fails": 41,
+  "fails": 42,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15987,7 +15987,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "38b88d3d10d6aa535a5e28641b209a16fe911b58a2f2d483d8443e84253787d3",
+  "hash": "5fc1f56ff6e5e9c05e0aa2e6fe51aacf35c86eeafaea667c053e7c23efd48cb5",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
