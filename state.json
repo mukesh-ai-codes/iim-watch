@@ -2489,7 +2489,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-04T13:15:50.581906+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -15662,7 +15662,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-07T04:45:48.714294+00:00",
   "down_open": true,
-  "fails": 4,
+  "fails": 5,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15721,7 +15721,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 70,
+  "fails": 71,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15836,7 +15836,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-07T04:31:05.919464+00:00",
   "down_open": true,
-  "fails": 5,
+  "fails": 6,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -17286,7 +17286,7 @@
  "https://www.iiml.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "ac7e27687398d6608757efbb9451e9065640d1381116fc8270185c48ef41bc9c",
+  "hash": "43176b0b39cc9ae02050d7575bef379f4c09cbaedab2f0e6ed8d660e69035123",
   "links": {
    "http://www.iiml.ac.in/admission/mdp/mdpCalendar": "Short Duration Programmes",
    "http://www.iiml.ac.in/centres-excellence-introduction": "Centres of Excellence",
@@ -17391,6 +17391,7 @@
    "https://www.iiml.ac.in/sites/default/files/upload/news/130385418NIRF%202025.pdf": "IIM Lucknow Secures 5th Position in NIRF Rankings 2025",
    "https://www.iiml.ac.in/sites/default/files/upload/news/1365283596Industry Academia Collaboration.pdf": "Apr 15 2026 IIM Lucknow enters into a strategic partnership with AIDA and UPPCL Size: 540 kb | Language: English",
    "https://www.iiml.ac.in/sites/default/files/upload/news/1865882257Advertisement for admisions of PhD 28th Batch.pdf": "Nov 23 2026 Doctoral Programme in Management (PhD) Admission-2027 Size: 187 kb | Language: English",
+   "https://www.iiml.ac.in/sites/default/files/upload/news/573921088IIML Admission Policy Batch 2027-2029.pdf": "Dec 07 2026 Admission Policy MBA/ABM/SM 2027-29 Batch Size: 288 kb | Language: English",
    "https://www.iiml.ac.in/sites/default/files/upload/news/678191823IIM Lucknow’s IPMX Secures 58th Rank in the Prestigious Financial Times MBA Rankings 2026.pdf": "Feb 18 2026 IIM Lucknow’s IPMX Secures 58th Rank in the Prestigious FT Global MBA Rankings 2026 Size: 297 kb | Language: English",
    "https://www.iiml.ac.in/student-corner": "Student Corner",
    "https://www.iiml.ac.in/tender-and-notice": "Tender & Notices",
