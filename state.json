@@ -9419,7 +9419,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "6be42cc742c15931e4cff3959bd1526a87bca902fadfcccbdb8cb22ff4adafa3",
+  "hash": "3afad84e5dbe0cd7c20ee4c4b1987bb180ef01d3fb8e151fa2647007d77fbf32",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9442,7 +9442,7 @@
    "https://iimranchi.ac.in/anti-ragging-policy/": "Anti-Ragging",
    "https://iimranchi.ac.in/apps/wpfront-scroll-top/includes/assets/icons/1.png": "Image 50",
    "https://iimranchi.ac.in/campus-events/": "Upcoming Events",
-   "https://iimranchi.ac.in/careers/": "Recruitment of Faculty Member (Regular and SRD)",
+   "https://iimranchi.ac.in/careers/": "Careers",
    "https://iimranchi.ac.in/category/student-diaries/": "Student Diaries & Blogs",
    "https://iimranchi.ac.in/centres/": "Centres",
    "https://iimranchi.ac.in/competency-development/": "Competency Development",
@@ -9551,6 +9551,7 @@
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
    "https://iimranchi.ac.in/tender/": "Tender",
    "https://iimranchi.ac.in/tender/2026/11/26589/": "Providing Integrated Services of Catering, Housekeeping, Manpower & Hospitality Management Services at IIM Ranchi",
+   "https://iimranchi.ac.in/tender/2026/12/27591/": "Notice Inviting Tender for Supply and Fixing of Precast RCC Three-Seater Garden Bench at IIM Ranchi",
    "https://iimranchi.ac.in/website-policies-disclosures/": "Website Policies & Disclosure",
    "https://iimranchi.ac.in/ycp": "ycp",
    "https://iimranchi.ac.in/ycp/": "Young Changemakers Programme",
@@ -9562,7 +9563,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "6be42cc742c15931e4cff3959bd1526a87bca902fadfcccbdb8cb22ff4adafa3",
+  "hash": "3afad84e5dbe0cd7c20ee4c4b1987bb180ef01d3fb8e151fa2647007d77fbf32",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9585,7 +9586,7 @@
    "https://iimranchi.ac.in/anti-ragging-policy/": "Anti-Ragging",
    "https://iimranchi.ac.in/apps/wpfront-scroll-top/includes/assets/icons/1.png": "Image 50",
    "https://iimranchi.ac.in/campus-events/": "Upcoming Events",
-   "https://iimranchi.ac.in/careers/": "Recruitment of Faculty Member (Regular and SRD)",
+   "https://iimranchi.ac.in/careers/": "Careers",
    "https://iimranchi.ac.in/category/student-diaries/": "Student Diaries & Blogs",
    "https://iimranchi.ac.in/centres/": "Centres",
    "https://iimranchi.ac.in/competency-development/": "Competency Development",
@@ -9694,6 +9695,7 @@
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
    "https://iimranchi.ac.in/tender/": "Tender",
    "https://iimranchi.ac.in/tender/2026/11/26589/": "Providing Integrated Services of Catering, Housekeeping, Manpower & Hospitality Management Services at IIM Ranchi",
+   "https://iimranchi.ac.in/tender/2026/12/27591/": "Notice Inviting Tender for Supply and Fixing of Precast RCC Three-Seater Garden Bench at IIM Ranchi",
    "https://iimranchi.ac.in/website-policies-disclosures/": "Website Policies & Disclosure",
    "https://iimranchi.ac.in/ycp": "ycp",
    "https://iimranchi.ac.in/ycp/": "Young Changemakers Programme",
@@ -9967,7 +9969,9 @@
    "b3c8e61a94",
    "7db2db694c",
    "6968e143b5",
-   "d1b7c1e949"
+   "d1b7c1e949",
+   "508c88025d",
+   "2b6892619a"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10041,13 +10045,14 @@
    "18",
    "Announcements",
    "View All",
+   "Notice Inviting Tender for Supply and Fixing of Precast RCC Three-Seater Garden Bench at IIM Ranchi",
+   "7 December 2026",
    "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "18 November 2026",
    "Providing Integrated Services of Catering, Housekeeping, Manpower & Hospitality Management Services at IIM Ranchi",
    "16 November 2026",
    "MBA (Executive) Admissions for the 2027–29 Winter Batch are now OPEN!",
    "11 November 2026",
-   "Recruitment of Faculty Member (Regular and SRD)",
    "Upcoming Events",
    "PREV",
    "December 2026",
@@ -15663,7 +15668,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-07T04:45:48.714294+00:00",
   "down_open": true,
-  "fails": 28,
+  "fails": 29,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15722,7 +15727,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 94,
+  "fails": 95,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15837,7 +15842,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-07T04:31:05.919464+00:00",
   "down_open": false,
-  "fails": 4,
+  "fails": 5,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
