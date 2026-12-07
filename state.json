@@ -15668,7 +15668,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-07T04:45:48.714294+00:00",
   "down_open": false,
-  "fails": 8,
+  "fails": 9,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15728,7 +15728,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 105,
+  "fails": 106,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15843,7 +15843,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-07T04:31:05.919464+00:00",
   "down_open": false,
-  "fails": 15,
+  "fails": 16,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15996,7 +15996,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "706397e069990e30a8f59b78cde26d133d69e8cb6f51e42b329b1dc4a61c2551",
+  "hash": "982b5ac924a23c72e9877e5e31ff27f96338df3dbbd067ab12825e9a471761b5",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16312,7 +16312,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "81de0810d69add296b624afb58a4434cafa9a5707c3f3d82891029508384af68",
+  "hash": "9a2247af14a34eaa359b50a5cd98c3d19984c729efe782fec31e7a1c92ba79b9",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16497,6 +16497,7 @@
    "https://www.iimb.ac.in/nirf-india-rankings": "NIRF",
    "https://www.iimb.ac.in/node/10200": "18 th Jan Centre for Teaching & Learning invites applications for Doctoral Consortium on Teaching 2027 Read More",
    "https://www.iimb.ac.in/node/11002": "3 rd Dec Research & Publications Office to host seminar on ‘Limits to VAT Self-Enforcement: Role of Network Frictions in Compliance’ Read More",
+   "https://www.iimb.ac.in/node/11552": "Research & Publications Office at IIMB inaugurates the Winter Research Methodology Workshop 2026",
    "https://www.iimb.ac.in/node/12074": "Celebrating Team India’s Ultra Running feat: IIMB hosts panel discussion with 2026 IAU 24H Asia and Oceania champions",
    "https://www.iimb.ac.in/node/12828": "7 th Dec R&P Office to host seminar on ‘Pricing Disadvantages Faced by Migrant Entrepreneurs: Evidence from South Africa’ held on 07 December Read More",
    "https://www.iimb.ac.in/node/13522": "Carbon Footprint Report",
@@ -18636,7 +18637,7 @@
  "https://www.nfsu.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "f85c31a8e5983552e78750e8fa6c73e7f5aea2522eb79614cb4da1dcbecee77c",
+  "hash": "379cd1d562c554193e88d2da88a2fae466bf29a4f90d08f111e21c45510166ed",
   "links": {
    "https://alumni.nfsu.ac.in/": "Alumni Read More",
    "https://beta.nfsu.ac.in/Uploads/Academic Calender 2022 - 2023.pdf": "Academic Calendar",
