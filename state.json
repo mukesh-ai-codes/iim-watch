@@ -15662,7 +15662,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-05T21:01:19.489869+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15721,7 +15721,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 66,
+  "fails": 67,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15836,7 +15836,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-06T03:31:03.738707+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15989,7 +15989,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "85a5a116172287b9d2dbecd0c59e170f055fb30f7560a7724d88bb1a5bdd5845",
+  "hash": "6375a6fe82069c19064cc6791d57908cfc892565a3f7604344b3648ca9ff64d5",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16429,6 +16429,7 @@
    "https://www.iimb.ac.in/index.php/finance-account": "Finance & Accounting",
    "https://www.iimb.ac.in/index.php/hyperlinking-policy": "Hyperlink Policy",
    "https://www.iimb.ac.in/index.php/iim-act-rules": "IIM Act and Rules",
+   "https://www.iimb.ac.in/index.php/iimb-advances-india-indonesia-ai-economic-transformation": "IIM Bangalore advances India-Indonesia cooperation on AI and economic transformation",
    "https://www.iimb.ac.in/index.php/iimb-host-india-strategy-conference-2026": "13 th Dec IIM Bangalore to host 2026 edition of India Strategy Conference from 13-15 December Read More",
    "https://www.iimb.ac.in/index.php/iimb-igbc-green-campus-rating-system": "IIM Bangalore sets a new benchmark in green campus excellence",
    "https://www.iimb.ac.in/index.php/iimb-research": "Research",
@@ -16447,6 +16448,7 @@
    "https://www.iimb.ac.in/index.php/node/14850": "Journal Article: 'Startup multihoming in enterprise software ecosystems: The role of skill breadth and organizational learning' Prof. Vijay Venkataraman",
    "https://www.iimb.ac.in/index.php/node/6609": "5 th Dec Centre for Software & IT Management jointly with IEEE CEDA Bangalore Chapter to host Semiconductor Conclave 2026 on 5th December Read More",
    "https://www.iimb.ac.in/index.php/node/7073": "26 th Nov CSITM to host 'Follow the Money' on Financial and Digital Fraud on 26 November Read More",
+   "https://www.iimb.ac.in/index.php/node/7315": "Office of Diversity & Inclusion at IIM Bangalore releases a song on International Day of Persons with Disabilities",
    "https://www.iimb.ac.in/index.php/node/7337": "30 th Nov Research & Publications Office to host seminar on ‘Economic Benchmarks, Material Disadvantage and Redistributive Preferences’ on 30 November Read More",
    "https://www.iimb.ac.in/index.php/node/757": "11 th Mar CSITM to host first Doctoral Consortium under InCIS 2027 on 11th March Read More",
    "https://www.iimb.ac.in/index.php/node/762": "12 th Dec IIM Bangalore to host AIB South Asia Chapter & AIB Sustainability Shared Interest Group paper development workshop Read More",
