@@ -9419,7 +9419,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "3afad84e5dbe0cd7c20ee4c4b1987bb180ef01d3fb8e151fa2647007d77fbf32",
+  "hash": "f080cc094d739b2b612f0e6e48f002764da35507d6b7fdc82f74166272222c34",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9545,7 +9545,7 @@
    "https://iimranchi.ac.in/social-impact/": "Young Changemakers Programme",
    "https://iimranchi.ac.in/space-conclave-2026/": "",
    "https://iimranchi.ac.in/sscv/": "Student Services",
-   "https://iimranchi.ac.in/sslp/": "SSLP-Cohort 02",
+   "https://iimranchi.ac.in/sslp/": "SSLP262",
    "https://iimranchi.ac.in/staff": "Staff",
    "https://iimranchi.ac.in/startup-conclave-dec2026/": "Startup Conclave 2026",
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
@@ -9554,7 +9554,7 @@
    "https://iimranchi.ac.in/tender/2026/12/27591/": "Notice Inviting Tender for Supply and Fixing of Precast RCC Three-Seater Garden Bench at IIM Ranchi",
    "https://iimranchi.ac.in/website-policies-disclosures/": "Website Policies & Disclosure",
    "https://iimranchi.ac.in/ycp": "ycp",
-   "https://iimranchi.ac.in/ycp/": "Young Changemakers Programme",
+   "https://iimranchi.ac.in/ycp/": "YCP 5.0 – 5-day Offline Residential Event",
    "https://smf2026.iimranchi.ac.in/": "SMF Conference – 2026"
   },
   "name": "IIM Ranchi (home)",
@@ -9563,7 +9563,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "3afad84e5dbe0cd7c20ee4c4b1987bb180ef01d3fb8e151fa2647007d77fbf32",
+  "hash": "f080cc094d739b2b612f0e6e48f002764da35507d6b7fdc82f74166272222c34",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9689,7 +9689,7 @@
    "https://iimranchi.ac.in/social-impact/": "Young Changemakers Programme",
    "https://iimranchi.ac.in/space-conclave-2026/": "",
    "https://iimranchi.ac.in/sscv/": "Student Services",
-   "https://iimranchi.ac.in/sslp/": "SSLP-Cohort 02",
+   "https://iimranchi.ac.in/sslp/": "SSLP262",
    "https://iimranchi.ac.in/staff": "Staff",
    "https://iimranchi.ac.in/startup-conclave-dec2026/": "Startup Conclave 2026",
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
@@ -9698,7 +9698,7 @@
    "https://iimranchi.ac.in/tender/2026/12/27591/": "Notice Inviting Tender for Supply and Fixing of Precast RCC Three-Seater Garden Bench at IIM Ranchi",
    "https://iimranchi.ac.in/website-policies-disclosures/": "Website Policies & Disclosure",
    "https://iimranchi.ac.in/ycp": "ycp",
-   "https://iimranchi.ac.in/ycp/": "Young Changemakers Programme",
+   "https://iimranchi.ac.in/ycp/": "YCP 5.0 – 5-day Offline Residential Event",
    "https://smf2026.iimranchi.ac.in/": "SMF Conference – 2026"
   },
   "name": "IIM Ranchi IPM",
@@ -9971,7 +9971,9 @@
    "6968e143b5",
    "d1b7c1e949",
    "508c88025d",
-   "2b6892619a"
+   "2b6892619a",
+   "364d37441d",
+   "189be36cb2"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10093,12 +10095,12 @@
    "27",
    "28",
    "31",
-   "SSLP-Cohort 02",
-   "6 December 2026",
    "SMF Conference – 2026",
    "10 December 2026",
    "Startup Conclave 2026",
    "19 December 2026",
+   "YCP 5.0 – 5-day Offline Residential Event",
+   "21 December 2026",
    "Nested in the City of Waterfalls,",
    "our campus inspires transformative",
    "experiences within students",
@@ -15668,7 +15670,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-07T04:45:48.714294+00:00",
   "down_open": false,
-  "fails": 18,
+  "fails": 19,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15728,7 +15730,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 115,
+  "fails": 116,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15843,7 +15845,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-07T04:31:05.919464+00:00",
   "down_open": false,
-  "fails": 25,
+  "fails": 26,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
