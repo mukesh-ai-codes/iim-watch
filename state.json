@@ -15662,7 +15662,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-07T04:45:48.714294+00:00",
   "down_open": true,
-  "fails": 12,
+  "fails": 13,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15721,7 +15721,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 78,
+  "fails": 79,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15836,7 +15836,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-07T04:31:05.919464+00:00",
   "down_open": true,
-  "fails": 13,
+  "fails": 14,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15989,7 +15989,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "85a5a116172287b9d2dbecd0c59e170f055fb30f7560a7724d88bb1a5bdd5845",
+  "hash": "df20043df6b2cfedf82884ce3e9a9a309db5437080ab7f37e52961d51f8eff03",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16180,7 +16180,7 @@
  "https://www.iift.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "ebe3011f04668edb18f1078cbb0b1dc4e571827acd45118610e43c0980b41d43",
+  "hash": "26e3f212eba6337fa3bd2ecf710fba29288ef24cd27032d4ac8c7eee2320079f",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
    "https://cc.iift.ac.in/library/index.asp": "Library Resources",
@@ -16304,7 +16304,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "81de0810d69add296b624afb58a4434cafa9a5707c3f3d82891029508384af68",
+  "hash": "84804b6ed2938739760541f91bdff6d57d6beb41eccfac87c9f1ca97fa61d003",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16441,11 +16441,13 @@
    "https://www.iimb.ac.in/index.php/node/10200": "18 th Jan Centre for Teaching & Learning invites applications for Doctoral Consortium on Teaching 2027 Read More",
    "https://www.iimb.ac.in/index.php/node/11002": "3 rd Dec Research & Publications Office to host seminar on ‘Limits to VAT Self-Enforcement: Role of Network Frictions in Compliance’ Read More",
    "https://www.iimb.ac.in/index.php/node/12074": "Celebrating Team India’s Ultra Running feat: IIMB hosts panel discussion with 2026 IAU 24H Asia and Oceania champions",
+   "https://www.iimb.ac.in/index.php/node/12828": "7 th Dec R&P Office to host seminar on ‘Pricing Disadvantages Faced by Migrant Entrepreneurs: Evidence from South Africa’ held on 07 December Read More",
    "https://www.iimb.ac.in/index.php/node/14826": "Journal Article: 'Unpacking the Speed of MNE Internationalization: Theoretical Insights and Future Directions' Prof. Sandeep Yadav",
    "https://www.iimb.ac.in/index.php/node/14837": "Journal Article: 'Why Your Change Champions Are Burning Out: CARE Framework for Emotionally Sustainable Change' Prof. Neha Bellamkonda",
    "https://www.iimb.ac.in/index.php/node/14841": "Journal Article: 'Different strokes for different folks? Cross-disciplinary syntheses and directions on growth' Prof. Ludvig Levasseur",
    "https://www.iimb.ac.in/index.php/node/14845": "Alumni from IIMs, XLRI and ISB come together for sporting extravaganza at IIM Bangalore",
    "https://www.iimb.ac.in/index.php/node/14850": "Journal Article: 'Startup multihoming in enterprise software ecosystems: The role of skill breadth and organizational learning' Prof. Vijay Venkataraman",
+   "https://www.iimb.ac.in/index.php/node/14852": "9 th Jan IIM Bangalore to host Workshop on Economic Theory on 9-10 January 2027 Read More",
    "https://www.iimb.ac.in/index.php/node/6609": "5 th Dec Centre for Software & IT Management jointly with IEEE CEDA Bangalore Chapter to host Semiconductor Conclave 2026 on 5th December Read More",
    "https://www.iimb.ac.in/index.php/node/7073": "26 th Nov CSITM to host 'Follow the Money' on Financial and Digital Fraud on 26 November Read More",
    "https://www.iimb.ac.in/index.php/node/7315": "Office of Diversity & Inclusion at IIM Bangalore releases a song on International Day of Persons with Disabilities",
@@ -16453,7 +16455,7 @@
    "https://www.iimb.ac.in/index.php/node/757": "11 th Mar CSITM to host first Doctoral Consortium under InCIS 2027 on 11th March Read More",
    "https://www.iimb.ac.in/index.php/node/762": "12 th Dec IIM Bangalore to host AIB South Asia Chapter & AIB Sustainability Shared Interest Group paper development workshop Read More",
    "https://www.iimb.ac.in/index.php/node/768": "1 st Dec CSITM to host 'The India Lens: Building Theory from Indian Phenomena', a two-day Scholarly Advancement Mentorship Workshop Read More",
-   "https://www.iimb.ac.in/index.php/node/7716": "3 rd Dec CSITM with Research & Publications Office to host seminar on ‘Agency in Medical Skilling: Defiantly Human and Reliably Artificial’ Read More",
+   "https://www.iimb.ac.in/index.php/node/7716": "14 th Dec Research & Publications Office to host seminar on ‘The Fault in Our Stars: Star Ratings Boost Product Appeal but Reduce Perceived Quality Gaps’ on 14 December Read More",
    "https://www.iimb.ac.in/index.php/node/780": "26 th Nov Centre for Capital Markets & Risk Management to conduct Bloomberg certificate programme on 26 & 27 November Read More",
    "https://www.iimb.ac.in/index.php/node/833": "11 th Jan IIM Bangalore to host 18th IMR Doctoral Conference on 11-12 January 2027 Read More",
    "https://www.iimb.ac.in/index.php/organizational-behavior-human-resources-management": "Organizational Behavior & Human Resources Management",
