@@ -15662,7 +15662,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-07T04:45:48.714294+00:00",
   "down_open": true,
-  "fails": 13,
+  "fails": 14,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15721,7 +15721,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 79,
+  "fails": 80,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15836,7 +15836,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-07T04:31:05.919464+00:00",
   "down_open": true,
-  "fails": 14,
+  "fails": 15,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15989,7 +15989,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "df20043df6b2cfedf82884ce3e9a9a309db5437080ab7f37e52961d51f8eff03",
+  "hash": "85a5a116172287b9d2dbecd0c59e170f055fb30f7560a7724d88bb1a5bdd5845",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16304,7 +16304,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "84804b6ed2938739760541f91bdff6d57d6beb41eccfac87c9f1ca97fa61d003",
+  "hash": "81de0810d69add296b624afb58a4434cafa9a5707c3f3d82891029508384af68",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -17390,6 +17390,7 @@
    "https://www.iiml.ac.in/sites/default/files/2026-05/policy.pdf": "Equality, Diversity & Inclusion Policy",
    "https://www.iiml.ac.in/sites/default/files/2026-07/ANTI%20RAGGING%20COMMITTEE%20AND%20ANTI%20RAGGING%20SQUAD%20DETAILS.pdf": "Anti-Ragging Helpline",
    "https://www.iiml.ac.in/sites/default/files/2026-11/India%E2%80%93Japan%20Centre%208-panel%20brochure.jpg": "One-year Basic + Business Japanese Language Certificate",
+   "https://www.iiml.ac.in/sites/default/files/2026-12/India–Japan Centre 8-panel brochure.pdf": "One-year Basic + Business Japanese Language Certificate",
    "https://www.iiml.ac.in/sites/default/files/upload/news/130385418NIRF%202025.pdf": "IIM Lucknow Secures 5th Position in NIRF Rankings 2025",
    "https://www.iiml.ac.in/sites/default/files/upload/news/1365283596Industry Academia Collaboration.pdf": "Apr 15 2026 IIM Lucknow enters into a strategic partnership with AIDA and UPPCL Size: 540 kb | Language: English",
    "https://www.iiml.ac.in/sites/default/files/upload/news/1865882257Advertisement for admisions of PhD 28th Batch.pdf": "Nov 23 2026 Doctoral Programme in Management (PhD) Admission-2027 Size: 187 kb | Language: English",
