@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "99d078a65492dd090b78477ee56a24b12a163443ea3d372fd3356952978cc666",
+  "hash": "90b39b466172968e7f7279830335b4b4d33572568f2aea0cf3df888a7a524a7d",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -923,6 +923,7 @@
    "https://christuniversity.in/doctors-desk": "From the Doctor's Desk",
    "https://christuniversity.in/e-services-online-payment-portal": "Online Payment Portal Secure, quick & convenient payments.",
    "https://christuniversity.in/events": "View All Events",
+   "https://christuniversity.in/events/32390": "Dec 10 2026 GRATCon2026- Developing Grateful Communities 10 Dec - 12 Dec 09:00 AM - 05:00 AM Bangalore Central Campus",
    "https://christuniversity.in/events/33309": "Dec 01 2026 INTERNATIONAL WINTER PROGRAMME ON CHILD PROTECTION 01 Dec - 10 Dec 09:00 AM - 06:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37140": "Nov 24 2026 IRMUN 8.0 - Reclaiming Relevance 24 Nov - 25 Nov 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37185": "Nov 23 2026 Ultimate Fitness Challenge 2026 23 Nov 09:00 PM - 05:00 PM Bangalore Central Campus",
@@ -957,6 +958,7 @@
    "https://christuniversity.in/events/37508": "Dec 04 2026 Annual Athletic Meet 2026 04 Dec - 05 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37509": "Nov 30 2026 Australian Catholic University, Australia - India Gateway Program 2026 30 Nov - 12 Dec 01:07 PM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37510": "Dec 01 2026 CHORDS OF CHRISTMAS - AN OPEN MIC 01 Dec 03:45 PM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37522": "Dec 10 2026 Workshop on Accelerated AI Computing: Practical Workshop with NVIDIA DGX Spark & GPUs 10 Dec - 12 Dec 09:00 AM - 04:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37544": "Dec 04 2026 Coral Jubilee - Celebrating 35 Remarkable Years 04 Dec 05:30 PM - 08:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37546": "Dec 04 2026 Inauguration of 17th Annual Athletic Meet 2026 04 Dec 11:45 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37547": "Dec 04 2026 Reclaim Constitution - Guest Lecture and Exhibition 04 Dec 09:45 AM - 12:45 PM Bangalore Central Campus",
@@ -969,6 +971,7 @@
    "https://christuniversity.in/events/37565": "Dec 07 2026 Watson HackLabs 07 Dec - 08 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37569": "Dec 08 2026 Session - Nutrition for a healthy life to eat is a necessity, but to eat intelligently is an art 08 Dec 02:00 PM - 04:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37572": "Dec 07 2026 Session on Watson HackLabs: The Ultimate Al Build Challenge 07 Dec - 08 Dec 09:00 AM - 06:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37573": "Dec 10 2026 Session on Accelerated Al Computing: Practical Workshop with NVIDIA DGX Spark 10 Dec - 12 Dec 09:00 AM - 06:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37581": "Dec 07 2026 Prof. Carol D. Ryff – Scholar in Residence (7–18 December 2026) 07 Dec - 18 Dec 09:00 AM - 06:00 AM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
@@ -996,6 +999,7 @@
    "https://christuniversity.in/news": "VIEW ALL ARCHIVES",
    "https://christuniversity.in/news/Q2FsbCBmb3IgVm9sdW50ZWVycyAtIFRoZW1hdGljIFNlcnZpY2UtTGVhcm5pbmcgUHJvamVjdHM=": "Read Full Story",
    "https://christuniversity.in/news/QWRkLW9uIENvdXJzZSBvZiBTdG9jayBNYXJrZXQgUHJpY2UgQWN0aW9u": "Read Full Story",
+   "https://christuniversity.in/news/T1VUIE9GIEZSQU1FOiBNZWRpYSBhbmQgSHVtYW4gRXhwZXJpZW5jZSAtIE1lZGlhIFBzeWNob2xvZ3kgUmVzZWFyY2ggQ29sbG9xdWl1bSAyNw==": "Read Full Story",
    "https://christuniversity.in/news/T25saW5lIERlZ3JlZSBQcm9ncmFtbWVzIC0gQWRtaXNzaW9ucyBhcmUgT3BlbiBmb3IgRmVicnVhcnkgMjAyNyBCYXRjaA==": "Read Full Story",
    "https://christuniversity.in/news/UGhEIEFkbWlzc2lvbnMgZm9yIHRoZSBEZWNlbWJlciAyMDI2IENvaG9ydCAoRnVsbC1UaW1lIGFuZCBQYXJ0LVRpbWUp": "Read Full Story",
    "https://christuniversity.in/news/UmVnaXN0ZXIgZm9yIENIUklTVCBVbml2ZXJzaXR5IE1pY3JvLUNyZWRlbnRpYWwgQ291cnNlcyBvbiBvciBiZWZvcmUgMzAgTm92IDIwMjY=": "Read Full Story",
@@ -15670,7 +15674,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-07T04:45:48.714294+00:00",
   "down_open": false,
-  "fails": 5,
+  "fails": 6,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15729,7 +15733,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 125,
+  "fails": 126,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15844,7 +15848,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-07T04:31:05.919464+00:00",
   "down_open": false,
-  "fails": 35,
+  "fails": 36,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -15997,7 +16001,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c04147a0406ee5ebf94405b6ab66592ed1f476203806d399f1a1c0187d4b9ab9",
+  "hash": "adfa7b8de4314bb090e9ff12542a1885379b009584c76bab6ab40360b2adb94d",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
