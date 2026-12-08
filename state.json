@@ -15688,7 +15688,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": true,
-  "fails": 19,
+  "fails": 20,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15748,7 +15748,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 16,
+  "fails": 17,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15863,7 +15863,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 16,
+  "fails": 17,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16016,7 +16016,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "8caaebab64a4993c33c83b5e0d34864d9a96b1bead08a9acddd7c9072f8f8edd",
+  "hash": "4e0ad532cb9b50e92302791dd0c4efe28d86fa6c404f0e1901fc200058881c96",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18861,7 +18861,7 @@
  },
  "https://www.niituniversity.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
