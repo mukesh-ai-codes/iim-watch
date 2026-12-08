@@ -15674,7 +15674,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-07T04:45:48.714294+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15733,7 +15733,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 160,
+  "fails": 161,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15848,7 +15848,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-07T04:31:05.919464+00:00",
   "down_open": false,
-  "fails": 70,
+  "fails": 71,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16001,7 +16001,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "24e10155df96e2cdbd109433fffbb917c5f2136b4e2ec50d39c4733e48a35506",
+  "hash": "706397e069990e30a8f59b78cde26d133d69e8cb6f51e42b329b1dc4a61c2551",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16317,7 +16317,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "04511315794e49081a8457e5270eeab5770f783dfb368c34527dfe70c481e7fd",
+  "hash": "38d680e5422d3ae86f3ede109ed27aa6e4cebaab40ccb3448894dccb03fea794",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16334,8 +16334,8 @@
    "https://www.iimb.ac.in/about-institute": "About IIMB",
    "https://www.iimb.ac.in/about-institute/board": "Board",
    "https://www.iimb.ac.in/about-institute/equal-opportunity": "Office of Diversity and Inclusion",
-   "https://www.iimb.ac.in/about-institute/iimb-policy": "IIMB Policies",
-   "https://www.iimb.ac.in/about-institute/life-iimb": "life-iimb",
+   "https://www.iimb.ac.in/about-institute/iimb-policy": "Internal Committee",
+   "https://www.iimb.ac.in/about-institute/life-iimb": "Life @IIMB",
    "https://www.iimb.ac.in/about-institute/life-iimb/student-life": "student-life",
    "https://www.iimb.ac.in/about-institute/life-iimb/swo": "Student Welfare Office",
    "https://www.iimb.ac.in/about-institute/sustainability-iimb": "Sustainability",
@@ -16400,7 +16400,7 @@
    "https://www.iimb.ac.in/iimb-host-india-strategy-conference-2026": "13 th Dec IIM Bangalore to host 2026 edition of India Strategy Conference from 13-15 December Read More",
    "https://www.iimb.ac.in/iimb-igbc-green-campus-rating-system": "IIM Bangalore sets a new benchmark in green campus excellence",
    "https://www.iimb.ac.in/iimb-joins-cobs": "Council on Business & Society (CoBS)",
-   "https://www.iimb.ac.in/iimb-research": "View all",
+   "https://www.iimb.ac.in/iimb-research": "Research",
    "https://www.iimb.ac.in/iimb-research/about-irb": "IIMB Institutional Review Board (IRB)",
    "https://www.iimb.ac.in/iimb-research/iimb-institutional-review-board": "IIMB Institutional Review Board (IRB)",
    "https://www.iimb.ac.in/iimb_conferences": "UPCOMING EVENTS",
@@ -16502,6 +16502,7 @@
    "https://www.iimb.ac.in/nirf-india-rankings": "NIRF",
    "https://www.iimb.ac.in/node/10200": "18 th Jan Centre for Teaching & Learning invites applications for Doctoral Consortium on Teaching 2027 Read More",
    "https://www.iimb.ac.in/node/11002": "3 rd Dec Research & Publications Office to host seminar on ‘Limits to VAT Self-Enforcement: Role of Network Frictions in Compliance’ Read More",
+   "https://www.iimb.ac.in/node/11017": "16 th Dec Research & Publications Office to host seminar on ‘Order revealed: Median and kth-rank choice without a given line’ on 16 December Read More",
    "https://www.iimb.ac.in/node/11552": "Research & Publications Office at IIMB inaugurates the Winter Research Methodology Workshop 2026",
    "https://www.iimb.ac.in/node/12074": "Celebrating Team India’s Ultra Running feat: IIMB hosts panel discussion with 2026 IAU 24H Asia and Oceania champions",
    "https://www.iimb.ac.in/node/12828": "7 th Dec R&P Office to host seminar on ‘Pricing Disadvantages Faced by Migrant Entrepreneurs: Evidence from South Africa’ held on 07 December Read More",
@@ -16531,7 +16532,7 @@
    "https://www.iimb.ac.in/production-operations": "Production & Operations Management",
    "https://www.iimb.ac.in/programmes": "View all programmes",
    "https://www.iimb.ac.in/programmes/": "MBA & Masters Programmes",
-   "https://www.iimb.ac.in/programmes/doctoral-programme": "Doctoral Programme",
+   "https://www.iimb.ac.in/programmes/doctoral-programme": "Doctor of Philosophy (PhD), Five-year fulltime programme",
    "https://www.iimb.ac.in/programmes/epgp": "Master of Business Administration (MBA), One-year fulltime residential programme for Experienced Professionals (EPGP)",
    "https://www.iimb.ac.in/programmes/nsrpredoc": "N. S. Ramaswamy Pre-doctoral Fellowship (NSR Pre-doc)",
    "https://www.iimb.ac.in/programmes/pgp": "Master of Business Administration (MBA), Two-year fulltime programme (PGP)",
@@ -19093,7 +19094,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d5d3866e36c2580673cf0f1d447c558b66e8e69b3783bfc36d638efd8ac8622c",
+  "hash": "d412dd8de20ac7ef71c4735d829eaf62fb7d3d0f021dd0433ce9913707af8ef2",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Sanand, Ahmedabad",
