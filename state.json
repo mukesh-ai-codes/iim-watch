@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "90b39b466172968e7f7279830335b4b4d33572568f2aea0cf3df888a7a524a7d",
+  "hash": "13bafe6933ed81611ac44cdb52724464cf8d1859a84ddeb7a269b6f60b3860cc",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -973,6 +973,7 @@
    "https://christuniversity.in/events/37572": "Dec 07 2026 Session on Watson HackLabs: The Ultimate Al Build Challenge 07 Dec - 08 Dec 09:00 AM - 06:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37573": "Dec 10 2026 Session on Accelerated Al Computing: Practical Workshop with NVIDIA DGX Spark 10 Dec - 12 Dec 09:00 AM - 06:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37581": "Dec 07 2026 Prof. Carol D. Ryff – Scholar in Residence (7–18 December 2026) 07 Dec - 18 Dec 09:00 AM - 06:00 AM Bangalore Central Campus",
+   "https://christuniversity.in/events/37606": "Dec 09 2026 Masterclass with Budding Chef Nihal S 09 Dec 03:00 PM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -15674,7 +15675,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-07T04:45:48.714294+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15734,7 +15735,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 164,
+  "fails": 165,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15849,7 +15850,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-07T04:31:05.919464+00:00",
   "down_open": false,
-  "fails": 74,
+  "fails": 75,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16318,7 +16319,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "38d680e5422d3ae86f3ede109ed27aa6e4cebaab40ccb3448894dccb03fea794",
+  "hash": "4bf57fc6199ab6f822a076e810afd69f447ac4cb234623b246667ac07dd7d3b6",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16547,7 +16548,7 @@
    "https://www.iimb.ac.in/recent-sliders": "View all News",
    "https://www.iimb.ac.in/recruiters": "For Recruiters",
    "https://www.iimb.ac.in/reri/": "Real Estate Research",
-   "https://www.iimb.ac.in/rp-host-winter_research-methodology-workshop-2026": "7 th Dec Research & Publications Office to host Winter Research Methodology Workshop 2026 from 7 to 12 December Read More",
+   "https://www.iimb.ac.in/rp-host-winter_research-methodology-workshop-2026": "9 th Dec Research & Publications Office to host Winter Research Methodology Workshop 2026 from 7 to 12 December Read More",
    "https://www.iimb.ac.in/rti": "Right to Information",
    "https://www.iimb.ac.in/screen-reader-access": "Screen Reader Access",
    "https://www.iimb.ac.in/sitemap": "Site Map",
