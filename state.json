@@ -13064,7 +13064,7 @@
  "https://krea.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "87bf1852ba06bf5c8b9d2810b7cf642092f5b03aac6849f39060bac0e181a44e",
+  "hash": "24ab2d0cbda7c4a7b29d490b46ef2025e2db709c1365a97be3703206a912971f",
   "links": {
    "https://ifmrgsbadmissions.krea.edu.in/ifmr-bba-programme-applynow": "BBA | BBA (Hons) | Integrated MBA",
    "https://ifmrgsbadmissions.krea.edu.in/ifmr-mba-programme-applynow": "MBA",
@@ -13091,6 +13091,7 @@
    "https://krea.edu.in/ifmr-gsb/undergraduate-programmes/imba/": "BBA | BBA (Hons) | Integrated MBA",
    "https://krea.edu.in/infrastructure-facilities/": "OUR INFRASTRUCTURE",
    "https://krea.edu.in/krea-news/": "View more",
+   "https://krea.edu.in/krea-search/": "",
    "https://krea.edu.in/legal-and-compliance/": "Legal and Compliance",
    "https://krea.edu.in/life-at-krea/campus-life/": "Campus Life",
    "https://krea.edu.in/life-at-krea/student-support/": "Student Support",
@@ -13154,6 +13155,7 @@
    "https://krea.edu.in/spotlight/dr-suresh-g-presents-a-working-paper-at-energy-summit-2026-iit-madras/": "November 27, 2026 IFMR GSB Dr Suresh G presents a working paper at Energy Summit 2026, IIT-Madras Dr Suresh G, Assistant Professor, Economics, IFMR GSB, presented a working paper titled ‘Rooftop Solar",
    "https://krea.edu.in/spotlight/ifmr-gsb-mba-team-shortlisted-for-cfa-institute-equity-research-challenge-zonal-finals-2026-27/": "November 12, 2026 IFMR GSB IFMR GSB MBA Team Shortlisted for CFA Institute Equity Research Challenge Zonal Finals 2026–27 aurav Patil, Mahir Mehta, Mohammed Saqlein, Pruthvirajsinh Gadhavi and Sparsh ",
    "https://krea.edu.in/spotlight/neural-signalling-labs-developed-by-dr-rakesh-sengupta-now-a-pedagogical-preprint-and-open-educational-resource/": "November 20, 2026 SIAS ‘Neural Signalling Labs’ developed by Dr Rakesh Sengupta now a pedagogical preprint and open educational resource Dr Rakesh Sengupta, Assistant Professor, Psychology, has develo",
+   "https://krea.edu.in/spotlight/professor-kai-easton-publishes-a-creative-critical-visual-travelogue-in-new-contrast/": "December 8, 2026 SIAS Professor Kai Easton publishes a creative-critical visual travelogue in New Contrast Professor Kai Easton, Professor of Literature and Visual Cultures, SIAS, has published ‘Red H",
    "https://krea.edu.in/spotlight/professor-praveen-bhagawan-presents-at-paper-at-iit-bombay/": "December 4, 2026 IFMR GSB Professor Praveen Bhagawan presents a paper at IIT Bombay Professor Praveen Bhagawan M, Professor, Finance, Accounting, and Quantitative Finance, IFMR Graduate School of Busi",
    "https://krea.edu.in/spotlight/sias-faculty-and-alum-co-author-an-article-in-forest-policy-and-economics-journal/": "November 13, 2026 SIAS SIAS Faculty and Alum co-author an article in Forest Policy and Economics journal Dr Bharath Sundaram, Associate Professor, Environmental Studies, SIAS, and Dhriti Hariharan and",
    "https://krea.edu.in/spotlight/sias-phd-scholar-co-authors-paper-published-in-cambridge-journal-of-economics/": "November 3, 2026 SIAS SIAS PhD Scholar Co-authors Paper Published in Cambridge Journal of Economics Pranav Vinod, SIAS PhD Scholar in Sociology and Social Anthropology, co-authored a paper titled Prof",
@@ -15715,7 +15717,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": false,
-  "fails": 19,
+  "fails": 20,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15775,7 +15777,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": false,
-  "fails": 16,
+  "fails": 17,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15890,7 +15892,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 69,
+  "fails": 70,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18942,7 +18944,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": true,
-  "fails": 53,
+  "fails": 54,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
