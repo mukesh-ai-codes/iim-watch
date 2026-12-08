@@ -9424,7 +9424,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "f080cc094d739b2b612f0e6e48f002764da35507d6b7fdc82f74166272222c34",
+  "hash": "0bd6c4dfdca9d934cd017e45ab353ec2cad2930c78e7548291379e10293827a7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9538,6 +9538,8 @@
    "https://iimranchi.ac.in/publication/2026/09/25595/": "Soumick Sarker, Anima Pramanik, Sobhan Sarkar (2026). A Two-Stage Method for Detection and Distance Perception of Traffic Lights. Lecture Notes in Civil Engineering. Vol: 722 LNCE. Page: 475-466.DOI: ",
    "https://iimranchi.ac.in/publication/2026/09/25599/": "Subhra Rajat Balabantaray (2026).Gender, harassment, and safety in immersive digital spaces: A study of inequality on the metaverse. Social Sciences and Humanities Open.DOI: https://doi.org/10.1016/j.",
    "https://iimranchi.ac.in/publication/2026/09/25600/": "Hardeep Singh Mundi, Deepak Kumar, Jagan Kumar Sur (2026). Literature review of market sentiment: definitions, determinants, outcomes, and key research gaps. Asia-Pacific Journal of Business Administr",
+   "https://iimranchi.ac.in/publication/2026/10/27654/": "T P Keerthana, Arunachalam Senthilkumar, Nitesh Pandey (2026). ESG Investing: A Bibliometric Study. Sustainable Big Data Pipelines: Architectures, Energy Optimization, and Ethical Governance. Vol. 191",
+   "https://iimranchi.ac.in/publication/2026/12/27655/": "Prashant Maurya (2026). Empire in Decline: J.G. Farrell’s Trilogy. Newcastle: Cambridge Scholars Publishing. ISBN: 978-1-0364-8270-1",
    "https://iimranchi.ac.in/publication/medium/book-chapter/": "Book Chapters",
    "https://iimranchi.ac.in/publication/medium/books/": "Books Review",
    "https://iimranchi.ac.in/publication/medium/conference/": "Conference",
@@ -9568,7 +9570,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "f080cc094d739b2b612f0e6e48f002764da35507d6b7fdc82f74166272222c34",
+  "hash": "0bd6c4dfdca9d934cd017e45ab353ec2cad2930c78e7548291379e10293827a7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9682,6 +9684,8 @@
    "https://iimranchi.ac.in/publication/2026/09/25595/": "Soumick Sarker, Anima Pramanik, Sobhan Sarkar (2026). A Two-Stage Method for Detection and Distance Perception of Traffic Lights. Lecture Notes in Civil Engineering. Vol: 722 LNCE. Page: 475-466.DOI: ",
    "https://iimranchi.ac.in/publication/2026/09/25599/": "Subhra Rajat Balabantaray (2026).Gender, harassment, and safety in immersive digital spaces: A study of inequality on the metaverse. Social Sciences and Humanities Open.DOI: https://doi.org/10.1016/j.",
    "https://iimranchi.ac.in/publication/2026/09/25600/": "Hardeep Singh Mundi, Deepak Kumar, Jagan Kumar Sur (2026). Literature review of market sentiment: definitions, determinants, outcomes, and key research gaps. Asia-Pacific Journal of Business Administr",
+   "https://iimranchi.ac.in/publication/2026/10/27654/": "T P Keerthana, Arunachalam Senthilkumar, Nitesh Pandey (2026). ESG Investing: A Bibliometric Study. Sustainable Big Data Pipelines: Architectures, Energy Optimization, and Ethical Governance. Vol. 191",
+   "https://iimranchi.ac.in/publication/2026/12/27655/": "Prashant Maurya (2026). Empire in Decline: J.G. Farrell’s Trilogy. Newcastle: Cambridge Scholars Publishing. ISBN: 978-1-0364-8270-1",
    "https://iimranchi.ac.in/publication/medium/book-chapter/": "Book Chapters",
    "https://iimranchi.ac.in/publication/medium/books/": "Books Review",
    "https://iimranchi.ac.in/publication/medium/conference/": "Conference",
@@ -9978,7 +9982,11 @@
    "508c88025d",
    "2b6892619a",
    "364d37441d",
-   "189be36cb2"
+   "189be36cb2",
+   "a736e83507",
+   "fb63393cad",
+   "2a9b413355",
+   "1f80220c98"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10122,23 +10130,22 @@
    "Akshad Padmawar, M S Vikram, and Yamini Tumu secured the 3rd position nationally in the Finshots x IIM Lucknow equity research case competition on Ditto.",
    "22 November 2026",
    "IPM 2025-30",
+   "Prashant Maurya (2026). Empire in Decline: J.G. Farrell’s Trilogy. Newcastle: Cambridge Scholars Publishing. ISBN: 978-1-0364-8270-1",
+   "8 December 2026",
+   "Books Review",
+   "T P Keerthana, Arunachalam Senthilkumar, Nitesh Pandey (2026). ESG Investing: A Bibliometric Study. Sustainable Big Data Pipelines: Architectures, Energy Optimization, and Ethical Governance. Vol. 191, pp. 359-372 DOI:https://doi.org/10.1007/978-3-032-19498-5_33",
+   "6 October 2026",
+   "Book Chapters",
    "Hardeep Singh Mundi, Deepak Kumar, Jagan Kumar Sur (2026). Literature review of market sentiment: definitions, determinants, outcomes, and key research gaps. Asia-Pacific Journal of Business Administration. Page: 1-24. DOI: https://doi.org/10.1108/APJBA-11-2024-0616",
    "19 September 2026",
-   "Books Review",
    "Subhra Rajat Balabantaray (2026).Gender, harassment, and safety in immersive digital spaces: A study of inequality on the metaverse. Social Sciences and Humanities Open.DOI: https://doi.org/10.1016/j.ssaho.2026.103536",
    "Soumick Sarker, Anima Pramanik, Sobhan Sarkar (2026). A Two-Stage Method for Detection and Distance Perception of Traffic Lights. Lecture Notes in Civil Engineering. Vol: 722 LNCE. Page: 475-466.DOI: https://doi.org/10.1007/978-981-96-9642-0_36",
    "Conference",
    "Soumick Sarker, Anima Pramanik, Sobhan Sarkar, Indranil Bose (2026). OptiTrackEx: A Deep Learning Approach to Real Time Vehicle Collision Detection. Lecture Notes in Civil Engineering. Vol: 722 LNCE. Page: 445-455.DOI: https://doi.org/10.1007/978-981-96-9642-0_35",
    "Ishita Luharuka, Ansh Varshney, Sobhan Sarkar, Indranil Bose (2026). V-SVM: A VGG19-based Support Vector Machine for Early Detection of Parkinson’s Disease. Lecture Notes in Mechanical Engineering. Page: 169-177.DOI: https://doi.org/10.1007/978-981-95-6179-7_12",
    "Rakhi Singh (2026). Sustainable Workplaces and Talent Retention Across Generations. Nurturing Intelligent Automation: A Roadmap to Transforming HR for Building Resilient Organizations in Industry 5.0. Page: 61-75 DOI: https://doi.org/10.1108/978-1-80686-813-120261004",
-   "Book Chapters",
    "Sibanjan Debeeprasad Das, Pradip Kumar Bala (2026). Responsible AI Implementation Strategies Within Educational Administration. Strategies for Responsible AI Infrastructures Within Educational Administration. Page: 283-302.DOI: https://doi.org/10.4018/979-8-2600-0467-8.ch010",
    "Prateek Dirghangi (2026). Corporate Universities and Strategic Talent Architecture in the Indian Banking Industry. Cases on Talent Strategy in a VUCA Economy. Page: 185-216.DOI: https://doi.org/10.4018/979-8-3373-5776-8.ch007",
-   "Ponymythili Muralidharan, Deva Rangarajan, Arun Sharma, Rajeshwari Krishnamurthy & Shibashish Chakraborty (2026). Examining the antecedents and manifestations of customer advocacy by salespeople. Journal of Personal Selling & Sales Management.",
-   "14 September 2026",
-   "Journal Articles",
-   "Priya Premi, Keyoor Purani (2026). Confiding in a maven or a charmer? Impression management behavior of artificially intelligent conversational agents and consumer self-disclosure. European Journal of Marketing 1–32.",
-   "19 August 2026",
    "Learning For All",
    "Inclusive learning programme catering to diverse learners and fostering accessible education.",
    "Young Changemakers Programme",
@@ -15673,9 +15680,9 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "down_alert_at": "2026-12-07T04:45:48.714294+00:00",
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15735,7 +15742,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15850,7 +15857,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-07T04:31:05.919464+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
