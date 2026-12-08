@@ -1700,7 +1700,8 @@
    "2a95294785",
    "13e9b3b0da",
    "7e7e50bf8a",
-   "ddc53ea925"
+   "ddc53ea925",
+   "b781f98472"
   ],
   "text": [
    "Joint Integrated Programme in Management Admission Test (JIPMAT) | National Testing Agency | India",
@@ -1778,7 +1779,7 @@
    ",",
    "Ministry of Electronics & Information Technology",
    ", Government of India",
-   "05.12.2026"
+   "08.12.2026"
   ],
   "via": "direct"
  },
@@ -13977,7 +13978,7 @@
  "https://news.iimu.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "1ae679ece9c23115aad9603610ede1f1697e6e4e20075401df0a6cc262998276",
+  "hash": "29089cbbfb2a3d0ff9fcca8477094617505359a2c85473b4fa35a72c6cbf473d",
   "links": {
    "https://iimu.ac.in/": "",
    "https://news.iimu.ac.in/": "IIMU News",
@@ -14195,6 +14196,7 @@
    "https://news.iimu.ac.in/prof-gopinath-annadurais-research-paper-august-2026/": "Prof. Gopinath Annadurai’s Research Paper titled “First-Generation Status as a Criterion for Affirmative Action: Education and Labour Market Effects of a Tuition Waiver in India” has been accepted for",
    "https://news.iimu.ac.in/prof-gopinath-may-2026/": "Prof. Gopinath Annadurai’s co-authored research paper titled “Safer Among Their Own Caste? Everyday Discrimination and Mental Health among Community-Dwelling Older Adults in Rural India” has been acce",
    "https://news.iimu.ac.in/prof-govind-k-march-2026/": "Prof. Govind Kumawat’s Research Paper “Dynamic Capacity Allocation under Service-Dependent Demand and Market Exit Risk” has been accepted for publication in the European Journal of Operational Researc",
+   "https://news.iimu.ac.in/prof-govind-kumawat-research-paper-december-08-2026/": "Prof. Govind Kumawat’s Research Paper titled “Dynamic Post-Harvest Inventory and Financing Decisions under Warehouse Receipt Financing” has been accepted for publication in the academic journal Intern",
    "https://news.iimu.ac.in/prof-govind-kumawat-research-paper-may-14-2026/": "Prof. Govind Kumawat’s Research Paper titled “Dynamic Order Assignment under Warehouse Disruption Risks: A Switching-Curve Policy, Heuristics, and Insights” has been accepted for publication in the ac",
    "https://news.iimu.ac.in/prof-harish-kamal-dec-2025/": "IIM Udaipur congratulates Prof. Harish Kamal on his paper “Does an Exclusive Relationship with Government Banks Matter During a Climate Shock?” being accepted for publication in the Review of Finance.",
    "https://news.iimu.ac.in/prof-harsh-jha-march-2026/": "Prof. Harsh Kumar Jha’s Research Paper titled “Hostile Frame Takeover: Co-opting the Security Frame in the Nuclear Energy Debate” has been accepted for publication in the academic journal, Academy of ",
@@ -14740,7 +14742,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "22995428f781f273c0882ff4b721b4af34f827c4d2ad284f29f3bbff1053b7c2",
+  "hash": "33bbf23293dfcf1307b92605a4c0673907622a3b4eb174f265ecf3d08ae81463",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15620,6 +15622,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261205124428.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261208150038.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -15688,7 +15691,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": true,
-  "fails": 23,
+  "fails": 24,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15748,7 +15751,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 20,
+  "fails": 21,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15863,7 +15866,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 20,
+  "fails": 21,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16595,7 +16598,7 @@
  "https://www.iimj.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "81d6d7c4b7c9aa71dcfb3a8f841bf4be96137b5d3563acf9cdec1830e110ae5a",
+  "hash": "71c907fc62d2a4c3b06b84a7fdd6b996071a7266f5768c1f715740a9be07a0e6",
   "links": {
    "https://edegrees.iimj.ac.in/executive-mba/?utm_content=iimj-embapartner_referralprograms_list": "View More",
    "https://edegrees.iimj.ac.in/online-bba/?utm_content=iimj-ebbapartner_referralprograms_list": "View More",
@@ -18912,7 +18915,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": true,
-  "fails": 4,
+  "fails": 5,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
@@ -19160,7 +19163,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "8e33375f44a05faba9c3238ce9087c138aec5895b1e3514b909ff4bfda024519",
+  "hash": "866248b41d139c3f1d443cc83dba83a5dbfc1f8beab03e323dad1afec20e7c86",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Ahmedabad",
