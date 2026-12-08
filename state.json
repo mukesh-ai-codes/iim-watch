@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "844a81fbb0277cd7e5700c9403cb4cad97049c5936d5bbdcee896cade9b2356b",
+  "hash": "5d64599c5ae828558b8b7c971265cbdd5ae6a9a1b96e0a1a09f2eede2e2f366e",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -975,6 +975,7 @@
    "https://christuniversity.in/events/37581": "Dec 07 2026 Prof. Carol D. Ryff – Scholar in Residence (7–18 December 2026) 07 Dec - 18 Dec 09:00 AM - 06:00 AM Bangalore Central Campus",
    "https://christuniversity.in/events/37606": "Dec 09 2026 Masterclass with Budding Chef Nihal S 09 Dec 03:00 PM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37608": "Dec 09 2026 Christmas Holy Mass 2026 09 Dec 11:45 AM - 12:45 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37610": "Dec 09 2026 Talk on Caustics: How Collartz Conjecture Reflects onto Physics 09 Dec 02:00 PM - 03:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -1779,7 +1780,7 @@
    ",",
    "Ministry of Electronics & Information Technology",
    ", Government of India",
-   "05.12.2026"
+   "08.12.2026"
   ],
   "via": "direct"
  },
@@ -15691,7 +15692,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": true,
-  "fails": 25,
+  "fails": 26,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15751,7 +15752,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 22,
+  "fails": 23,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15866,7 +15867,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 22,
+  "fails": 23,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16019,7 +16020,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "4e0ad532cb9b50e92302791dd0c4efe28d86fa6c404f0e1901fc200058881c96",
+  "hash": "8caaebab64a4993c33c83b5e0d34864d9a96b1bead08a9acddd7c9072f8f8edd",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18915,7 +18916,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": true,
-  "fails": 6,
+  "fails": 7,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
@@ -19163,7 +19164,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "866248b41d139c3f1d443cc83dba83a5dbfc1f8beab03e323dad1afec20e7c86",
+  "hash": "e63839b64251e3fce3d5db67a1dcfcd836b904540e3d9070fc0f5e2bc467d28b",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Ahmedabad",
