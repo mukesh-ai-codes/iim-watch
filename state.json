@@ -2499,7 +2499,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-04T13:15:50.581906+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -9432,7 +9432,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "a23ad7a79cb0fb03718c43b491a038d31640022db97e3e1fd5774317e634782a",
+  "hash": "487faef0c8762dff16a00b65e8453307f2a79484a9edc5ca79574b080571c840",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9512,6 +9512,8 @@
    "https://iimranchi.ac.in/media-coverage/2026/11/27297/": "CCL, IIM Ranchi Join Hands to Strengthen Executive Leadership Skills",
    "https://iimranchi.ac.in/media-coverage/2026/12/27407/": "IIM Ranchi Hosted a Three-Day Management Development Programme on Women-Led Entrepreneurship in Jharkhand",
    "https://iimranchi.ac.in/media-coverage/2026/12/27409/": "आईआईएम रांची ने झारखंड में महिलाओं के नेतृत्व वाले उद्यमिता पर तीन दिवसीय प्रबंधन विकास कार्यक्रम आयोजित किया।",
+   "https://iimranchi.ac.in/media-coverage/2026/12/27711/": "आईआईएम रांची में उद्यमी कंवल रेखी ने साझा किये स्टार्टअप के अनुभव",
+   "https://iimranchi.ac.in/media-coverage/2026/12/27712/": "IIM Ranchi Hosts Causerie Chat with Shri. Kanwal Rekhi",
    "https://iimranchi.ac.in/media/2025/06/Home-Page-Video-1.mp4": "Video 6",
    "https://iimranchi.ac.in/media/2025/06/IIM-Ranchi-Logo-White-1024x714-1.png": "Image 9",
    "https://iimranchi.ac.in/media/2025/11/AMBA-1024x301.webp": "Image 10",
@@ -9584,7 +9586,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "a23ad7a79cb0fb03718c43b491a038d31640022db97e3e1fd5774317e634782a",
+  "hash": "487faef0c8762dff16a00b65e8453307f2a79484a9edc5ca79574b080571c840",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9664,6 +9666,8 @@
    "https://iimranchi.ac.in/media-coverage/2026/11/27297/": "CCL, IIM Ranchi Join Hands to Strengthen Executive Leadership Skills",
    "https://iimranchi.ac.in/media-coverage/2026/12/27407/": "IIM Ranchi Hosted a Three-Day Management Development Programme on Women-Led Entrepreneurship in Jharkhand",
    "https://iimranchi.ac.in/media-coverage/2026/12/27409/": "आईआईएम रांची ने झारखंड में महिलाओं के नेतृत्व वाले उद्यमिता पर तीन दिवसीय प्रबंधन विकास कार्यक्रम आयोजित किया।",
+   "https://iimranchi.ac.in/media-coverage/2026/12/27711/": "आईआईएम रांची में उद्यमी कंवल रेखी ने साझा किये स्टार्टअप के अनुभव",
+   "https://iimranchi.ac.in/media-coverage/2026/12/27712/": "IIM Ranchi Hosts Causerie Chat with Shri. Kanwal Rekhi",
    "https://iimranchi.ac.in/media/2025/06/Home-Page-Video-1.mp4": "Video 6",
    "https://iimranchi.ac.in/media/2025/06/IIM-Ranchi-Logo-White-1024x714-1.png": "Image 9",
    "https://iimranchi.ac.in/media/2025/11/AMBA-1024x301.webp": "Image 10",
@@ -10004,7 +10008,9 @@
    "ea0d08aa7f",
    "5bbf9ec269",
    "e3df84db5c",
-   "aa9b705b12"
+   "aa9b705b12",
+   "f311c74fcd",
+   "e60bbb3f3c"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10188,14 +10194,14 @@
    "Raconteur: Volume 12.3 (Q4 2025)",
    "3 February 2026",
    "Media Coverage",
+   "IIM Ranchi Hosts Causerie Chat with Shri. Kanwal Rekhi",
+   "आईआईएम रांची में उद्यमी कंवल रेखी ने साझा किये स्टार्टअप के अनुभव",
    "आईआईएम रांची ने झारखंड में महिलाओं के नेतृत्व वाले उद्यमिता पर तीन दिवसीय प्रबंधन विकास कार्यक्रम आयोजित किया।",
    "4 December 2026",
    "IIM Ranchi Hosted a Three-Day Management Development Programme on Women-Led Entrepreneurship in Jharkhand",
    "CCL, IIM Ranchi Join Hands to Strengthen Executive Leadership Skills",
    "30 November 2026",
    "IIM Ranchi Observes Constitution Day with Focus on Constitutional Values & Nation-Building",
-   "सीसीएल और आईआईएम रांची के बीच ऐतिहासिक एमओयू , 240 अधिकारियों को मिलेगा नेतृत्व बिकास प्रशिक्षण",
-   "आईआईएम रांची में संविधान दिवस पर कार्यक्रम आयोजित",
    "भारतीय प्रबन्धन संस्थान राँची",
    "Indian Institute of Management Ranchi",
    "Admissions",
@@ -14759,7 +14765,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "33bbf23293dfcf1307b92605a4c0673907622a3b4eb174f265ecf3d08ae81463",
+  "hash": "91e5e522e2cea3456400357f96c3070e9408606944c3133452100c925b16ed93",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15640,6 +15646,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261208150038.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261208203717.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -15708,7 +15715,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": true,
-  "fails": 45,
+  "fails": 46,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15768,7 +15775,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 42,
+  "fails": 43,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15883,7 +15890,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 42,
+  "fails": 43,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18935,7 +18942,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": true,
-  "fails": 26,
+  "fails": 27,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
