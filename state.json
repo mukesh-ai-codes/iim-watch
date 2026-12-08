@@ -4657,7 +4657,7 @@
  "https://iimj.ac.in/programs/ipm/ipm-admission-policy.php": {
   "down_open": false,
   "fails": 0,
-  "hash": "bbe4cb7dc15631d1fc9eab030a1656a364b8655e306d21c4af7483990b974d44",
+  "hash": "931f120ce969354d7ee3272428a4083a9f727dc0edfb50564bd1464bdab6cb5a",
   "links": {
    "https://ebba.iimj.ac.in/": "How to Apply",
    "https://edegrees.iimj.ac.in/executive-mba/?utm_content=iimj-embapartner_referralprograms_list": "Executive MBA",
@@ -4768,6 +4768,7 @@
    "https://www.iimj.ac.in/programs/bba/importantlink-leh.php": "Important Links-Leh",
    "https://www.iimj.ac.in/programs/bba/team-leh.php": "Team",
    "https://www.iimj.ac.in/programs/doctoral-program.php": "PhD",
+   "https://www.iimj.ac.in/programs/doctoral-program/academic_calendar_fulltime_phd2026.php": "Academic Calendar for Ph.D. (Full-Time) Batch 2026",
    "https://www.iimj.ac.in/programs/doctoral-program/academic_calendar_phd2026.php": "Academic Calendar for Ph.D. (Working Professionals) Batch 2026",
    "https://www.iimj.ac.in/programs/doctoral-program/eligibility-criteria.php": "Eligibility Criteria",
    "https://www.iimj.ac.in/programs/doctoral-program/fees-and-financing.php": "Fees & Financing",
@@ -5172,7 +5173,8 @@
    "d35f2b98ed",
    "bf124d0033",
    "62527c1e34",
-   "67fba2f357"
+   "67fba2f357",
+   "2424765f9f"
   ],
   "text": [
    "Home | Official Website of IIM Jammu| Indian Institute of Management Jammu",
@@ -5340,6 +5342,7 @@
    "How to Apply",
    "Sample Question Paper : IIMJ-RAT",
    "Format for Recommendation/NOC Letter",
+   "Academic Calendar for Ph.D. (Full-Time) Batch 2026",
    "Academic Calendar for Ph.D. (Working Professionals) Batch 2026",
    "Ph.D. (Full Time & Working Professionals) Academic Calendar 2024-25",
    "IPM",
@@ -9571,7 +9574,7 @@
  },
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "a9df9d7588b9842c9606686d0515104fb06fb3b7ab40beca1405c5983465e0bc",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -15677,7 +15680,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": true,
-  "fails": 7,
+  "fails": 8,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15737,7 +15740,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 4,
+  "fails": 5,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15852,7 +15855,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 4,
+  "fails": 5,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
