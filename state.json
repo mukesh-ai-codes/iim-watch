@@ -15674,8 +15674,8 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-07T04:45:48.714294+00:00",
   "down_open": false,
-  "fails": 2,
-  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
+  "fails": 0,
+  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15708,6 +15708,7 @@
    "68771a79eb"
   ],
   "text": [
+   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -15733,7 +15734,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-05T19:45:50.246571+00:00",
   "down_open": false,
-  "fails": 162,
+  "fails": 163,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15848,7 +15849,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-07T04:31:05.919464+00:00",
   "down_open": false,
-  "fails": 72,
+  "fails": 73,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16001,7 +16002,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "24e10155df96e2cdbd109433fffbb917c5f2136b4e2ec50d39c4733e48a35506",
+  "hash": "8af8a72fb4a299b91c09664a7ff11a7edccee2f9fcd7eb93302a4fb702b81f9e",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16193,7 +16194,7 @@
  "https://www.iift.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "691a593b03f13f9474c7cc9353b061df61abec8df255cab8ba1cc72291846aae",
+  "hash": "08b8cfe74bbcfdc8b78253c52cf4e10f7f2bc90affdcb181592dc116ec1622b3",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
    "https://cc.iift.ac.in/library/index.asp": "Library Resources",
@@ -19094,7 +19095,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d412dd8de20ac7ef71c4735d829eaf62fb7d3d0f021dd0433ce9913707af8ef2",
+  "hash": "8e33375f44a05faba9c3238ce9087c138aec5895b1e3514b909ff4bfda024519",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Sanand, Ahmedabad",
