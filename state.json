@@ -15706,7 +15706,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": true,
-  "fails": 42,
+  "fails": 43,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15766,7 +15766,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 39,
+  "fails": 40,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15881,7 +15881,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 39,
+  "fails": 40,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16034,7 +16034,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "982b5ac924a23c72e9877e5e31ff27f96338df3dbbd067ab12825e9a471761b5",
+  "hash": "24e10155df96e2cdbd109433fffbb917c5f2136b4e2ec50d39c4733e48a35506",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16350,7 +16350,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "e4633522541ccafdaebf46926f7f5840fd18be9e0621514b8cd7ffa6311a02b9",
+  "hash": "9687233b491f0a2a7354c13ed04afa5c40b2af101d2fb844ffd1a0edf2f8c499",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16382,7 +16382,7 @@
    "https://www.iimb.ac.in/annual-reports": "Annual Reports",
    "https://www.iimb.ac.in/archives/": "IIMB Archives",
    "https://www.iimb.ac.in/areas": "Areas",
-   "https://www.iimb.ac.in/bengaluru-Jatre-2026": "11 th Dec - 12 th Dec IIM Bangalore to bring the city’s soul to life with ‘Bengaluru Jatre 2026’ on 11-12 December 2026 Read More",
+   "https://www.iimb.ac.in/bengaluru-Jatre-2026": "11 th Dec IIM Bangalore to bring the city’s soul to life with ‘Bengaluru Jatre 2026’ on 11-12 December 2026 Read More",
    "https://www.iimb.ac.in/calendar-2026/": "Holiday Calendar 2026",
    "https://www.iimb.ac.in/campus_tour": "Campus Tour",
    "https://www.iimb.ac.in/ccgs-conference-corporate-governance-sustainability-2026": "“Will this company still be here, still be trusted, 20 years from now?”: Kris Gopalakrishnan on why governance must look beyond compliance",
@@ -16431,7 +16431,7 @@
    "https://www.iimb.ac.in/iim-act-rules": "IIM Act and Rules",
    "https://www.iimb.ac.in/iimb-advances-india-indonesia-ai-economic-transformation": "IIM Bangalore advances India-Indonesia cooperation on AI and economic transformation",
    "https://www.iimb.ac.in/iimb-faculty-write-thought-leadership-articles": "Thought Leadership Articles",
-   "https://www.iimb.ac.in/iimb-host-india-strategy-conference-2026": "13 th Dec - 15 th Dec IIM Bangalore to host 2026 edition of India Strategy Conference from 13-15 December Read More",
+   "https://www.iimb.ac.in/iimb-host-india-strategy-conference-2026": "13 th Dec IIM Bangalore to host 2026 edition of India Strategy Conference from 13-15 December Read More",
    "https://www.iimb.ac.in/iimb-igbc-green-campus-rating-system": "IIM Bangalore sets a new benchmark in green campus excellence",
    "https://www.iimb.ac.in/iimb-joins-cobs": "Council on Business & Society (CoBS)",
    "https://www.iimb.ac.in/iimb-research": "Research",
@@ -16525,7 +16525,7 @@
    "https://www.iimb.ac.in/index.php/user/119/venkatesh-panchapagesan": "Dean Administration",
    "https://www.iimb.ac.in/index.php/user/86/mukta-kulkarni": "Dean Programmes",
    "https://www.iimb.ac.in/internationalization": "Internationalization",
-   "https://www.iimb.ac.in/ispma-2027": "11 th Feb - 13 th Feb Centre for Software and IT Management (CSITM) to host the 9th India Software Product Management Summit Read More",
+   "https://www.iimb.ac.in/ispma-2027": "11 th Feb Centre for Software and IT Management (CSITM) to host the 9th India Software Product Management Summit Read More",
    "https://www.iimb.ac.in/job-opportunities": "Job Opportunities",
    "https://www.iimb.ac.in/madhurya-pgppm-student-selected-unog": "PGPPM student selected for 64th UN Graduate Study Programme in Geneva",
    "https://www.iimb.ac.in/marketing": "Marketing",
@@ -16534,7 +16534,7 @@
    "https://www.iimb.ac.in/mgnf": "Mahatma Gandhi National Fellowship",
    "https://www.iimb.ac.in/mijsc/": "Mizuho India Japan Study Centre",
    "https://www.iimb.ac.in/nirf-india-rankings": "NIRF",
-   "https://www.iimb.ac.in/node/10200": "18 th Jan - 21 st Jan Centre for Teaching & Learning invites applications for Doctoral Consortium on Teaching 2027 Read More",
+   "https://www.iimb.ac.in/node/10200": "18 th Jan Centre for Teaching & Learning invites applications for Doctoral Consortium on Teaching 2027 Read More",
    "https://www.iimb.ac.in/node/11002": "3 rd Dec Research & Publications Office to host seminar on ‘Limits to VAT Self-Enforcement: Role of Network Frictions in Compliance’ Read More",
    "https://www.iimb.ac.in/node/11017": "16 th Dec Research & Publications Office to host seminar on ‘Order revealed: Median and kth-rank choice without a given line’ on 16 December Read More",
    "https://www.iimb.ac.in/node/11552": "Research & Publications Office at IIMB inaugurates the Winter Research Methodology Workshop 2026",
@@ -16553,12 +16553,12 @@
    "https://www.iimb.ac.in/node/7313": "IIMB hosts imaginATe showcase featuring ten ventures led by entrepreneurs with disabilities",
    "https://www.iimb.ac.in/node/7315": "Office of Diversity & Inclusion at IIM Bangalore releases a song on International Day of Persons with Disabilities",
    "https://www.iimb.ac.in/node/7337": "30 th Nov Research & Publications Office to host seminar on ‘Economic Benchmarks, Material Disadvantage and Redistributive Preferences’ on 30 November Read More",
-   "https://www.iimb.ac.in/node/757": "11 th Mar - 14 th Mar CSITM to host first Doctoral Consortium under InCIS 2027 on 11th March Read More",
+   "https://www.iimb.ac.in/node/757": "11 th Mar CSITM to host first Doctoral Consortium under InCIS 2027 on 11th March Read More",
    "https://www.iimb.ac.in/node/762": "12 th Dec IIM Bangalore to host AIB South Asia Chapter & AIB Sustainability Shared Interest Group paper development workshop Read More",
    "https://www.iimb.ac.in/node/768": "1 st Dec CSITM to host 'The India Lens: Building Theory from Indian Phenomena', a two-day Scholarly Advancement Mentorship Workshop Read More",
    "https://www.iimb.ac.in/node/7716": "14 th Dec Research & Publications Office to host seminar on ‘The Fault in Our Stars: Star Ratings Boost Product Appeal but Reduce Perceived Quality Gaps’ on 14 December Read More",
    "https://www.iimb.ac.in/node/780": "26 th Nov Centre for Capital Markets & Risk Management to conduct Bloomberg certificate programme on 26 & 27 November Read More",
-   "https://www.iimb.ac.in/node/833": "11 th Jan - 12 th Jan IIM Bangalore to host 18th IMR Doctoral Conference on 11-12 January 2027 Read More",
+   "https://www.iimb.ac.in/node/833": "11 th Jan IIM Bangalore to host 18th IMR Doctoral Conference on 11-12 January 2027 Read More",
    "https://www.iimb.ac.in/node/9855": "Photo Gallery",
    "https://www.iimb.ac.in/node/9860": "IIMB doctoral scholar Indu Poornima awarded Fulbright-Nehru Doctoral Fellowship 2026-27",
    "https://www.iimb.ac.in/organizational-behavior-human-resources-management": "Organizational Behavior & Human Resources Management",
@@ -16581,7 +16581,7 @@
    "https://www.iimb.ac.in/recent-sliders": "View all News",
    "https://www.iimb.ac.in/recruiters": "For Recruiters",
    "https://www.iimb.ac.in/reri/": "Real Estate Research",
-   "https://www.iimb.ac.in/rp-host-winter_research-methodology-workshop-2026": "9 th Dec - 12 th Dec Research & Publications Office to host Winter Research Methodology Workshop 2026 from 7 to 12 December Read More",
+   "https://www.iimb.ac.in/rp-host-winter_research-methodology-workshop-2026": "9 th Dec Research & Publications Office to host Winter Research Methodology Workshop 2026 from 7 to 12 December Read More",
    "https://www.iimb.ac.in/rti": "Right to Information",
    "https://www.iimb.ac.in/screen-reader-access": "Screen Reader Access",
    "https://www.iimb.ac.in/sitemap": "Site Map",
@@ -18933,7 +18933,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": true,
-  "fails": 23,
+  "fails": 24,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
