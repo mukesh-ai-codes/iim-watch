@@ -15688,7 +15688,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": true,
-  "fails": 22,
+  "fails": 23,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15748,7 +15748,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 19,
+  "fails": 20,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15863,7 +15863,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 19,
+  "fails": 20,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -17912,7 +17912,7 @@
  "https://www.iimshillong.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c407bec8d67d3be89eb50dff96360731dd1ec99be772bf009fda2715bcfcfb41",
+  "hash": "64248450fd7db3f1e32ce33ac1ed7903b28f0bb4c1f94e7d104aca1f28efb412",
   "links": {
    "http://lms.iimshillong.ac.in/": "LMS",
    "https://alumni.iimshillong.ac.in/": "Alumni Portal",
@@ -18910,8 +18910,9 @@
   "via": "direct"
  },
  "https://www.niituniversity.in/": {
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
