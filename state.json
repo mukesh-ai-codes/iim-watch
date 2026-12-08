@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "25420cbe40cfee258cef9c4d93b72c7e021fa5a855a8a8709f2dababc31c9d53",
+  "hash": "957e30025b1bbaff49586297e2cbd0b4e38895d99c882430c1b94eb468c07d2a",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -1102,7 +1102,7 @@
  },
  "https://dbe.iimb.ac.in/admissions": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "a655e0ceceef50dc42d88b2e8b027c743bbda73acbe65e52437b8e821265d16f",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -1437,7 +1437,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -9431,7 +9431,7 @@
  },
  "https://iimranchi.ac.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "487faef0c8762dff16a00b65e8453307f2a79484a9edc5ca79574b080571c840",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9585,7 +9585,7 @@
  },
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "487faef0c8762dff16a00b65e8453307f2a79484a9edc5ca79574b080571c840",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -15715,7 +15715,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": false,
-  "fails": 5,
+  "fails": 6,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15775,7 +15775,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15890,7 +15890,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 55,
+  "fails": 56,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16235,7 +16235,7 @@
  "https://www.iift.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "08b8cfe74bbcfdc8b78253c52cf4e10f7f2bc90affdcb181592dc116ec1622b3",
+  "hash": "041122a75c1c5b36806858ba6bc256ab2d02eb7c551878759b5503316585d1e2",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
    "https://cc.iift.ac.in/library/index.asp": "Library Resources",
@@ -16249,7 +16249,7 @@
    "https://www.iift.ac.in/": "भारतीय विदेश व्यापार संस्थान INDIAN INSTITUTE OF FOREIGN TRADE (Deemed to be University)",
    "https://www.iift.ac.in/about-iift": "About IIFT",
    "https://www.iift.ac.in/administration": "Administration",
-   "https://www.iift.ac.in/admission-2027": "Admissions Open for IIFT MBA Programmes 2027–29 | MBA (International Business) | MBA (Business Analytics)",
+   "https://www.iift.ac.in/admission-2027": "IIFT2027 MBA(IB) & MBA(BA)",
    "https://www.iift.ac.in/admissions": "Contact the Admissions Office",
    "https://www.iift.ac.in/all-programme.php": "View All Programmes",
    "https://www.iift.ac.in/alumni": "Chapters (India & International)",
@@ -18942,7 +18942,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": true,
-  "fails": 39,
+  "fails": 40,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
