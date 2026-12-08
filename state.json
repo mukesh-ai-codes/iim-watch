@@ -2499,7 +2499,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-04T13:15:50.581906+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -9432,7 +9432,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "a9df9d7588b9842c9606686d0515104fb06fb3b7ab40beca1405c5983465e0bc",
+  "hash": "ed09744e4ede817ea89b8b7f933083b252f820cc95ed08f42976c6408cae5e58",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9547,6 +9547,8 @@
    "https://iimranchi.ac.in/publication/2026/09/25599/": "Subhra Rajat Balabantaray (2026).Gender, harassment, and safety in immersive digital spaces: A study of inequality on the metaverse. Social Sciences and Humanities Open.DOI: https://doi.org/10.1016/j.",
    "https://iimranchi.ac.in/publication/2026/09/25600/": "Hardeep Singh Mundi, Deepak Kumar, Jagan Kumar Sur (2026). Literature review of market sentiment: definitions, determinants, outcomes, and key research gaps. Asia-Pacific Journal of Business Administr",
    "https://iimranchi.ac.in/publication/2026/10/27654/": "T P Keerthana, Arunachalam Senthilkumar, Nitesh Pandey (2026). ESG Investing: A Bibliometric Study. Sustainable Big Data Pipelines: Architectures, Energy Optimization, and Ethical Governance. Vol. 191",
+   "https://iimranchi.ac.in/publication/2026/10/27686/": "Surabhi Singh, Shiwangi Singh, Tata Sai Vijay (2026). Entrepreneurship with/out institutions? How behavioral readiness and framework conditions combine to shape early-stage entrepreneurial activity. J",
+   "https://iimranchi.ac.in/publication/2026/10/27692/": "Santosh Dutta, Manish Bansal (2026). Converged IFRS 10 and value relevance of consolidated financial statements in emerging market: role of ownership structure and audit quality. International Journal",
    "https://iimranchi.ac.in/publication/2026/11/27658/": "Prof. Swarup Dutta and Prof. Rohit Kumar (2026). Patanjali Ayurved: Navigating Growth, Governance and Misleading Advertisement. IIM Ranchi Journal of Management Studies",
    "https://iimranchi.ac.in/publication/2026/12/27655/": "Prashant Maurya (2026). Empire in Decline: J.G. Farrell’s Trilogy. Newcastle: Cambridge Scholars Publishing. ISBN: 978-1-0364-8270-1",
    "https://iimranchi.ac.in/publication/medium/book-chapter/": "Book Chapters",
@@ -9580,7 +9582,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "a9df9d7588b9842c9606686d0515104fb06fb3b7ab40beca1405c5983465e0bc",
+  "hash": "ed09744e4ede817ea89b8b7f933083b252f820cc95ed08f42976c6408cae5e58",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9695,6 +9697,8 @@
    "https://iimranchi.ac.in/publication/2026/09/25599/": "Subhra Rajat Balabantaray (2026).Gender, harassment, and safety in immersive digital spaces: A study of inequality on the metaverse. Social Sciences and Humanities Open.DOI: https://doi.org/10.1016/j.",
    "https://iimranchi.ac.in/publication/2026/09/25600/": "Hardeep Singh Mundi, Deepak Kumar, Jagan Kumar Sur (2026). Literature review of market sentiment: definitions, determinants, outcomes, and key research gaps. Asia-Pacific Journal of Business Administr",
    "https://iimranchi.ac.in/publication/2026/10/27654/": "T P Keerthana, Arunachalam Senthilkumar, Nitesh Pandey (2026). ESG Investing: A Bibliometric Study. Sustainable Big Data Pipelines: Architectures, Energy Optimization, and Ethical Governance. Vol. 191",
+   "https://iimranchi.ac.in/publication/2026/10/27686/": "Surabhi Singh, Shiwangi Singh, Tata Sai Vijay (2026). Entrepreneurship with/out institutions? How behavioral readiness and framework conditions combine to shape early-stage entrepreneurial activity. J",
+   "https://iimranchi.ac.in/publication/2026/10/27692/": "Santosh Dutta, Manish Bansal (2026). Converged IFRS 10 and value relevance of consolidated financial statements in emerging market: role of ownership structure and audit quality. International Journal",
    "https://iimranchi.ac.in/publication/2026/11/27658/": "Prof. Swarup Dutta and Prof. Rohit Kumar (2026). Patanjali Ayurved: Navigating Growth, Governance and Misleading Advertisement. IIM Ranchi Journal of Management Studies",
    "https://iimranchi.ac.in/publication/2026/12/27655/": "Prashant Maurya (2026). Empire in Decline: J.G. Farrell’s Trilogy. Newcastle: Cambridge Scholars Publishing. ISBN: 978-1-0364-8270-1",
    "https://iimranchi.ac.in/publication/medium/book-chapter/": "Book Chapters",
@@ -9988,7 +9992,12 @@
    "feffc88e2e",
    "61303e339e",
    "a6b66074ba",
-   "d1b7c1e949"
+   "d1b7c1e949",
+   "30ebf274de",
+   "7c4b2990d6",
+   "bc53dc67f6",
+   "897a2dea45",
+   "ea0d08aa7f"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10137,6 +10146,11 @@
    "Books Review",
    "Prof. Swarup Dutta and Prof. Rohit Kumar (2026). Patanjali Ayurved: Navigating Growth, Governance and Misleading Advertisement. IIM Ranchi Journal of Management Studies",
    "Case",
+   "Santosh Dutta, Manish Bansal (2026). Converged IFRS 10 and value relevance of consolidated financial statements in emerging market: role of ownership structure and audit quality. International Journal of Accounting, Auditing and Performance Evaluation, Vol. 22, No. 4, pp. 553-583",
+   "29 October 2026",
+   "Journal Articles",
+   "Surabhi Singh, Shiwangi Singh, Tata Sai Vijay (2026). Entrepreneurship with/out institutions? How behavioral readiness and framework conditions combine to shape early-stage entrepreneurial activity. Journal of Business Venturing Insights. Vol. 26",
+   "25 October 2026",
    "T P Keerthana, Arunachalam Senthilkumar, Nitesh Pandey (2026). ESG Investing: A Bibliometric Study. Sustainable Big Data Pipelines: Architectures, Energy Optimization, and Ethical Governance. Vol. 191, pp. 359-372 DOI:https://doi.org/10.1007/978-3-032-19498-5_33",
    "6 October 2026",
    "Book Chapters",
@@ -10147,8 +10161,6 @@
    "Conference",
    "Soumick Sarker, Anima Pramanik, Sobhan Sarkar, Indranil Bose (2026). OptiTrackEx: A Deep Learning Approach to Real Time Vehicle Collision Detection. Lecture Notes in Civil Engineering. Vol: 722 LNCE. Page: 445-455.DOI: https://doi.org/10.1007/978-981-96-9642-0_35",
    "Ishita Luharuka, Ansh Varshney, Sobhan Sarkar, Indranil Bose (2026). V-SVM: A VGG19-based Support Vector Machine for Early Detection of Parkinson’s Disease. Lecture Notes in Mechanical Engineering. Page: 169-177.DOI: https://doi.org/10.1007/978-981-95-6179-7_12",
-   "Rakhi Singh (2026). Sustainable Workplaces and Talent Retention Across Generations. Nurturing Intelligent Automation: A Roadmap to Transforming HR for Building Resilient Organizations in Industry 5.0. Page: 61-75 DOI: https://doi.org/10.1108/978-1-80686-813-120261004",
-   "Sibanjan Debeeprasad Das, Pradip Kumar Bala (2026). Responsible AI Implementation Strategies Within Educational Administration. Strategies for Responsible AI Infrastructures Within Educational Administration. Page: 283-302.DOI: https://doi.org/10.4018/979-8-2600-0467-8.ch010",
    "Learning For All",
    "Inclusive learning programme catering to diverse learners and fostering accessible education.",
    "Young Changemakers Programme",
@@ -15689,7 +15701,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": true,
-  "fails": 39,
+  "fails": 40,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15749,7 +15761,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 36,
+  "fails": 37,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15864,7 +15876,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 36,
+  "fails": 37,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16332,7 +16344,7 @@
  },
  "https://www.iimb.ac.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "4bf57fc6199ab6f822a076e810afd69f447ac4cb234623b246667ac07dd7d3b6",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
@@ -18914,7 +18926,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": true,
-  "fails": 20,
+  "fails": 21,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
