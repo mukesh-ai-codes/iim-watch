@@ -14297,7 +14297,7 @@
  "https://npat.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "62e5b43e426269f87908728631b9701fceffcd2bf77f30cc2b757b56c1b1130e",
+  "hash": "ea951cb131ed2193eec442988b56c8c6aa18caca84b24fa47fc3a90047b2bb96",
   "links": {
    "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf": "View Dates",
    "https://nmims.edu/docs/2027/NPAT_NCET_MST_NLAT-2027.pdf": "View Dates",
@@ -14581,7 +14581,6 @@
    "One Exam,",
    "Countless Opportunities",
    "Commerce | Economics | Liberal Arts | Branding & Advertising | International Studies | Management | Hospitality Management",
-   "Admissions open 2027",
    "Register Now",
    "Generate OTP",
    "Select State",
@@ -14734,9 +14733,6 @@
    "Except – 1st and 3rd Saturday",
    "Email",
    "admissionenquiry@nmims.edu",
-   "Exam Related Queries",
-   "Support Number",
-   "1800 102 5138",
    "Privacy | Policy",
    "×"
   ],
@@ -15694,7 +15690,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": true,
-  "fails": 29,
+  "fails": 30,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15754,7 +15750,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 26,
+  "fails": 27,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15869,7 +15865,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 26,
+  "fails": 27,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18918,7 +18914,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": true,
-  "fails": 10,
+  "fails": 11,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
@@ -19166,7 +19162,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "e63839b64251e3fce3d5db67a1dcfcd836b904540e3d9070fc0f5e2bc467d28b",
+  "hash": "395e090956de925ef88a4da52f43c919b61ec738258641f2070573b3954b9392",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Ahmedabad",
