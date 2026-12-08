@@ -12341,7 +12341,10 @@
    "2caf3cf117",
    "339c1ea94b",
    "0eb5ed506e",
-   "917bcf00a5"
+   "917bcf00a5",
+   "c0c4f344ed",
+   "dfe1f08b85",
+   "cf8e7904ef"
   ],
   "text": [
    "Top BBA colleges in India | JGBS | JGU",
@@ -12438,13 +12441,13 @@
    "For all official information and admission-related queries, please contact the Admissions Office directly and apply only through the University’s official website:",
    "www.jgu.edu.in",
    "Tuition Fees*",
-   ": 5,00,000/- (INR per annum)",
+   ": 5,25,000/- (INR per annum)",
    "Particulars",
    "Amount in (Rs.)",
    "Accommodation Charges*",
-   "2,31,100 per annum",
+   "2,32,000 per annum",
    "Other Allied Services Charges* (Other Allied Services including but not limited to food, Laundry, Security Services, Housekeeping charges, electricity etc.)*",
-   "1,24,900 per annum",
+   "1,53,000 per annum",
    "Refundable Security Deposit** (One time payment)",
    "50,000",
    "*The Tuition fee, accommodation charges and other allied service charges are subject to an annual increase of ten percent (10%).",
@@ -12790,7 +12793,10 @@
    "2caf3cf117",
    "339c1ea94b",
    "0eb5ed506e",
-   "917bcf00a5"
+   "917bcf00a5",
+   "e1214434a1",
+   "dfe1f08b85",
+   "cf8e7904ef"
   ],
   "text": [
    "BBA MBA Integrated Course | JGBS | O.P. Jindal Global University",
@@ -12888,13 +12894,13 @@
    "For all official information and admission-related queries, please contact the Admissions Office directly and apply only through the University’s official website:",
    "www.jgu.edu.in",
    "Tuition Fees*",
-   ": 4,50,000/- (INR per annum)",
+   ": 5,00,000/- (INR per annum)",
    "Particulars",
    "Amount in (Rs.)",
    "Accommodation Charges*",
-   "2,31,100 per annum",
+   "2,32,000 per annum",
    "Other Allied Services Charges* (Other Allied Services including but not limited to food, Laundry, Security Services, Housekeeping charges, electricity etc.)*",
-   "1,24,900 per annum",
+   "1,53,000 per annum",
    "Refundable Security Deposit** (One time payment)",
    "50,000",
    "*The Tuition fee, accommodation charges and other allied service charges are subject to an annual increase of ten percent (10%).",
@@ -14733,7 +14739,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c9a2f7d8d0247494cc70167e1a8d7ac85967ddd80d309a0ccea6a844d87c1862",
+  "hash": "d8a6eac6825cc4e5094b459e11ea903a8c8e2bd240fbe608abd419cd2e1f9c00",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15681,7 +15687,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": true,
-  "fails": 10,
+  "fails": 11,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15741,7 +15747,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 7,
+  "fails": 8,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15856,7 +15862,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 7,
+  "fails": 8,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -17310,7 +17316,7 @@
  },
  "https://www.iiml.ac.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "43176b0b39cc9ae02050d7575bef379f4c09cbaedab2f0e6ed8d660e69035123",
   "links": {
    "http://www.iiml.ac.in/admission/mdp/mdpCalendar": "Short Duration Programmes",
