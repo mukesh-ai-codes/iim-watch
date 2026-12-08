@@ -10906,7 +10906,7 @@
  "https://iimsambalpur.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c7deac13006764f1efb4c410494c290adbb4769d9bd9cd61e42227434c92ef75",
+  "hash": "c406971723bf4590c2fa468bdb16967a65dbe5bc327c177d99502be43d6f3dc4",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -11023,7 +11023,7 @@
  "https://iimsambalpur.ac.in/?p=17022": {
   "down_open": false,
   "fails": 0,
-  "hash": "c7deac13006764f1efb4c410494c290adbb4769d9bd9cd61e42227434c92ef75",
+  "hash": "c406971723bf4590c2fa468bdb16967a65dbe5bc327c177d99502be43d6f3dc4",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -11778,10 +11778,9 @@
    "Visit of Hon'ble Prime Minister Shri Narendra Modi to the Inauguration of Permanent Campus of IIM Sambalpur",
    "◆",
    "MBA-BA 2026-28 Admissions Policy",
-   "NEW",
-   "Explore Old Website",
    "MBA 2026-28 Admissions Policy",
    "IIM Sambalpur Foundation Stone Laying on 2nd Jan 2021 Gallery",
+   "NEW",
    "Result : List of Provisionally Shortlisted Candidates for PhD (Full-time) Admission 2026",
    "Advertisement for Non-Teaching Staff Recruitment for IIM Sambalpur (Delhi Centre)",
    "Last date for submission of applications for the Ex-PhD IIM Sambalpur & DBA IAE Bordeaux University School of Management (Dual Degree/Co -Diplomation ) has been extended to 15th September 2026.",
@@ -15690,7 +15689,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-08T05:01:33.922881+00:00",
   "down_open": true,
-  "fails": 35,
+  "fails": 36,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15750,7 +15749,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 32,
+  "fails": 33,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15865,7 +15864,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-08T05:45:51.763261+00:00",
   "down_open": true,
-  "fails": 32,
+  "fails": 33,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16597,8 +16596,9 @@
  "https://www.iimj.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "71c907fc62d2a4c3b06b84a7fdd6b996071a7266f5768c1f715740a9be07a0e6",
+  "hash": "ccd12d3dc88f90b08cbca8ff3053096a0371656b5a26392d15fc458647b890ee",
   "links": {
+   "https://edegrees.iimj.ac.in/executive-mba/": "Executive MBA 2026 Application form (Winter Cycle)",
    "https://edegrees.iimj.ac.in/executive-mba/?utm_content=iimj-embapartner_referralprograms_list": "View More",
    "https://edegrees.iimj.ac.in/online-bba/?utm_content=iimj-ebbapartner_referralprograms_list": "View More",
    "https://payments.iimj.ac.in/": "Online Payment Portal",
@@ -18914,7 +18914,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": true,
-  "fails": 16,
+  "fails": 17,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
