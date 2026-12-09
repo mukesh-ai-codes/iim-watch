@@ -9433,7 +9433,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "22a759d14e2bccefaf8d3a087774880db68668d8dfe405111458a758d4eaf405",
+  "hash": "07f516c4353cf954fcbee6eb335aabb30e1fa5516a5974e4e136737e1ae8ad42",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9575,6 +9575,7 @@
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
    "https://iimranchi.ac.in/tender/": "Tender",
    "https://iimranchi.ac.in/tender/2026/11/26589/": "Providing Integrated Services of Catering, Housekeeping, Manpower & Hospitality Management Services at IIM Ranchi",
+   "https://iimranchi.ac.in/tender/2026/12/26474/": "NOTICE INVITING TENDER FOR Supply of Bajaj Outdoor Lights & Allied Accessories.",
    "https://iimranchi.ac.in/tender/2026/12/27591/": "Notice Inviting Tender for Supply and Fixing of Precast RCC Three-Seater Garden Bench at IIM Ranchi",
    "https://iimranchi.ac.in/tender/2026/12/27696/": "Cancellation Notice of ‘Providing Integrated Services of Catering, Housekeeping, Manpower and Hospitality Management Services at IIM Ranchi’",
    "https://iimranchi.ac.in/website-policies-disclosures/": "Website Policies & Disclosure",
@@ -9588,7 +9589,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "22a759d14e2bccefaf8d3a087774880db68668d8dfe405111458a758d4eaf405",
+  "hash": "07f516c4353cf954fcbee6eb335aabb30e1fa5516a5974e4e136737e1ae8ad42",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9730,6 +9731,7 @@
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
    "https://iimranchi.ac.in/tender/": "Tender",
    "https://iimranchi.ac.in/tender/2026/11/26589/": "Providing Integrated Services of Catering, Housekeeping, Manpower & Hospitality Management Services at IIM Ranchi",
+   "https://iimranchi.ac.in/tender/2026/12/26474/": "NOTICE INVITING TENDER FOR Supply of Bajaj Outdoor Lights & Allied Accessories.",
    "https://iimranchi.ac.in/tender/2026/12/27591/": "Notice Inviting Tender for Supply and Fixing of Precast RCC Three-Seater Garden Bench at IIM Ranchi",
    "https://iimranchi.ac.in/tender/2026/12/27696/": "Cancellation Notice of ‘Providing Integrated Services of Catering, Housekeeping, Manpower and Hospitality Management Services at IIM Ranchi’",
    "https://iimranchi.ac.in/website-policies-disclosures/": "Website Policies & Disclosure",
@@ -10008,7 +10010,8 @@
    "a6b66074ba",
    "d1b7c1e949",
    "641d1c9adc",
-   "6b79a4b528"
+   "6b79a4b528",
+   "57afcad26d"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10082,13 +10085,12 @@
    "18",
    "Announcements",
    "View All",
-   "|| Notice regarding PI date || Manager (Academics) ||",
+   "NOTICE INVITING TENDER FOR Supply of Bajaj Outdoor Lights & Allied Accessories.",
    "9 December 2026",
+   "|| Notice regarding PI date || Manager (Academics) ||",
    "MBA (Executive) Admissions for the 2027–29 Winter Batch are now OPEN!",
    "8 December 2026",
    "Cancellation Notice of ‘Providing Integrated Services of Catering, Housekeeping, Manpower and Hospitality Management Services at IIM Ranchi’",
-   "Notice Inviting Tender for Supply and Fixing of Precast RCC Three-Seater Garden Bench at IIM Ranchi",
-   "7 December 2026",
    "Upcoming Events",
    "PREV",
    "December 2026",
@@ -15717,7 +15719,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-09T05:31:13.689082+00:00",
   "down_open": false,
-  "fails": 9,
+  "fails": 10,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15776,7 +15778,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-09T07:45:57.561346+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15891,7 +15893,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": true,
-  "fails": 31,
+  "fails": 32,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16044,7 +16046,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "2e2b2e7c838ff0bbbc9a64e3035de69de3fa257704b8d3b2e381817b09b23060",
+  "hash": "2a2bae2d61fe522c0efc53772bc8f4380571dc73a035c6a2a4fbc34e41ba1880",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
