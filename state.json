@@ -14761,7 +14761,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "8c26999be75f751462df3f4187e0d1aba52c1611600bd56e2ff606ef370fd5ba",
+  "hash": "bac4a90d3f8018d1beda4d354070fccb45bb7fbb9031919e2c605c9137696ff0",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15644,6 +15644,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261208150038.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261208203717.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261209113544.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261209155656.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -15712,7 +15713,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-09T05:31:13.689082+00:00",
   "down_open": false,
-  "fails": 5,
+  "fails": 6,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15771,7 +15772,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-09T07:45:57.561346+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15886,7 +15887,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": true,
-  "fails": 16,
+  "fails": 17,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16039,7 +16040,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "2a2bae2d61fe522c0efc53772bc8f4380571dc73a035c6a2a4fbc34e41ba1880",
+  "hash": "e501806babca90f0fc67a2c20c6c93cae17322dbf3197d86012fba42a1877fc9",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18757,9 +18758,10 @@
  "https://www.nfsu.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "379cd1d562c554193e88d2da88a2fae466bf29a4f90d08f111e21c45510166ed",
+  "hash": "f5d651fc4762411c4be02a9615375962a82e28bffbddde2cde64adbc8bafd2ed",
   "links": {
    "https://alumni.nfsu.ac.in/": "Alumni Read More",
+   "https://beta.nfsu.ac.in/": "Office Circular - Correction in Subject Codes and Rectification of Total Marks in BBA - MBA Program",
    "https://beta.nfsu.ac.in/Uploads/Academic Calender 2022 - 2023.pdf": "Academic Calendar",
    "https://beta.nfsu.ac.in/Uploads/Consultancy_Work.pdf": "Consultancy",
    "https://beta.nfsu.ac.in/Uploads/Department/event/Brochure CEC2026.pdf": "Brochure CEC2026.pdf",
