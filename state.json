@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "2e99a1b7a08da11ab0dae841abfb4c6e89b4bfd18c9e70206cba6479412f5c56",
+  "hash": "e58669799d8146b62b545a3466236ecac2c8a1fa37c7802ae5f50585d9ca76fe",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -964,6 +964,7 @@
    "https://christuniversity.in/events/37547": "Dec 04 2026 Reclaim Constitution - Guest Lecture and Exhibition 04 Dec 09:45 AM - 12:45 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37548": "Dec 04 2026 BENGALURU JATRE 2026 - Celebrating the Spirit of Our City 04 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37556": "Dec 04 2026 Inauguration of the Placement Strategy and Resource Centre 04 Dec 02:45 PM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37558": "Dec 14 2026 Alumni Meet and Greet 14 Dec 04:00 PM - 06:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37559": "Dec 09 2026 Registrations for MATRIX 2026 - Clash of Clans are now OPEN 09 Dec - 11 Dec 09:00 AM - 04:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37561": "Dec 08 2026 Public Viva-Voce Examination - Anushka 08 Dec 02:00 PM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37562": "Dec 08 2026 Public Viva-Voce Examination - Silpa Joseph 08 Dec 11:00 AM - 01:00 PM Bangalore Central Campus",
@@ -973,8 +974,12 @@
    "https://christuniversity.in/events/37572": "Dec 07 2026 Session on Watson HackLabs: The Ultimate Al Build Challenge 07 Dec - 08 Dec 09:00 AM - 06:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37573": "Dec 10 2026 Session on Accelerated Al Computing: Practical Workshop with NVIDIA DGX Spark 10 Dec - 12 Dec 09:00 AM - 06:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37581": "Dec 07 2026 Prof. Carol D. Ryff – Scholar in Residence (7–18 December 2026) 07 Dec - 18 Dec 09:00 AM - 06:00 AM Bangalore Central Campus",
+   "https://christuniversity.in/events/37582": "Dec 10 2026 Awareness Campaign - awareness campaign on Health Hazards of Mobile Communications and E-waste Manag... 10 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37583": "Dec 11 2026 International Lecture Series - 5 11 Dec 02:30 PM - 04:30 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37605": "Dec 11 2026 XVI SLCU-CAM CL MCC 2026-27 11 Dec - 13 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37606": "Dec 09 2026 Masterclass with Budding Chef Nihal S 09 Dec 03:00 PM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37608": "Dec 09 2026 Christmas Holy Mass 2026 09 Dec 11:45 AM - 12:45 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37609": "Dec 10 2026 Awareness Campaign on Health Hazards of Mobile Communications and E-waste Management 10 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37610": "Dec 09 2026 Talk on Caustics: How Collartz Conjecture Reflects onto Physics 09 Dec 02:00 PM - 03:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37611": "Dec 08 2026 COGNITO 2026 - Register for Business Quiz 08 Dec 03:50 PM - 12:00 AM Bangalore Central Campus",
    "https://christuniversity.in/events/37612": "Dec 09 2026 Workshop on Policies in Higher Education Institution - Strengthening Campus Safety through Policy Aw... 09 Dec 10:00 AM - 11:00 AM Bangalore Central Campus",
@@ -2500,7 +2505,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-04T13:15:50.581906+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -15719,7 +15724,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-09T05:31:13.689082+00:00",
   "down_open": false,
-  "fails": 27,
+  "fails": 28,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15778,7 +15783,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-09T07:45:57.561346+00:00",
   "down_open": false,
-  "fails": 12,
+  "fails": 13,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15893,7 +15898,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": true,
-  "fails": 49,
+  "fails": 50,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
