@@ -15713,7 +15713,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-09T05:31:13.689082+00:00",
   "down_open": false,
-  "fails": 6,
+  "fails": 7,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15772,7 +15772,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-09T07:45:57.561346+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15887,7 +15887,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": true,
-  "fails": 17,
+  "fails": 18,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16765,7 +16765,7 @@
  "https://www.iimk.ac.in/admission_announcements": {
   "down_open": false,
   "fails": 0,
-  "hash": "c14bd701a1b396a6c841af29fa662791d1078ea6a5257881d15ba34af5629b9d",
+  "hash": "b5d0dfb2508144cc747d4eb96b93fb0076b41982953efbe67b0a4b192447261b",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
    "https://aims.iimk.ac.in/Login/Student": "Stage 03: Offer / Waitlist Status",
@@ -16839,7 +16839,7 @@
    "https://www.iimk.ac.in/RTI": "Right To Information (RTI)",
    "https://www.iimk.ac.in/academic-areas": "Academic Areas",
    "https://www.iimk.ac.in/academic-programmes": "Programmes",
-   "https://www.iimk.ac.in/academic-programmes/DP/dp-admission": "Doctoral Programme in Management (DPM) 2027-28 Full Time",
+   "https://www.iimk.ac.in/academic-programmes/DP/dp-admission": "Registration open for DPM, DPM (TT) & DPM (PT) 2027-28",
    "https://www.iimk.ac.in/accreditation-and-ranking": "Accreditation & Ranking",
    "https://www.iimk.ac.in/achievements": "Achievements",
    "https://www.iimk.ac.in/alumni": "Alumni",
@@ -16933,6 +16933,8 @@
    "https://www.iimk.ac.in/the-institute": "The Institute",
    "https://www.iimk.ac.in/the-institute-old": "The Institute",
    "https://www.iimk.ac.in/uploads/announcements/Internship_Notification_20231006053744.pdf": "Research Internship",
+   "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf": "PGP Admissions Policy 2027-29",
+   "https://www.iimk.ac.in/uploads/programsmenu/PGP-Finance%20Admissions%20Policy_2027-2029%20Batch_20261208041642.pdf": "PGP-Finance Admissions Policy 2027-29",
    "https://www.iimk.ac.in/uploads/topmenu/IIMK PGP-BL 07 Recruiter's Guide (2)_20260930022520.pdf": "Recruiters guide",
    "https://www.iimk.ac.in/uploads/topmenu/PlacementsCalendar_20240528052010.pdf": "Placements Calendar",
    "https://www.iimk.ac.in/video-and-conferencing-facility": "Video and Conferencing Facility",
@@ -17143,7 +17145,10 @@
    "caebf822e2",
    "f4354feb30",
    "e44436cbfb",
-   "2885d95ab2"
+   "2885d95ab2",
+   "98d2bca5a7",
+   "f15a5d0437",
+   "16c9baf062"
   ],
   "text": [
    "Indian Institute of Management Kozhikode - IIMK",
@@ -17319,8 +17324,11 @@
    "OLIC Portal",
    "Admission Announcements",
    "Home",
+   "Post Graduate Programme in Finance (PGP-Finance )",
+   "PGP-Finance Admissions Policy 2027-29",
+   "PGP Admissions Policy 2027-29",
    "Doctoral Programme in Management (DPM)",
-   "Doctoral Programme in Management (DPM) 2027-28 Full Time",
+   "Registration open for DPM, DPM (TT) & DPM (PT) 2027-28",
    "Executive Post Graduate Programme-Interactive Learning",
    "Registration open for IIMK BMS AT 2026",
    "Indian Institute of Management Kozhikode",
