@@ -15725,7 +15725,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-10T08:01:38.002212+00:00",
   "down_open": true,
-  "fails": 10,
+  "fails": 11,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15784,7 +15784,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": true,
-  "fails": 4,
+  "fails": 5,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15899,7 +15899,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": false,
-  "fails": 15,
+  "fails": 16,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18705,7 +18705,7 @@
  "https://www.nalsar.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "9a64b62c781715bb94ae40764085744c6f68bf51fcc3c7fdac0982d80dda6f3a",
+  "hash": "e16243a2f28949889fb7fba1609b718a9cb81eceb74b3431b765ded7b144cb34",
   "links": {
    "https://nalsar.ac.in/": "",
    "https://nalsar.ac.in/about/annual-reports-and-financial-statements/": "Annual Reports and Financial Statements",
@@ -18738,6 +18738,8 @@
    "https://nalsar.ac.in/news-and-events/tenders-and-quotations/sealed-quotation-are-invited-for-provision-of-rubber-speed-breakers-convex-mirrors-and-epoxy-road-markings-at-various-locations-on-the-nalsar-campus/": "Department of Engineering",
    "https://nalsar.ac.in/news-and-events/tenders-and-quotations/sealed-quotations-are-invited-for-the-cleaning-of-raw-and-drinking-water-tanks-at-nalsar-university-of-law/": "Department of Engineering",
    "https://nalsar.ac.in/news-and-events/tenders-and-quotations/sealed-quotations-are-invited-for-the-general-servicing-of-dg-generators-at-nalsar-university-of-law-2/": "Department of Engineering",
+   "https://nalsar.ac.in/news-and-events/tenders-and-quotations/tenders-are-invited-for-construction-of-extension-of-gh-i-gym-at-nalsar-university-of-law-shameerpet-hyderabad-medchal-malkajgiri-district-telangana-state/": "Department of Engineering",
+   "https://nalsar.ac.in/news-and-events/tenders-and-quotations/tenders-are-invited-for-repairs-replacement-of-defective-infrastructure-of-the-fire-fighting-system-at-nalsar-university-of-law-shameerpet-hyderabad-medchal-malkajgiri-district-telangana-state/": "Department of Engineering",
    "https://nalsar.ac.in/news/": "All News",
    "https://nalsar.ac.in/news/admission-notification-for-2-year-mba-programme-2027-2029-batch/": "ADMISSION NOTIFICATION FOR 2-YEAR MBA PROGRAMME (2027-2029 BATCH)",
    "https://nalsar.ac.in/news/admission-notification-for-5-year-integrated-bba-mba-ipm-programme-2027-2032-batch/": "ADMISSION NOTIFICATION FOR 5-YEAR INTEGRATED BBA-MBA (IPM) PROGRAMME (2027-2032 BATCH)",
