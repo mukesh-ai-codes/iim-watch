@@ -5520,7 +5520,7 @@
  },
  "https://iimk.ac.in/academic-programmes/BMS": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "27c36e1a1a25568ba8fb7ceb50103eb803a94d4b0626a46c73f00eca10316428",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -6145,7 +6145,7 @@
  },
  "https://iimk.ac.in/academic-programmes/BMS/bms-admission-overview": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "0aea1e1c9331212cc7491a8d20cb349d682c939f7d6f2aadd8522b105cc6b5f1",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -6839,7 +6839,7 @@
  },
  "https://iimk.ac.in/academic-programmes/BMS/bms-key-dates": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "bb9ef4373a9b88e39426713c88a0cc9daac300406478883b9dbd96c938fd6d83",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -7503,7 +7503,7 @@
  },
  "https://iimk.ac.in/academic-programmes/BMS/bms-overview": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "8a4c2289f3e636ed5e611ac4dd8688dcff86b7003a490ca95f0d74a8423df24c",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -15727,7 +15727,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-09T05:31:13.689082+00:00",
   "down_open": false,
-  "fails": 19,
+  "fails": 0,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15786,7 +15786,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-09T07:45:57.561346+00:00",
   "down_open": false,
-  "fails": 8,
+  "fails": 9,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15901,7 +15901,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": false,
-  "fails": 4,
+  "fails": 5,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16779,7 +16779,7 @@
  },
  "https://www.iimk.ac.in/admission_announcements": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "b5d0dfb2508144cc747d4eb96b93fb0076b41982953efbe67b0a4b192447261b",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
