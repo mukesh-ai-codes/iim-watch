@@ -9438,7 +9438,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "86a7838be587aae0ad45456c2cb049648ec04715f0c70c3ea8754d90bb824236",
+  "hash": "17f44726ba6b95e6e5562e6e2c5033803d7bf00365e311af48485cad2909c565",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9462,6 +9462,7 @@
    "https://iimranchi.ac.in/apps/wpfront-scroll-top/includes/assets/icons/1.png": "Image 50",
    "https://iimranchi.ac.in/campus-events/": "Upcoming Events",
    "https://iimranchi.ac.in/career/2026/12/27779/": "|| Notice regarding PI date || Manager (Academics) ||",
+   "https://iimranchi.ac.in/career/2026/12/27785/": "|| Notice for Faculty Recruitment ||",
    "https://iimranchi.ac.in/careers/": "Careers",
    "https://iimranchi.ac.in/category/student-diaries/": "Student Diaries & Blogs",
    "https://iimranchi.ac.in/centres/": "Centres",
@@ -9475,7 +9476,7 @@
    "https://iimranchi.ac.in/eec/": "Executive Education Certificate Programmes",
    "https://iimranchi.ac.in/eecold/": "Executive Education & Consultancy",
    "https://iimranchi.ac.in/emba": "Executive MBA",
-   "https://iimranchi.ac.in/emba/": "MBA (Executive) Admissions for the 2027–29 Winter Batch are now OPEN!",
+   "https://iimranchi.ac.in/emba/": "MBA (Executive)",
    "https://iimranchi.ac.in/ephd": "Executive Ph.D",
    "https://iimranchi.ac.in/ephd-scholars/": "Our Executive Ph.D. Scholars",
    "https://iimranchi.ac.in/ephd/": "Executive Ph.D.",
@@ -9594,7 +9595,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "86a7838be587aae0ad45456c2cb049648ec04715f0c70c3ea8754d90bb824236",
+  "hash": "17f44726ba6b95e6e5562e6e2c5033803d7bf00365e311af48485cad2909c565",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9618,6 +9619,7 @@
    "https://iimranchi.ac.in/apps/wpfront-scroll-top/includes/assets/icons/1.png": "Image 50",
    "https://iimranchi.ac.in/campus-events/": "Upcoming Events",
    "https://iimranchi.ac.in/career/2026/12/27779/": "|| Notice regarding PI date || Manager (Academics) ||",
+   "https://iimranchi.ac.in/career/2026/12/27785/": "|| Notice for Faculty Recruitment ||",
    "https://iimranchi.ac.in/careers/": "Careers",
    "https://iimranchi.ac.in/category/student-diaries/": "Student Diaries & Blogs",
    "https://iimranchi.ac.in/centres/": "Centres",
@@ -9631,7 +9633,7 @@
    "https://iimranchi.ac.in/eec/": "Executive Education Certificate Programmes",
    "https://iimranchi.ac.in/eecold/": "Executive Education & Consultancy",
    "https://iimranchi.ac.in/emba": "Executive MBA",
-   "https://iimranchi.ac.in/emba/": "MBA (Executive) Admissions for the 2027–29 Winter Batch are now OPEN!",
+   "https://iimranchi.ac.in/emba/": "MBA (Executive)",
    "https://iimranchi.ac.in/ephd": "Executive Ph.D",
    "https://iimranchi.ac.in/ephd-scholars/": "Our Executive Ph.D. Scholars",
    "https://iimranchi.ac.in/ephd/": "Executive Ph.D.",
@@ -10016,7 +10018,8 @@
    "d1b7c1e949",
    "641d1c9adc",
    "6b79a4b528",
-   "57afcad26d"
+   "57afcad26d",
+   "2972b2d57a"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10090,12 +10093,11 @@
    "18",
    "Announcements",
    "View All",
-   "NOTICE INVITING TENDER FOR Supply of Bajaj Outdoor Lights & Allied Accessories.",
+   "|| Notice for Faculty Recruitment ||",
    "9 December 2026",
+   "NOTICE INVITING TENDER FOR Supply of Bajaj Outdoor Lights & Allied Accessories.",
    "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "|| Notice regarding PI date || Manager (Academics) ||",
-   "MBA (Executive) Admissions for the 2027–29 Winter Batch are now OPEN!",
-   "8 December 2026",
    "Upcoming Events",
    "PREV",
    "December 2026",
@@ -10159,6 +10161,7 @@
    "22 November 2026",
    "IPM 2025-30",
    "Prashant Maurya (2026). Empire in Decline: J.G. Farrell’s Trilogy. Newcastle: Cambridge Scholars Publishing. ISBN: 978-1-0364-8270-1",
+   "8 December 2026",
    "Books Review",
    "Prof. Swarup Dutta and Prof. Rohit Kumar (2026). Patanjali Ayurved: Navigating Growth, Governance and Misleading Advertisement. IIM Ranchi Journal of Management Studies",
    "16 November 2026",
@@ -15724,7 +15727,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-09T05:31:13.689082+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15783,7 +15786,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-09T07:45:57.561346+00:00",
   "down_open": false,
-  "fails": 5,
+  "fails": 6,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15898,7 +15901,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": false,
-  "fails": 25,
+  "fails": 26,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16051,7 +16054,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "8437ff1b72215671c9210ca7fcd275ecc486ba81803f884915f1e17b21cadd50",
+  "hash": "307afdf83cc40bb39dffd82fd27f50ef876e4bed20596a816b8b80bbe061fd20",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
