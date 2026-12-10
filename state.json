@@ -8132,7 +8132,7 @@
  "https://iimmumbai.ac.in/admissions/": {
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "77a1e43490db719af327f5208710f04161d54390ecb05649f9d3d2b7dacb56a9",
   "links": {
    "https://iimmumbai.ac.in/admission-2025/candidate/check-result": "Login",
@@ -8737,7 +8737,7 @@
  "https://iimmumbai.ac.in/ug-programme-overview": {
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "d8fdae2224ba289c85c13f9e2afdfe5dfe2fec40f94ed2ccd0e55fd5102d594c",
   "links": {
    "https://cehub.iimmumbai.ac.in/": "Circular Economy Hub",
@@ -15727,7 +15727,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-09T05:31:13.689082+00:00",
   "down_open": false,
-  "fails": 17,
+  "fails": 18,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15786,7 +15786,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-09T07:45:57.561346+00:00",
   "down_open": false,
-  "fails": 6,
+  "fails": 7,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15901,7 +15901,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16054,7 +16054,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "b8aaf247e02455324f02ba1e2a27797431089f0763e50a1ada2d9c63b6ba12b7",
+  "hash": "2a2bae2d61fe522c0efc53772bc8f4380571dc73a035c6a2a4fbc34e41ba1880",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -19273,7 +19273,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "f2633339cafc56e5bf72b0c1b69cb6f2e87f0bd4e2e04490fc04f7eec4857b10",
+  "hash": "926c290e013bb0fc880e656c9543fa35094ae50afc9e6dc15e7d08776e429e92",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Ahmedabad",
