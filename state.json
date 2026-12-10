@@ -2505,7 +2505,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-04T13:15:50.581906+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -15727,7 +15727,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-09T05:31:13.689082+00:00",
   "down_open": false,
-  "fails": 4,
+  "fails": 5,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15786,7 +15786,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-09T07:45:57.561346+00:00",
   "down_open": false,
-  "fails": 7,
+  "fails": 8,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15901,7 +15901,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": false,
-  "fails": 27,
+  "fails": 28,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16371,7 +16371,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "9687233b491f0a2a7354c13ed04afa5c40b2af101d2fb844ffd1a0edf2f8c499",
+  "hash": "fdc695751e8780fb0cca7238efb648a1f49abcf7c69f1c0d153a9c2a775f6c82",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16424,6 +16424,7 @@
    "https://www.iimb.ac.in/centres-of-excellence/initiatives/dcal": "Data Centre & Analytics Lab",
    "https://www.iimb.ac.in/centres-of-excellence/israel-centre": "Israel",
    "https://www.iimb.ac.in/centres-of-excellence/scmc": "Supply Chain Management",
+   "https://www.iimb.ac.in/chep/": "Health Economics and Policy",
    "https://www.iimb.ac.in/contactus": "Contact us",
    "https://www.iimb.ac.in/copyright-policy": "Copyright Policy",
    "https://www.iimb.ac.in/decision-sciences": "Decision Sciences",
