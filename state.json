@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "a74460641fe3d77d4de0e53d1500d309ceb0202536d0928097be21e5ddbb1f27",
+  "hash": "77a9f599670573b0a4e28b080c39bf43171d6ca41c40ff9a910d15099b0f6dcc",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -984,6 +984,7 @@
    "https://christuniversity.in/events/37611": "Dec 08 2026 COGNITO 2026 - Register for Business Quiz 08 Dec 03:50 PM - 12:00 AM Bangalore Central Campus",
    "https://christuniversity.in/events/37612": "Dec 09 2026 Workshop on Policies in Higher Education Institution - Strengthening Campus Safety through Policy Aw... 09 Dec 10:00 AM - 11:00 AM Bangalore Central Campus",
    "https://christuniversity.in/events/37625": "Dec 09 2026 Talk on Disability Theory and Practice: Some Remarks on Research Methods 09 Dec 02:00 PM - 03:30 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37631": "Dec 14 2026 AI Workshop on Assessment, Feedback & Evaluation Using AI 14 Dec - 16 Dec 09:00 AM - 06:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -15725,9 +15726,9 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "down_alert_at": "2026-12-09T05:31:13.689082+00:00",
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2026-12-10T08:01:38.002212+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15786,7 +15787,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-09T07:45:57.561346+00:00",
   "down_open": false,
-  "fails": 12,
+  "fails": 13,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15901,7 +15902,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": false,
-  "fails": 8,
+  "fails": 9,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18635,7 +18636,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "2a99ab3b26e4803ade6d3e21c453648dba683556014b940ac1fc074b3510a691",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
