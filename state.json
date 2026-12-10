@@ -14775,7 +14775,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "bac4a90d3f8018d1beda4d354070fccb45bb7fbb9031919e2c605c9137696ff0",
+  "hash": "f8e062275d770c53a0abf052505ed90be937a48d34aa12c2b8f84c3fa47990dd",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15727,7 +15727,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-09T05:31:13.689082+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15786,7 +15786,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-09T07:45:57.561346+00:00",
   "down_open": false,
-  "fails": 10,
+  "fails": 11,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15901,7 +15901,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": false,
-  "fails": 6,
+  "fails": 7,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -19324,6 +19324,7 @@
    "https://nmims.edu/contact": "Contact Us",
    "https://nmims.edu/iqac": "IQAC",
    "https://nmims.edu/mtech-mca/": "",
+   "https://nmims.edu/pharmacy-lp/": "",
    "https://nmims.edu/science-lp/bsc-biomedical-science.php": "bsc-biomedical-science.php",
    "https://nmims.edu/virtual-tour-nmims-main-mumbai.php": "Vitrtual Campus Tour",
    "https://npat.nmims.edu/": "",
