@@ -1711,7 +1711,8 @@
    "13e9b3b0da",
    "7e7e50bf8a",
    "ddc53ea925",
-   "b781f98472"
+   "b781f98472",
+   "69a0ea7806"
   ],
   "text": [
    "Joint Integrated Programme in Management Admission Test (JIPMAT) | National Testing Agency | India",
@@ -1789,7 +1790,7 @@
    ",",
    "Ministry of Electronics & Information Technology",
    ", Government of India",
-   "08.12.2026"
+   "10.12.2026"
   ],
   "via": "direct"
  },
@@ -15728,7 +15729,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-10T08:01:38.002212+00:00",
   "down_open": true,
-  "fails": 4,
+  "fails": 5,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15787,7 +15788,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-09T07:45:57.561346+00:00",
   "down_open": false,
-  "fails": 13,
+  "fails": 14,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15902,7 +15903,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": false,
-  "fails": 9,
+  "fails": 10,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18636,7 +18637,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "2a99ab3b26e4803ade6d3e21c453648dba683556014b940ac1fc074b3510a691",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
