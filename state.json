@@ -5520,7 +5520,7 @@
  },
  "https://iimk.ac.in/academic-programmes/BMS": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "27c36e1a1a25568ba8fb7ceb50103eb803a94d4b0626a46c73f00eca10316428",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -6145,7 +6145,7 @@
  },
  "https://iimk.ac.in/academic-programmes/BMS/bms-admission-overview": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "0aea1e1c9331212cc7491a8d20cb349d682c939f7d6f2aadd8522b105cc6b5f1",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -6839,7 +6839,7 @@
  },
  "https://iimk.ac.in/academic-programmes/BMS/bms-key-dates": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "bb9ef4373a9b88e39426713c88a0cc9daac300406478883b9dbd96c938fd6d83",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -7503,7 +7503,7 @@
  },
  "https://iimk.ac.in/academic-programmes/BMS/bms-overview": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "8a4c2289f3e636ed5e611ac4dd8688dcff86b7003a490ca95f0d74a8423df24c",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -8132,7 +8132,7 @@
  "https://iimmumbai.ac.in/admissions/": {
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "77a1e43490db719af327f5208710f04161d54390ecb05649f9d3d2b7dacb56a9",
   "links": {
    "https://iimmumbai.ac.in/admission-2025/candidate/check-result": "Login",
@@ -8737,7 +8737,7 @@
  "https://iimmumbai.ac.in/ug-programme-overview": {
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "d8fdae2224ba289c85c13f9e2afdfe5dfe2fec40f94ed2ccd0e55fd5102d594c",
   "links": {
    "https://cehub.iimmumbai.ac.in/": "Circular Economy Hub",
@@ -15727,7 +15727,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-09T05:31:13.689082+00:00",
   "down_open": false,
-  "fails": 18,
+  "fails": 19,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15786,7 +15786,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-09T07:45:57.561346+00:00",
   "down_open": false,
-  "fails": 7,
+  "fails": 8,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15901,7 +15901,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-09T07:15:49.540611+00:00",
   "down_open": false,
-  "fails": 3,
+  "fails": 4,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16779,7 +16779,7 @@
  },
  "https://www.iimk.ac.in/admission_announcements": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "b5d0dfb2508144cc747d4eb96b93fb0076b41982953efbe67b0a4b192447261b",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -17370,7 +17370,7 @@
  "https://www.iiml.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "43176b0b39cc9ae02050d7575bef379f4c09cbaedab2f0e6ed8d660e69035123",
+  "hash": "c167532a4da86d4122efa4ad791a1acbc3e8d435042d6c5c4699ecca376e415b",
   "links": {
    "http://www.iiml.ac.in/admission/mdp/mdpCalendar": "Short Duration Programmes",
    "http://www.iiml.ac.in/centres-excellence-introduction": "Centres of Excellence",
@@ -17520,7 +17520,7 @@
    "https://www.iiml.ac.in/online-fee-payment": "On Line Fee Payment",
    "https://www.iiml.ac.in/other-resources": "Other Resources",
    "https://www.iiml.ac.in/phd": "Doctoral Programme in Management (PhD) Admission-2027",
-   "https://www.iiml.ac.in/phd-part-time": "Admissions Open – EFPM (PhD) for Working Executives",
+   "https://www.iiml.ac.in/phd-part-time": "Oct 16 2026 Admissions Open – EFPM (PhD) for Working Executives Language: English",
    "https://www.iiml.ac.in/placement-highlights": "Placements",
    "https://www.iiml.ac.in/privacy-policy": "Privacy Policy",
    "https://www.iiml.ac.in/programme/doctoral-programmes/phd": "Ph.D",
