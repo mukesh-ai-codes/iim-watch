@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "172bb0918786b3d78723f690f20640cc3d42c500b04e832ccdf28f65c9937644",
+  "hash": "5ffa9f19d1e70178422503ba20b9696c1af86e92034be31ef6d86d53750f2039",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -989,6 +989,7 @@
    "https://christuniversity.in/events/37625": "Dec 09 2026 Talk on Disability Theory and Practice: Some Remarks on Research Methods 09 Dec 02:00 PM - 03:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37630": "Dec 16 2026 Designing AI-Powered Learning and Research Experiences 16 Dec - 18 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37631": "Dec 14 2026 AI Workshop on Assessment, Feedback & Evaluation Using AI 14 Dec - 16 Dec 09:00 AM - 06:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37635": "Dec 12 2026 INKSPIRE - Reading Club Events 12 Dec 01:00 PM - 03:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -2513,7 +2514,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-10T16:15:54.497889+00:00",
   "down_open": true,
-  "fails": 57,
+  "fails": 58,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -15731,7 +15732,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-10T08:01:38.002212+00:00",
   "down_open": false,
-  "fails": 42,
+  "fails": 43,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15791,7 +15792,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 11,
+  "fails": 12,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15906,7 +15907,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 11,
+  "fails": 12,
   "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16059,7 +16060,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "307afdf83cc40bb39dffd82fd27f50ef876e4bed20596a816b8b80bbe061fd20",
+  "hash": "30cdef2ee18fcbeee61c9af50172a8b1e8112a3f7377ef43bdeeae096714ceab",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
