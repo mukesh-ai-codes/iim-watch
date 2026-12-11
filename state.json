@@ -9607,7 +9607,7 @@
  },
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "3bb011724bc2099abde20e45744a22017a19d0990376a4b031715b2cf2347625",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -14344,7 +14344,7 @@
  "https://npat.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "ea951cb131ed2193eec442988b56c8c6aa18caca84b24fa47fc3a90047b2bb96",
+  "hash": "fb0af369121c167e2680265074452f5a7fe99401122374edb2d0c1cdbe656bfc",
   "links": {
    "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf": "View Dates",
    "https://nmims.edu/docs/2027/NPAT_NCET_MST_NLAT-2027.pdf": "View Dates",
@@ -14696,12 +14696,12 @@
    "The NMIMS-NPAT is the official entrance test for admission to a wide range of undergraduate programmes at NMIMS. The test is used for entry into programmes in Commerce, Economics, International Studies, Branding & Advertising, Liberal Arts, and Business Management across NMIMS campuses in Mumbai, Be",
    "Programmes offered through NPAT include BBA, B. Com, B.Sc. (Finance) BBA (FinTech) Integrated BBA MBA, B.Sc. Economics, BBA (Branding & Advertising), BA (Liberal Arts), BBA (Management & Marketing), BBA Finance and BBA (International Business), BBA (Hospitality Management) and BBA (Tourism Managemen",
    "Offered",
-   "BBA | B.Sc (Finance) | B.Com | BBA (Fintech) | Integrated BBA-MBA",
+   "BBA (International Business)",
    "Click to Begin",
    "B.Sc (Economics)",
    "B.A (Liberal Arts)",
    "BBA (Branding & Advertising)",
-   "BBA (International Business)",
+   "BBA | B.Sc (Finance) | B.Com | BBA (Fintech) | Integrated BBA-MBA",
    "BBA (Management & Marketing) | BBA (Finance)",
    "BBA (Hospitality Management) | BBA (Tourism Management)",
    "Steps",
@@ -15741,7 +15741,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 9,
+  "fails": 10,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15801,7 +15801,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 32,
+  "fails": 33,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15916,7 +15916,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 11,
+  "fails": 12,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16388,7 +16388,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "ddd9f761e67c94c5c6d3ba5459b570320fc4c221eca7d4259cde4c035793ee3b",
+  "hash": "4b00ee4bf72fee293ba82b6f26cee7421cdfc7c5b5b877925edf64db4aa04733",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16420,7 +16420,7 @@
    "https://www.iimb.ac.in/annual-reports": "Annual Reports",
    "https://www.iimb.ac.in/archives/": "IIMB Archives",
    "https://www.iimb.ac.in/areas": "Areas",
-   "https://www.iimb.ac.in/bengaluru-Jatre-2026": "11 th Dec IIM Bangalore to bring the city’s soul to life with ‘Bengaluru Jatre 2026’ on 11-12 December 2026 Read More",
+   "https://www.iimb.ac.in/bengaluru-Jatre-2026": "12 th Dec IIM Bangalore to bring the city’s soul to life with ‘Bengaluru Jatre 2026’ on 11-12 December 2026 Read More",
    "https://www.iimb.ac.in/calendar-2026/": "Holiday Calendar 2026",
    "https://www.iimb.ac.in/campus_tour": "Campus Tour",
    "https://www.iimb.ac.in/ccgs-conference-corporate-governance-sustainability-2026": "“Will this company still be here, still be trusted, 20 years from now?”: Kris Gopalakrishnan on why governance must look beyond compliance",
@@ -16622,7 +16622,7 @@
    "https://www.iimb.ac.in/recent-sliders": "View all News",
    "https://www.iimb.ac.in/recruiters": "For Recruiters",
    "https://www.iimb.ac.in/reri/": "Real Estate Research",
-   "https://www.iimb.ac.in/rp-host-winter_research-methodology-workshop-2026": "10 th Dec Research & Publications Office to host Winter Research Methodology Workshop 2026 from 7 to 12 December Read More",
+   "https://www.iimb.ac.in/rp-host-winter_research-methodology-workshop-2026": "12 th Dec Research & Publications Office to host Winter Research Methodology Workshop 2026 from 7 to 12 December Read More",
    "https://www.iimb.ac.in/rti": "Right to Information",
    "https://www.iimb.ac.in/screen-reader-access": "Screen Reader Access",
    "https://www.iimb.ac.in/sitemap": "Site Map",
@@ -18653,7 +18653,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "2a99ab3b26e4803ade6d3e21c453648dba683556014b940ac1fc074b3510a691",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
@@ -19006,7 +19006,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 5,
+  "fails": 6,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
