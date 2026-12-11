@@ -9607,7 +9607,7 @@
  },
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "3bb011724bc2099abde20e45744a22017a19d0990376a4b031715b2cf2347625",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -15741,7 +15741,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 10,
+  "fails": 11,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15801,7 +15801,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 33,
+  "fails": 34,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15916,7 +15916,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 12,
+  "fails": 13,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16069,7 +16069,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "30cdef2ee18fcbeee61c9af50172a8b1e8112a3f7377ef43bdeeae096714ceab",
+  "hash": "e3b9d92cdb43d9c8a11de2c083340fdc80b4a4aebe8948a304956143bcec22ab",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16212,7 +16212,7 @@
    "https://www.alliance.edu.in/news/alliance-university-celebrates-71st-kannada-rajyotsava-with-cultural-and-literary-activities": "NEWS | 1 min read Alliance University Celebrates 71st Kannada Rajyotsava with Cultural and Literary Activities",
    "https://www.alliance.edu.in/news/alliance-university-celebrates-national-library-week-2026-with-workshop-on-artificial-intelligence-for-librarians": "NEWS | 1 min read Alliance University Celebrates National Library Week 2026 with Workshop on Artificial Intelligence for Librarians 20 Nov 2026 3k Views",
    "https://www.alliance.edu.in/news/alliance-university-hosted-india-new-zealand-roundtable-to-strengthen-global-investment-and-innovation-partnerships": "NEWS | 1 min read Alliance University Hosted India–New Zealand Roundtable to Strengthen Global Investment and Innovation Partnerships",
-   "https://www.alliance.edu.in/news/alliance-university-hosted-the-international-conference-on-ic-engine-propulsion-and-combustion-2-0": "NEWS | 1 min read Alliance University Hosted the International Conference on IC Engine, Propulsion and Combustion 2.0 27 Nov 2026 3k Views",
+   "https://www.alliance.edu.in/news/alliance-university-hosted-the-international-conference-on-ic-engine-propulsion-and-combustion-2-0": "NEWS | 1 min read Alliance University Hosted the International Conference on IC Engine, Propulsion and Combustion 2.0",
    "https://www.alliance.edu.in/news/alliance-university-hosts-guest-lecture-on-game-theory-and-its-applications-in-business-decision-making": "NEWS | 1 min read Alliance University Hosts Guest Lecture on Game Theory and Its Applications in Business Decision-Making",
    "https://www.alliance.edu.in/news/alliance-university-participates-in-roundtable-discussion-on-future-employability-at-bengaluru-skill-summit-2026": "NEWS | 1 min read Alliance University Participates in Roundtable Discussion on Future Employability at Bengaluru Skill Summit 2026",
    "https://www.alliance.edu.in/news/alliance-university-showcased-hands-on-learning-and-technological-innovation-at-didac-india-2026": "NEWS | 1 min read Alliance University Showcased Hands-on Learning and Technological Innovation at DIDAC India 2026",
@@ -18653,7 +18653,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "2a99ab3b26e4803ade6d3e21c453648dba683556014b940ac1fc074b3510a691",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
@@ -19006,7 +19006,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 6,
+  "fails": 7,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
