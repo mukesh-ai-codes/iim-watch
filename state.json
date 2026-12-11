@@ -15745,7 +15745,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 13,
+  "fails": 14,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15805,7 +15805,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 36,
+  "fails": 37,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15920,7 +15920,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 15,
+  "fails": 16,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16073,7 +16073,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "e3b9d92cdb43d9c8a11de2c083340fdc80b4a4aebe8948a304956143bcec22ab",
+  "hash": "b173f078f35ce7a0ee3f5e9667e7b4bbaf9ab5431b2a6c3ee638f70321baf891",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16218,10 +16218,13 @@
    "https://www.alliance.edu.in/news/alliance-university-hosted-india-new-zealand-roundtable-to-strengthen-global-investment-and-innovation-partnerships": "NEWS | 1 min read Alliance University Hosted India–New Zealand Roundtable to Strengthen Global Investment and Innovation Partnerships",
    "https://www.alliance.edu.in/news/alliance-university-hosted-the-international-conference-on-ic-engine-propulsion-and-combustion-2-0": "NEWS | 1 min read Alliance University Hosted the International Conference on IC Engine, Propulsion and Combustion 2.0",
    "https://www.alliance.edu.in/news/alliance-university-hosts-guest-lecture-on-game-theory-and-its-applications-in-business-decision-making": "NEWS | 1 min read Alliance University Hosts Guest Lecture on Game Theory and Its Applications in Business Decision-Making",
+   "https://www.alliance.edu.in/news/alliance-university-organised-a-hands-on-workshop-on-latex-for-mathematical-and-academic-writing": "NEWS | 1 min read Alliance University Organised a Hands-on Workshop on LaTeX for Mathematical and Academic Writing",
+   "https://www.alliance.edu.in/news/alliance-university-organised-math2make-workshop-on-the-integration-of-mathematics-and-artificial-intelligence": "NEWS | 1 min read Alliance University Organised MATH2MAKE Workshop on the Integration of Mathematics and Artificial Intelligence",
    "https://www.alliance.edu.in/news/alliance-university-participates-in-roundtable-discussion-on-future-employability-at-bengaluru-skill-summit-2026": "NEWS | 1 min read Alliance University Participates in Roundtable Discussion on Future Employability at Bengaluru Skill Summit 2026",
    "https://www.alliance.edu.in/news/alliance-university-showcased-hands-on-learning-and-technological-innovation-at-didac-india-2026": "NEWS | 1 min read Alliance University Showcased Hands-on Learning and Technological Innovation at DIDAC India 2026",
    "https://www.alliance.edu.in/news/alliance-university-showcases-innovation-research-and-student-entrepreneurship-at-bengaluru-tech-summit-2026": "NEWS | 1 min read Alliance University Showcases Innovation, Research and Student Entrepreneurship at Bengaluru Tech Summit 2026",
    "https://www.alliance.edu.in/news/alliance-university-signs-mou-with-young-indians-cii-to-foster-student-leadership-and-nation-building": "NEWS | 1 min read Alliance University Signs MoU with Young Indians (CII) to Foster Student Leadership and Nation-Building",
+   "https://www.alliance.edu.in/news/alliance-university-strengthened-international-academic-research-and-innovation-partnerships-with-new-zealand": "NEWS | 1 min read Alliance University Strengthened International Academic, Research and Innovation Partnerships with New Zealand 04 Dec 2026 3k Views",
    "https://www.alliance.edu.in/news/alliance-university-welcomed-cardiff-university-delegation-to-explore-international-academic-collaboration": "NEWS | 1 min read Alliance University Welcomed Cardiff University Delegation to Explore International Academic Collaboration 28 Nov 2026 3k Views",
    "https://www.alliance.edu.in/opportunities/": "Opportunities",
    "https://www.alliance.edu.in/placements/": "Placements",
@@ -19010,7 +19013,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 9,
+  "fails": 10,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
