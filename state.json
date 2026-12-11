@@ -9447,7 +9447,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "10bdb176ca8477ca07f2bccb49d8cc6ebc718a679325098d42f2be913f3d8ff7",
+  "hash": "3bb011724bc2099abde20e45744a22017a19d0990376a4b031715b2cf2347625",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9532,6 +9532,7 @@
    "https://iimranchi.ac.in/media-coverage/2026/12/27711/": "आईआईएम रांची में उद्यमी कंवल रेखी ने साझा किये स्टार्टअप के अनुभव",
    "https://iimranchi.ac.in/media-coverage/2026/12/27712/": "IIM Ranchi Hosts Causerie Chat with Shri. Kanwal Rekhi",
    "https://iimranchi.ac.in/media-coverage/2026/12/27791/": "IIM Ranchi Inaugurates Three-Day Strategic Management Forum Conference 2026",
+   "https://iimranchi.ac.in/media-coverage/2026/12/27792/": "आईआईएम रांची में तीन दिवसीय एसएमएफ कॉन्फ्रेंस शुरू",
    "https://iimranchi.ac.in/media/2025/06/Home-Page-Video-1.mp4": "Video 6",
    "https://iimranchi.ac.in/media/2025/06/IIM-Ranchi-Logo-White-1024x714-1.png": "Image 9",
    "https://iimranchi.ac.in/media/2025/11/AMBA-1024x301.webp": "Image 10",
@@ -9605,7 +9606,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "10bdb176ca8477ca07f2bccb49d8cc6ebc718a679325098d42f2be913f3d8ff7",
+  "hash": "3bb011724bc2099abde20e45744a22017a19d0990376a4b031715b2cf2347625",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9690,6 +9691,7 @@
    "https://iimranchi.ac.in/media-coverage/2026/12/27711/": "आईआईएम रांची में उद्यमी कंवल रेखी ने साझा किये स्टार्टअप के अनुभव",
    "https://iimranchi.ac.in/media-coverage/2026/12/27712/": "IIM Ranchi Hosts Causerie Chat with Shri. Kanwal Rekhi",
    "https://iimranchi.ac.in/media-coverage/2026/12/27791/": "IIM Ranchi Inaugurates Three-Day Strategic Management Forum Conference 2026",
+   "https://iimranchi.ac.in/media-coverage/2026/12/27792/": "आईआईएम रांची में तीन दिवसीय एसएमएफ कॉन्फ्रेंस शुरू",
    "https://iimranchi.ac.in/media/2025/06/Home-Page-Video-1.mp4": "Video 6",
    "https://iimranchi.ac.in/media/2025/06/IIM-Ranchi-Logo-White-1024x714-1.png": "Image 9",
    "https://iimranchi.ac.in/media/2025/11/AMBA-1024x301.webp": "Image 10",
@@ -10027,7 +10029,8 @@
    "a6b66074ba",
    "d1b7c1e949",
    "ccfa71869c",
-   "4b333eec03"
+   "4b333eec03",
+   "03cca86c8e"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10210,15 +10213,14 @@
    "Raconteur: Volume 12.3 (Q4 2025)",
    "3 February 2026",
    "Media Coverage",
-   "IIM Ranchi Inaugurates Three-Day Strategic Management Forum Conference 2026",
+   "आईआईएम रांची में तीन दिवसीय एसएमएफ कॉन्फ्रेंस शुरू",
    "11 December 2026",
+   "IIM Ranchi Inaugurates Three-Day Strategic Management Forum Conference 2026",
    "IIM Ranchi Hosts Causerie Chat with Shri. Kanwal Rekhi",
    "आईआईएम रांची में उद्यमी कंवल रेखी ने साझा किये स्टार्टअप के अनुभव",
    "आईआईएम रांची ने झारखंड में महिलाओं के नेतृत्व वाले उद्यमिता पर तीन दिवसीय प्रबंधन विकास कार्यक्रम आयोजित किया।",
    "4 December 2026",
    "IIM Ranchi Hosted a Three-Day Management Development Programme on Women-Led Entrepreneurship in Jharkhand",
-   "CCL, IIM Ranchi Join Hands to Strengthen Executive Leadership Skills",
-   "30 November 2026",
    "भारतीय प्रबन्धन संस्थान राँची",
    "Indian Institute of Management Ranchi",
    "Admissions",
@@ -15737,7 +15739,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 5,
+  "fails": 6,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15797,7 +15799,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 28,
+  "fails": 29,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15912,7 +15914,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 7,
+  "fails": 8,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16399,8 +16401,8 @@
    "https://www.iimb.ac.in/about-institute": "About IIMB",
    "https://www.iimb.ac.in/about-institute/board": "Board",
    "https://www.iimb.ac.in/about-institute/equal-opportunity": "Office of Diversity and Inclusion",
-   "https://www.iimb.ac.in/about-institute/iimb-policy": "Internal Committee",
-   "https://www.iimb.ac.in/about-institute/life-iimb": "Life @IIMB",
+   "https://www.iimb.ac.in/about-institute/iimb-policy": "IIMB Policies",
+   "https://www.iimb.ac.in/about-institute/life-iimb": "life-iimb",
    "https://www.iimb.ac.in/about-institute/life-iimb/student-life": "student-life",
    "https://www.iimb.ac.in/about-institute/life-iimb/swo": "Student Welfare Office",
    "https://www.iimb.ac.in/about-institute/sustainability-iimb": "Sustainability",
@@ -16468,7 +16470,7 @@
    "https://www.iimb.ac.in/iimb-igbc-green-campus-rating-system": "IIM Bangalore sets a new benchmark in green campus excellence",
    "https://www.iimb.ac.in/iimb-joins-cobs": "Council on Business & Society (CoBS)",
    "https://www.iimb.ac.in/iimb-launches-chep-2026": "IIM Bangalore launches Centre for Health Economics and Policy (CHEP) to advance evidence-led decision-making in India's healthcare ecosystem",
-   "https://www.iimb.ac.in/iimb-research": "Research",
+   "https://www.iimb.ac.in/iimb-research": "View all",
    "https://www.iimb.ac.in/iimb-research/about-irb": "IIMB Institutional Review Board (IRB)",
    "https://www.iimb.ac.in/iimb-research/iimb-institutional-review-board": "IIMB Institutional Review Board (IRB)",
    "https://www.iimb.ac.in/iimb_conferences": "UPCOMING EVENTS",
@@ -16602,7 +16604,7 @@
    "https://www.iimb.ac.in/production-operations": "Production & Operations Management",
    "https://www.iimb.ac.in/programmes": "View all programmes",
    "https://www.iimb.ac.in/programmes/": "MBA & Masters Programmes",
-   "https://www.iimb.ac.in/programmes/doctoral-programme": "Doctor of Philosophy (PhD), Five-year fulltime programme",
+   "https://www.iimb.ac.in/programmes/doctoral-programme": "Doctoral Programme",
    "https://www.iimb.ac.in/programmes/epgp": "Master of Business Administration (MBA), One-year fulltime residential programme for Experienced Professionals (EPGP)",
    "https://www.iimb.ac.in/programmes/nsrpredoc": "N. S. Ramaswamy Pre-doctoral Fellowship (NSR Pre-doc)",
    "https://www.iimb.ac.in/programmes/pgp": "Master of Business Administration (MBA), Two-year fulltime programme (PGP)",
@@ -18647,7 +18649,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "2a99ab3b26e4803ade6d3e21c453648dba683556014b940ac1fc074b3510a691",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
@@ -19000,7 +19002,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
