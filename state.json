@@ -9447,7 +9447,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "17f44726ba6b95e6e5562e6e2c5033803d7bf00365e311af48485cad2909c565",
+  "hash": "10bdb176ca8477ca07f2bccb49d8cc6ebc718a679325098d42f2be913f3d8ff7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9531,6 +9531,7 @@
    "https://iimranchi.ac.in/media-coverage/2026/12/27409/": "आईआईएम रांची ने झारखंड में महिलाओं के नेतृत्व वाले उद्यमिता पर तीन दिवसीय प्रबंधन विकास कार्यक्रम आयोजित किया।",
    "https://iimranchi.ac.in/media-coverage/2026/12/27711/": "आईआईएम रांची में उद्यमी कंवल रेखी ने साझा किये स्टार्टअप के अनुभव",
    "https://iimranchi.ac.in/media-coverage/2026/12/27712/": "IIM Ranchi Hosts Causerie Chat with Shri. Kanwal Rekhi",
+   "https://iimranchi.ac.in/media-coverage/2026/12/27791/": "IIM Ranchi Inaugurates Three-Day Strategic Management Forum Conference 2026",
    "https://iimranchi.ac.in/media/2025/06/Home-Page-Video-1.mp4": "Video 6",
    "https://iimranchi.ac.in/media/2025/06/IIM-Ranchi-Logo-White-1024x714-1.png": "Image 9",
    "https://iimranchi.ac.in/media/2025/11/AMBA-1024x301.webp": "Image 10",
@@ -9604,7 +9605,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "17f44726ba6b95e6e5562e6e2c5033803d7bf00365e311af48485cad2909c565",
+  "hash": "10bdb176ca8477ca07f2bccb49d8cc6ebc718a679325098d42f2be913f3d8ff7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9688,6 +9689,7 @@
    "https://iimranchi.ac.in/media-coverage/2026/12/27409/": "आईआईएम रांची ने झारखंड में महिलाओं के नेतृत्व वाले उद्यमिता पर तीन दिवसीय प्रबंधन विकास कार्यक्रम आयोजित किया।",
    "https://iimranchi.ac.in/media-coverage/2026/12/27711/": "आईआईएम रांची में उद्यमी कंवल रेखी ने साझा किये स्टार्टअप के अनुभव",
    "https://iimranchi.ac.in/media-coverage/2026/12/27712/": "IIM Ranchi Hosts Causerie Chat with Shri. Kanwal Rekhi",
+   "https://iimranchi.ac.in/media-coverage/2026/12/27791/": "IIM Ranchi Inaugurates Three-Day Strategic Management Forum Conference 2026",
    "https://iimranchi.ac.in/media/2025/06/Home-Page-Video-1.mp4": "Video 6",
    "https://iimranchi.ac.in/media/2025/06/IIM-Ranchi-Logo-White-1024x714-1.png": "Image 9",
    "https://iimranchi.ac.in/media/2025/11/AMBA-1024x301.webp": "Image 10",
@@ -10023,7 +10025,9 @@
    "feffc88e2e",
    "61303e339e",
    "a6b66074ba",
-   "d1b7c1e949"
+   "d1b7c1e949",
+   "ccfa71869c",
+   "4b333eec03"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10206,6 +10210,8 @@
    "Raconteur: Volume 12.3 (Q4 2025)",
    "3 February 2026",
    "Media Coverage",
+   "IIM Ranchi Inaugurates Three-Day Strategic Management Forum Conference 2026",
+   "11 December 2026",
    "IIM Ranchi Hosts Causerie Chat with Shri. Kanwal Rekhi",
    "आईआईएम रांची में उद्यमी कंवल रेखी ने साझा किये स्टार्टअप के अनुभव",
    "आईआईएम रांची ने झारखंड में महिलाओं के नेतृत्व वाले उद्यमिता पर तीन दिवसीय प्रबंधन विकास कार्यक्रम आयोजित किया।",
@@ -10213,7 +10219,6 @@
    "IIM Ranchi Hosted a Three-Day Management Development Programme on Women-Led Entrepreneurship in Jharkhand",
    "CCL, IIM Ranchi Join Hands to Strengthen Executive Leadership Skills",
    "30 November 2026",
-   "IIM Ranchi Observes Constitution Day with Focus on Constitutional Values & Nation-Building",
    "भारतीय प्रबन्धन संस्थान राँची",
    "Indian Institute of Management Ranchi",
    "Admissions",
@@ -15732,7 +15737,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 4,
+  "fails": 5,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15792,7 +15797,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 27,
+  "fails": 28,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15907,7 +15912,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 6,
+  "fails": 7,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16060,7 +16065,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "8437ff1b72215671c9210ca7fcd275ecc486ba81803f884915f1e17b21cadd50",
+  "hash": "30cdef2ee18fcbeee61c9af50172a8b1e8112a3f7377ef43bdeeae096714ceab",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18642,7 +18647,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "2a99ab3b26e4803ade6d3e21c453648dba683556014b940ac1fc074b3510a691",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
@@ -18995,7 +19000,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
