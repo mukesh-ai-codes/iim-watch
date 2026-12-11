@@ -15732,7 +15732,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-10T08:01:38.002212+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15791,7 +15791,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 20,
+  "fails": 21,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15906,8 +15906,8 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 2,
-  "hash": "6fa26cfc4a4edea827478eace29d9236b78e6d131a7fd53c73ba7ae9ae679ff6",
+  "fails": 0,
+  "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://ug.iimb.ac.in/": "Home",
@@ -16046,7 +16046,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16059,7 +16059,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "8437ff1b72215671c9210ca7fcd275ecc486ba81803f884915f1e17b21cadd50",
+  "hash": "30cdef2ee18fcbeee61c9af50172a8b1e8112a3f7377ef43bdeeae096714ceab",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18994,7 +18994,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
