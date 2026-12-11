@@ -1864,6 +1864,7 @@
    "https://iimamritsar.ac.in/academics/ph-d/current-doctoral-students": "Current Doctoral Students",
    "https://iimamritsar.ac.in/academics/ph-d/graduated-phd-students": "Graduated PhD Students",
    "https://iimamritsar.ac.in/academics/ph-d/online-application-2026-27": "Online Application 2026-27",
+   "https://iimamritsar.ac.in/academics/ph-d/online-application-2027-28": "Online Application 2026-27",
    "https://iimamritsar.ac.in/academics/post-doctoral-fellowship/Message-from-Chairperson": "Message from Chairperson",
    "https://iimamritsar.ac.in/academics/post-doctoral-fellowship/about-program": "Post Doctoral Fellowship",
    "https://iimamritsar.ac.in/academics/post-doctoral-fellowship/online-application": "Online Application",
@@ -15739,7 +15740,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 6,
+  "fails": 7,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15799,7 +15800,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 29,
+  "fails": 30,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15914,7 +15915,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 8,
+  "fails": 9,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16067,7 +16068,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "30cdef2ee18fcbeee61c9af50172a8b1e8112a3f7377ef43bdeeae096714ceab",
+  "hash": "8437ff1b72215671c9210ca7fcd275ecc486ba81803f884915f1e17b21cadd50",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -19002,7 +19003,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-08T09:31:06.693750+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
