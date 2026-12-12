@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "f57471ff72c54b9c5fb118b6bea27c7a703d6eb6cbb60963d05fb1479da9e74a",
+  "hash": "c959a87b6ea205a4a172d2b865cc46c0f634baf2da1e3f699919699db4984224",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -991,6 +991,7 @@
    "https://christuniversity.in/events/37631": "Dec 14 2026 AI Workshop on Assessment, Feedback & Evaluation Using AI 14 Dec - 16 Dec 09:00 AM - 06:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37635": "Dec 12 2026 INKSPIRE - Reading Club Events 12 Dec 01:00 PM - 03:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37641": "Dec 18 2026 Three Day Online Workshop on Beyond the Classroom 18 Dec - 20 Dec 09:00 AM - 04:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37648": "Dec 14 2026 The Disability Support Cell Christmas Gathering - Jingle and Mingle 14 Dec 12:00 PM - 01:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -15746,7 +15747,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 90,
+  "fails": 91,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15806,7 +15807,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 113,
+  "fails": 114,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15921,7 +15922,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 92,
+  "fails": 93,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -19016,7 +19017,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 86,
+  "fails": 87,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
