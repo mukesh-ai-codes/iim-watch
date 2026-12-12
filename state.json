@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "0c58cc72d3108fc1930c7353316b89c959da229d9319a94af25c28191fa56201",
+  "hash": "b8a356bc0f7eeaae7a7915222ab9f139ec140a6ec0f2b7be3b44ddaefc009a47",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -994,6 +994,7 @@
    "https://christuniversity.in/events/37648": "Dec 14 2026 The Disability Support Cell Christmas Gathering - Jingle and Mingle 14 Dec 12:00 PM - 01:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37650": "Dec 14 2026 Public Viva-Voce Examination - Sreenivasulu Reddy D 14 Dec 11:15 AM - 01:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37651": "Dec 15 2026 Public Viva-Voce Examination - Alina Joseph 15 Dec 10:00 AM - 01:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37659": "Dec 14 2026 Rectors Day Pre-Event Celebrations 14 Dec - 15 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -10955,7 +10956,7 @@
  "https://iimsambalpur.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c406971723bf4590c2fa468bdb16967a65dbe5bc327c177d99502be43d6f3dc4",
+  "hash": "d3ec80ed0b657cf5e62259f4990e4ee8e2abae9baa5e2efb8839171fc2d65663",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -11059,6 +11060,7 @@
    "https://iimsambalpur.ac.in/students/sac-annual-report": "SAC Annual Report",
    "https://iimsambalpur.ac.in/students/student-committees": "Student Committees",
    "https://iimsambalpur.ac.in/tenders": "Tenders & Procurement →",
+   "https://iimsambalpur.ac.in/tenders/hiring-manpower-for-housekeeping-services-at-iim-sambalpur-campus": "IIMSBP/2020-21/RP/19 Hiring Manpower for Housekeeping Services at IIM Sambalpur Campus Closes 20 Jul 2020",
    "https://iimsambalpur.ac.in/uploads/media/Antiragging_Hepline_IIM_Sambalpur.pdf": "Anti-Ragging Helpline",
    "https://iimsambalpur.ac.in/wp-content/uploads/2026/10/Reservation-Policy.pdf": "Reservation Policy",
    "https://insite.iimsambalpur.ac.in/intranet/public/": "Intranet",
@@ -11072,7 +11074,7 @@
  "https://iimsambalpur.ac.in/?p=17022": {
   "down_open": false,
   "fails": 0,
-  "hash": "c406971723bf4590c2fa468bdb16967a65dbe5bc327c177d99502be43d6f3dc4",
+  "hash": "d3ec80ed0b657cf5e62259f4990e4ee8e2abae9baa5e2efb8839171fc2d65663",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -11176,6 +11178,7 @@
    "https://iimsambalpur.ac.in/students/sac-annual-report": "SAC Annual Report",
    "https://iimsambalpur.ac.in/students/student-committees": "Student Committees",
    "https://iimsambalpur.ac.in/tenders": "Tenders & Procurement →",
+   "https://iimsambalpur.ac.in/tenders/hiring-manpower-for-housekeeping-services-at-iim-sambalpur-campus": "IIMSBP/2020-21/RP/19 Hiring Manpower for Housekeeping Services at IIM Sambalpur Campus Closes 20 Jul 2020",
    "https://iimsambalpur.ac.in/uploads/media/Antiragging_Hepline_IIM_Sambalpur.pdf": "Anti-Ragging Helpline",
    "https://iimsambalpur.ac.in/wp-content/uploads/2026/10/Reservation-Policy.pdf": "Reservation Policy",
    "https://insite.iimsambalpur.ac.in/intranet/public/": "Intranet",
@@ -11680,7 +11683,10 @@
    "867c2bf876",
    "ba4ae24f78",
    "4a0a19218e",
-   "c032adc1ff"
+   "c032adc1ff",
+   "cd4638866e",
+   "eae2329a11",
+   "d6cd6c470a"
   ],
   "text": [
    "Indian Institute of Management Sambalpur | Indian Institute of Management Sambalpur",
@@ -12062,6 +12068,9 @@
    "Procurement",
    "Tenders",
    "All tenders →",
+   "IIMSBP/2020-21/RP/19",
+   "Hiring Manpower for Housekeeping Services at IIM Sambalpur Campus",
+   "Closes 20 Jul 2020",
    "Work with us",
    "All openings →",
    "Academic exchange",
@@ -15749,7 +15758,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 98,
+  "fails": 99,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15809,7 +15818,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 121,
+  "fails": 122,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15924,7 +15933,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 100,
+  "fails": 101,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -19020,7 +19029,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 94,
+  "fails": 95,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
