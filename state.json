@@ -9454,7 +9454,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "477515b43d9ad178e9c6050794cdc77a1ec5588c0144b4772ec1a520afe3a292",
+  "hash": "d8d640813418e70419b09c41bf2c48927ec9bad3537f8ccb93efc4675248159f",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9599,9 +9599,11 @@
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
    "https://iimranchi.ac.in/tender/": "Tender",
    "https://iimranchi.ac.in/tender/2026/11/26589/": "Providing Integrated Services of Catering, Housekeeping, Manpower & Hospitality Management Services at IIM Ranchi",
+   "https://iimranchi.ac.in/tender/2026/12/24860/": "GeM Bidding for CAMC of Water Purifiers",
    "https://iimranchi.ac.in/tender/2026/12/26474/": "NOTICE INVITING TENDER FOR Supply of Bajaj Outdoor Lights & Allied Accessories.",
    "https://iimranchi.ac.in/tender/2026/12/27591/": "Notice Inviting Tender for Supply and Fixing of Precast RCC Three-Seater Garden Bench at IIM Ranchi",
    "https://iimranchi.ac.in/tender/2026/12/27696/": "Cancellation Notice of ‘Providing Integrated Services of Catering, Housekeeping, Manpower and Hospitality Management Services at IIM Ranchi’",
+   "https://iimranchi.ac.in/tender/2026/12/27797/": "Open Tender Enquiry (OTE) for Procurement of Desktop Computers.",
    "https://iimranchi.ac.in/website-policies-disclosures/": "Website Policies & Disclosure",
    "https://iimranchi.ac.in/ycp": "ycp",
    "https://iimranchi.ac.in/ycp/": "YCP 5.0 – 5-day Offline Residential Event",
@@ -9613,7 +9615,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "477515b43d9ad178e9c6050794cdc77a1ec5588c0144b4772ec1a520afe3a292",
+  "hash": "d8d640813418e70419b09c41bf2c48927ec9bad3537f8ccb93efc4675248159f",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9758,9 +9760,11 @@
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
    "https://iimranchi.ac.in/tender/": "Tender",
    "https://iimranchi.ac.in/tender/2026/11/26589/": "Providing Integrated Services of Catering, Housekeeping, Manpower & Hospitality Management Services at IIM Ranchi",
+   "https://iimranchi.ac.in/tender/2026/12/24860/": "GeM Bidding for CAMC of Water Purifiers",
    "https://iimranchi.ac.in/tender/2026/12/26474/": "NOTICE INVITING TENDER FOR Supply of Bajaj Outdoor Lights & Allied Accessories.",
    "https://iimranchi.ac.in/tender/2026/12/27591/": "Notice Inviting Tender for Supply and Fixing of Precast RCC Three-Seater Garden Bench at IIM Ranchi",
    "https://iimranchi.ac.in/tender/2026/12/27696/": "Cancellation Notice of ‘Providing Integrated Services of Catering, Housekeeping, Manpower and Hospitality Management Services at IIM Ranchi’",
+   "https://iimranchi.ac.in/tender/2026/12/27797/": "Open Tender Enquiry (OTE) for Procurement of Desktop Computers.",
    "https://iimranchi.ac.in/website-policies-disclosures/": "Website Policies & Disclosure",
    "https://iimranchi.ac.in/ycp": "ycp",
    "https://iimranchi.ac.in/ycp/": "YCP 5.0 – 5-day Offline Residential Event",
@@ -10036,7 +10040,10 @@
    "a6b66074ba",
    "d1b7c1e949",
    "3039ee4a22",
-   "d8ea40918d"
+   "d8ea40918d",
+   "b676432e0f",
+   "5f2b4aef13",
+   "9fb22ff456"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10110,11 +10117,12 @@
    "18",
    "Announcements",
    "View All",
+   "Open Tender Enquiry (OTE) for Procurement of Desktop Computers.",
+   "12 December 2026",
+   "GeM Bidding for CAMC of Water Purifiers",
    "|| Notice for Faculty Recruitment ||",
    "9 December 2026",
    "NOTICE INVITING TENDER FOR Supply of Bajaj Outdoor Lights & Allied Accessories.",
-   "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
-   "|| Notice regarding PI date || Manager (Academics) ||",
    "Upcoming Events",
    "PREV",
    "December 2026",
@@ -15763,7 +15771,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 104,
+  "fails": 105,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15823,7 +15831,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 127,
+  "fails": 128,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15938,7 +15946,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 106,
+  "fails": 107,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16091,7 +16099,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "570f404d492359327f5065bd1f562e2da8c49ad29ca34945d07775418f8b970f",
+  "hash": "4b5102733ad1d70d157576ad40f0ac6fb5265f2302b9bcfcaccaaaa2b9fbd167",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -19034,7 +19042,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 100,
+  "fails": 101,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
