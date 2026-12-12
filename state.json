@@ -15771,7 +15771,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 108,
+  "fails": 109,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15831,7 +15831,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 131,
+  "fails": 132,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15946,7 +15946,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 110,
+  "fails": 111,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16438,8 +16438,8 @@
    "https://www.iimb.ac.in/about-institute": "About IIMB",
    "https://www.iimb.ac.in/about-institute/board": "Board",
    "https://www.iimb.ac.in/about-institute/equal-opportunity": "Office of Diversity and Inclusion",
-   "https://www.iimb.ac.in/about-institute/iimb-policy": "IIMB Policies",
-   "https://www.iimb.ac.in/about-institute/life-iimb": "life-iimb",
+   "https://www.iimb.ac.in/about-institute/iimb-policy": "Internal Committee",
+   "https://www.iimb.ac.in/about-institute/life-iimb": "Life @IIMB",
    "https://www.iimb.ac.in/about-institute/life-iimb/student-life": "student-life",
    "https://www.iimb.ac.in/about-institute/life-iimb/swo": "Student Welfare Office",
    "https://www.iimb.ac.in/about-institute/sustainability-iimb": "Sustainability",
@@ -16508,7 +16508,7 @@
    "https://www.iimb.ac.in/iimb-igbc-green-campus-rating-system": "IIM Bangalore sets a new benchmark in green campus excellence",
    "https://www.iimb.ac.in/iimb-joins-cobs": "Council on Business & Society (CoBS)",
    "https://www.iimb.ac.in/iimb-launches-chep-2026": "IIM Bangalore launches Centre for Health Economics and Policy (CHEP) to advance evidence-led decision-making in India's healthcare ecosystem",
-   "https://www.iimb.ac.in/iimb-research": "View all",
+   "https://www.iimb.ac.in/iimb-research": "Research",
    "https://www.iimb.ac.in/iimb-research/about-irb": "IIMB Institutional Review Board (IRB)",
    "https://www.iimb.ac.in/iimb-research/iimb-institutional-review-board": "IIMB Institutional Review Board (IRB)",
    "https://www.iimb.ac.in/iimb_conferences": "UPCOMING EVENTS",
@@ -16642,7 +16642,7 @@
    "https://www.iimb.ac.in/production-operations": "Production & Operations Management",
    "https://www.iimb.ac.in/programmes": "View all programmes",
    "https://www.iimb.ac.in/programmes/": "MBA & Masters Programmes",
-   "https://www.iimb.ac.in/programmes/doctoral-programme": "Doctoral Programme",
+   "https://www.iimb.ac.in/programmes/doctoral-programme": "Doctor of Philosophy (PhD), Five-year fulltime programme",
    "https://www.iimb.ac.in/programmes/epgp": "Master of Business Administration (MBA), One-year fulltime residential programme for Experienced Professionals (EPGP)",
    "https://www.iimb.ac.in/programmes/nsrpredoc": "N. S. Ramaswamy Pre-doctoral Fellowship (NSR Pre-doc)",
    "https://www.iimb.ac.in/programmes/pgp": "Master of Business Administration (MBA), Two-year fulltime programme (PGP)",
@@ -19042,7 +19042,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 104,
+  "fails": 105,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
