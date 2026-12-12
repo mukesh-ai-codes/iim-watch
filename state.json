@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c959a87b6ea205a4a172d2b865cc46c0f634baf2da1e3f699919699db4984224",
+  "hash": "79a7a9875849a57025bcf842968737eecbec0ec43f3cbe85461980832e9c0c1b",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -992,6 +992,7 @@
    "https://christuniversity.in/events/37635": "Dec 12 2026 INKSPIRE - Reading Club Events 12 Dec 01:00 PM - 03:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37641": "Dec 18 2026 Three Day Online Workshop on Beyond the Classroom 18 Dec - 20 Dec 09:00 AM - 04:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37648": "Dec 14 2026 The Disability Support Cell Christmas Gathering - Jingle and Mingle 14 Dec 12:00 PM - 01:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37650": "Dec 14 2026 Public Viva-Voce Examination - Sreenivasulu Reddy D 14 Dec 11:15 AM - 01:30 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -15747,7 +15748,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 91,
+  "fails": 92,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15807,7 +15808,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 114,
+  "fails": 115,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15922,7 +15923,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 93,
+  "fails": 94,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18664,7 +18665,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "2a99ab3b26e4803ade6d3e21c453648dba683556014b940ac1fc074b3510a691",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
@@ -19017,7 +19018,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 87,
+  "fails": 88,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
@@ -19304,7 +19305,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "b8471dcdef9b44ec9ce3636d86b61c27e778d05169b3e4e0ea705dcccb7da5e0",
+  "hash": "1c0a598847b7cfa9c64c1e8f9caa2b66f9c09e52f4c7b2f16ac68840dedbb962",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Ahmedabad",
