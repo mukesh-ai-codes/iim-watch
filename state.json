@@ -2521,7 +2521,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-10T16:15:54.497889+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -10956,7 +10956,7 @@
  "https://iimsambalpur.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c406971723bf4590c2fa468bdb16967a65dbe5bc327c177d99502be43d6f3dc4",
+  "hash": "ebc84aa8f2776c6ebd8f331dbeb514ca99b51d44b24ceda9ffa4962077d222f3",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -11060,6 +11060,7 @@
    "https://iimsambalpur.ac.in/students/sac-annual-report": "SAC Annual Report",
    "https://iimsambalpur.ac.in/students/student-committees": "Student Committees",
    "https://iimsambalpur.ac.in/tenders": "Tenders & Procurement →",
+   "https://iimsambalpur.ac.in/tenders/gem-bidding-for-sofas-modular-extendable-conference-table-and-credenzas": "GeM Bidding for Sofas, Modular Extendable Conference Table and Credenzas Closes 09 Sep 2019",
    "https://iimsambalpur.ac.in/tenders/hiring-manpower-for-housekeeping-services-at-iim-sambalpur-campus": "IIMSBP/2020-21/RP/19 Hiring Manpower for Housekeeping Services at IIM Sambalpur Campus Closes 20 Jul 2020",
    "https://iimsambalpur.ac.in/uploads/media/Antiragging_Hepline_IIM_Sambalpur.pdf": "Anti-Ragging Helpline",
    "https://iimsambalpur.ac.in/wp-content/uploads/2026/10/Reservation-Policy.pdf": "Reservation Policy",
@@ -11074,7 +11075,7 @@
  "https://iimsambalpur.ac.in/?p=17022": {
   "down_open": false,
   "fails": 0,
-  "hash": "c406971723bf4590c2fa468bdb16967a65dbe5bc327c177d99502be43d6f3dc4",
+  "hash": "ebc84aa8f2776c6ebd8f331dbeb514ca99b51d44b24ceda9ffa4962077d222f3",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -11178,6 +11179,7 @@
    "https://iimsambalpur.ac.in/students/sac-annual-report": "SAC Annual Report",
    "https://iimsambalpur.ac.in/students/student-committees": "Student Committees",
    "https://iimsambalpur.ac.in/tenders": "Tenders & Procurement →",
+   "https://iimsambalpur.ac.in/tenders/gem-bidding-for-sofas-modular-extendable-conference-table-and-credenzas": "GeM Bidding for Sofas, Modular Extendable Conference Table and Credenzas Closes 09 Sep 2019",
    "https://iimsambalpur.ac.in/tenders/hiring-manpower-for-housekeeping-services-at-iim-sambalpur-campus": "IIMSBP/2020-21/RP/19 Hiring Manpower for Housekeeping Services at IIM Sambalpur Campus Closes 20 Jul 2020",
    "https://iimsambalpur.ac.in/uploads/media/Antiragging_Hepline_IIM_Sambalpur.pdf": "Anti-Ragging Helpline",
    "https://iimsambalpur.ac.in/wp-content/uploads/2026/10/Reservation-Policy.pdf": "Reservation Policy",
@@ -11686,7 +11688,9 @@
    "c032adc1ff",
    "cd4638866e",
    "eae2329a11",
-   "d6cd6c470a"
+   "d6cd6c470a",
+   "2eb1aea980",
+   "f60102d769"
   ],
   "text": [
    "Indian Institute of Management Sambalpur | Indian Institute of Management Sambalpur",
@@ -12068,6 +12072,8 @@
    "Procurement",
    "Tenders",
    "All tenders →",
+   "GeM Bidding for Sofas, Modular Extendable Conference Table and Credenzas",
+   "Closes 09 Sep 2019",
    "Work with us",
    "All openings →",
    "Academic exchange",
@@ -15757,7 +15763,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 100,
+  "fails": 101,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15817,7 +15823,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 123,
+  "fails": 124,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15932,7 +15938,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 102,
+  "fails": 103,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -19028,7 +19034,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 96,
+  "fails": 97,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
