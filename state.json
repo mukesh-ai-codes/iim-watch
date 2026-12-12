@@ -2521,7 +2521,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-10T16:15:54.497889+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -10956,7 +10956,7 @@
  "https://iimsambalpur.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d3ec80ed0b657cf5e62259f4990e4ee8e2abae9baa5e2efb8839171fc2d65663",
+  "hash": "c406971723bf4590c2fa468bdb16967a65dbe5bc327c177d99502be43d6f3dc4",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -11074,7 +11074,7 @@
  "https://iimsambalpur.ac.in/?p=17022": {
   "down_open": false,
   "fails": 0,
-  "hash": "d3ec80ed0b657cf5e62259f4990e4ee8e2abae9baa5e2efb8839171fc2d65663",
+  "hash": "c406971723bf4590c2fa468bdb16967a65dbe5bc327c177d99502be43d6f3dc4",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -12068,9 +12068,6 @@
    "Procurement",
    "Tenders",
    "All tenders →",
-   "IIMSBP/2020-21/RP/19",
-   "Hiring Manpower for Housekeeping Services at IIM Sambalpur Campus",
-   "Closes 20 Jul 2020",
    "Work with us",
    "All openings →",
    "Academic exchange",
@@ -13834,7 +13831,7 @@
  "https://mithibai.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "dd82df0c243d18fff817de9d4d00b9bc3854868947e364a47b88ea531d8a1df3",
+  "hash": "836108124115137d494029462e3089c2727a9cd15feb5df98452ec4c2a798ff1",
   "links": {
    "http://www.mithibai.ac.in/naac/Website/Degree%20College_Prospectus_2023-24.pdf": "Prospectus",
    "https://mithibai.ac.in/academic-calendar/": "Academic Calendar",
@@ -14033,10 +14030,12 @@
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Time-Table-of-Regular-Practical-Examination-Bachelor-of-Science-Sem-VII-Oct-Nov-Dec-2026.pdf": "Time Table of Regular Practical Examination Bachelor of Science Sem – VII Oct, Nov, Dec, 2026",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Time-Table-of-Regular-Practical-Examination-Master-of-Arts-Sem-I-November-2026.pdf": "Time Table of Regular Practical Examination Master of Arts Sem – I November, 2026.",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/11/Time-Table-of-Regular-Practical-Examination-Master-of-Science-Sem-I-Oct-Nov-Dec-2026.pdf": "Time Table of Regular Practical Examination Master of Science Sem – I Oct, Nov, Dec, 2026",
+   "https://www.mithibai.ac.in/wp-content/uploads/2026/12/Bachelor-of-management-studies-Semester-I-Academic-Year-2026-2027.pdf": "NOTICE – Regular End Semester Examination Tentative Schedule of Bachelor of Management Studies, Semester- I Academic Year 2026 -2027",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/Career-Guidance-Session-for-FYJC-Students.pdf": "Career Guidance Session for F. Y. J. C. Arts / Science / Commerce Students",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/MA-.pdf": "Notice for the commencement of regular lectures and practicals for Fourth Year Honours Sem-VIII & PG",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/P-E-BOARD-EXAM.pdf": "Physical Education HSC Board Examination",
-   "https://www.mithibai.ac.in/wp-content/uploads/2026/12/Physical-Education-HSC-Board-Examination-.pdf": "Physical Education HSC Board Examination"
+   "https://www.mithibai.ac.in/wp-content/uploads/2026/12/Physical-Education-HSC-Board-Examination-.pdf": "Physical Education HSC Board Examination",
+   "https://www.mithibai.ac.in/wp-content/uploads/2026/12/REVISED-NOTICE-UG-SEM-I-III-V-VII-PG-SEM-I-III-RE-EXAMINATIONS-APPLICATION-.-JANUARY-2027-1111.pdf": "REVISED NOTICE of Online portal for Re-examination application, January, 2027 All UG Programs, Semester – I, III, V & VII ( for 2021-2022 to 2026-27 Batches)"
   },
   "name": "Mithibai College",
   "via": "direct"
@@ -15758,7 +15757,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 99,
+  "fails": 100,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15818,7 +15817,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 122,
+  "fails": 123,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15933,7 +15932,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 101,
+  "fails": 102,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -19029,7 +19028,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 95,
+  "fails": 96,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
