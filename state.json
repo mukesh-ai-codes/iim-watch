@@ -5536,7 +5536,7 @@
  },
  "https://iimk.ac.in/academic-programmes/BMS": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "27c36e1a1a25568ba8fb7ceb50103eb803a94d4b0626a46c73f00eca10316428",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -6161,7 +6161,7 @@
  },
  "https://iimk.ac.in/academic-programmes/BMS/bms-admission-overview": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "0aea1e1c9331212cc7491a8d20cb349d682c939f7d6f2aadd8522b105cc6b5f1",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -6855,7 +6855,7 @@
  },
  "https://iimk.ac.in/academic-programmes/BMS/bms-key-dates": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "bb9ef4373a9b88e39426713c88a0cc9daac300406478883b9dbd96c938fd6d83",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -7519,7 +7519,7 @@
  },
  "https://iimk.ac.in/academic-programmes/BMS/bms-overview": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "8a4c2289f3e636ed5e611ac4dd8688dcff86b7003a490ca95f0d74a8423df24c",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -15765,7 +15765,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": true,
-  "fails": 253,
+  "fails": 254,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15825,7 +15825,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 276,
+  "fails": 277,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15940,7 +15940,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 255,
+  "fails": 256,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16093,7 +16093,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "7786368a521b33ecb36a665299430b78b45cb540319deb2ed8107a1c056e15f1",
+  "hash": "c3553cd4a9150b0f37d53ae8cbab914f4c91c1e8b7680fa0e2bf796104593d3f",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16827,7 +16827,7 @@
  },
  "https://www.iimk.ac.in/admission_announcements": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "b5d0dfb2508144cc747d4eb96b93fb0076b41982953efbe67b0a4b192447261b",
   "links": {
    "http://researchblog.iimk.ac.in/": "Research Blog",
@@ -19038,7 +19038,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 249,
+  "fails": 250,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
