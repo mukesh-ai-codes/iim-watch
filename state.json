@@ -9456,7 +9456,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "61a8b680ef9b426720285467409906bf210ddc89992534a2d7bbf27c5e00666c",
+  "hash": "f11a71ba87a6405d81148710f90c38c9e98dbc06db7bd53af69750bb0a851236",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9620,7 +9620,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
   "fails": 0,
-  "hash": "61a8b680ef9b426720285467409906bf210ddc89992534a2d7bbf27c5e00666c",
+  "hash": "f11a71ba87a6405d81148710f90c38c9e98dbc06db7bd53af69750bb0a851236",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -10052,7 +10052,9 @@
    "1d476633cc",
    "7b6bc65a74",
    "4405c15b89",
-   "1e9fa39744"
+   "1e9fa39744",
+   "d9d44035fc",
+   "12a308e413"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10161,6 +10163,7 @@
    "15",
    "17",
    "19",
+   "FD 2026",
    "SC 2026",
    "20",
    "22",
@@ -10173,6 +10176,7 @@
    "28",
    "31",
    "18th Foundation Day",
+   "15 December 2026",
    "Startup Conclave 2026",
    "19 December 2026",
    "YCP 5.0 – 5-day Offline Residential Event",
@@ -15779,7 +15783,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
   "down_open": true,
-  "fails": 35,
+  "fails": 36,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15839,7 +15843,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 337,
+  "fails": 338,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15954,7 +15958,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 316,
+  "fails": 317,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
