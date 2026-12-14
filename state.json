@@ -858,8 +858,8 @@
  },
  "https://christuniversity.in/": {
   "down_open": false,
-  "fails": 1,
-  "hash": "14d0f8a0c6c6b794ada2d6b0d914e655c7b27b5666be72d96e457fc53cc9a679",
+  "fails": 0,
+  "hash": "f84ed467c99b71e880d739801cf5771e9d29c36dcf0bf8bd26b3902def2b8b4a",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -995,6 +995,10 @@
    "https://christuniversity.in/events/37648": "Dec 14 2026 The Disability Support Cell Christmas Gathering - Jingle and Mingle 14 Dec 12:00 PM - 01:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37650": "Dec 14 2026 Public Viva-Voce Examination - Sreenivasulu Reddy D 14 Dec 11:15 AM - 01:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37651": "Dec 15 2026 Public Viva-Voce Examination - Alina Joseph 15 Dec 10:00 AM - 01:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37652": "Dec 16 2026 Public Viva-Voce Examination - Raj Kiran C A 16 Dec 11:00 AM - 01:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37653": "Dec 17 2026 International Webinar Series Talk-2 17 Dec 09:15 AM - 10:30 AM Bangalore Central Campus",
+   "https://christuniversity.in/events/37654": "Dec 17 2026 Public Viva-Voce Examination - B G Maya Patel 17 Dec 11:00 AM - 01:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37655": "Dec 17 2026 Public Viva-Voce Examination - Marian Dias 17 Dec 10:30 AM - 12:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37659": "Dec 14 2026 Rectors Day Pre-Event Celebrations 14 Dec - 15 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
@@ -1122,7 +1126,7 @@
  },
  "https://dbe.iimb.ac.in/admissions": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "a655e0ceceef50dc42d88b2e8b027c743bbda73acbe65e52437b8e821265d16f",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -1457,7 +1461,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -9455,7 +9459,7 @@
  },
  "https://iimranchi.ac.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "f11a71ba87a6405d81148710f90c38c9e98dbc06db7bd53af69750bb0a851236",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9619,7 +9623,7 @@
  },
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "f11a71ba87a6405d81148710f90c38c9e98dbc06db7bd53af69750bb0a851236",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -15784,7 +15788,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
   "down_open": true,
-  "fails": 54,
+  "fails": 55,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15844,7 +15848,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 356,
+  "fails": 357,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15959,7 +15963,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 335,
+  "fails": 336,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16112,7 +16116,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "ec543cf45d25f41336c55f8ea5ae6efe9ebf8a971fe15a1b8e9a342e2d487281",
+  "hash": "4b5102733ad1d70d157576ad40f0ac6fb5265f2302b9bcfcaccaaaa2b9fbd167",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18704,7 +18708,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "2a99ab3b26e4803ade6d3e21c453648dba683556014b940ac1fc074b3510a691",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
