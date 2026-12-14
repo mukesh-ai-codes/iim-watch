@@ -15766,7 +15766,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
   "down_open": true,
-  "fails": 24,
+  "fails": 25,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15826,7 +15826,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 326,
+  "fails": 327,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15941,7 +15941,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 305,
+  "fails": 306,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16094,7 +16094,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "98472a999cf94b1a04b25ec7a8a1eff81b04b1f214972a65f22539929d24db88",
+  "hash": "570f404d492359327f5065bd1f562e2da8c49ad29ca34945d07775418f8b970f",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -17419,7 +17419,7 @@
  "https://www.iiml.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c167532a4da86d4122efa4ad791a1acbc3e8d435042d6c5c4699ecca376e415b",
+  "hash": "c4ed021716f1892ef5d0248a5434242695b0f829484708b9b9fefce7bb9be7a6",
   "links": {
    "http://www.iiml.ac.in/admission/mdp/mdpCalendar": "Short Duration Programmes",
    "http://www.iiml.ac.in/centres-excellence-introduction": "Centres of Excellence",
@@ -17596,6 +17596,7 @@
    "https://www.iiml.ac.in/sites/default/files/upload/news/130385418NIRF%202025.pdf": "IIM Lucknow Secures 5th Position in NIRF Rankings 2025",
    "https://www.iiml.ac.in/sites/default/files/upload/news/1365283596Industry Academia Collaboration.pdf": "Apr 15 2026 IIM Lucknow enters into a strategic partnership with AIDA and UPPCL Size: 540 kb | Language: English",
    "https://www.iiml.ac.in/sites/default/files/upload/news/1865882257Advertisement for admisions of PhD 28th Batch.pdf": "Nov 23 2026 Doctoral Programme in Management (PhD) Admission-2027 Size: 187 kb | Language: English",
+   "https://www.iiml.ac.in/sites/default/files/upload/news/254070662IIML EIC wins ET NOW Excellence Award 2026.pdf": "Dec 14 2026 IIML's EIC bags ETNow Excellence Award 2026 Size: 303 kb | Language: English",
    "https://www.iiml.ac.in/sites/default/files/upload/news/573921088IIML Admission Policy Batch 2027-2029.pdf": "Dec 07 2026 Admission Policy MBA/ABM/SM 2027-29 Batch Size: 288 kb | Language: English",
    "https://www.iiml.ac.in/sites/default/files/upload/news/678191823IIM Lucknow’s IPMX Secures 58th Rank in the Prestigious Financial Times MBA Rankings 2026.pdf": "Feb 18 2026 IIM Lucknow’s IPMX Secures 58th Rank in the Prestigious FT Global MBA Rankings 2026 Size: 297 kb | Language: English",
    "https://www.iiml.ac.in/student-corner": "Student Corner",
@@ -19039,7 +19040,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 299,
+  "fails": 300,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
@@ -19345,6 +19346,7 @@
    "https://commerce.nmims.edu/": "ASMSOC Mumbai",
    "https://design.nmims.edu/": "Design",
    "https://economics.nmims.edu/": "SAMSOE Mumbai",
+   "https://economics.nmims.edu/msc-economics/": "",
    "https://engineering-shirpur.nmims.edu/": "MPSTME Shirpur",
    "https://engineering.nmims.edu/": "MPSTME Mumbai",
    "https://engineering.nmims.edu/diploma/": "",
