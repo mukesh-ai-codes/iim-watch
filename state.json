@@ -858,7 +858,7 @@
  },
  "https://christuniversity.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "14d0f8a0c6c6b794ada2d6b0d914e655c7b27b5666be72d96e457fc53cc9a679",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
@@ -1804,14 +1804,14 @@
    ",",
    "Ministry of Electronics & Information Technology",
    ", Government of India",
-   "14.12.2026"
+   "10.12.2026"
   ],
   "via": "direct"
  },
  "https://iimamritsar.ac.in/academics/ipm/about-program": {
   "down_open": false,
   "fails": 0,
-  "hash": "c7f4211a622547785c941711a5a6189a20af6fb32dad9afa090b2a1ecb6c2467",
+  "hash": "a72779a215f23cdf8f15d6b04ebf26b688f2a11bdaba8e6d8acb074895961a07",
   "links": {
    "http://intranet.iimamritsar.ac.in/": "Intranet",
    "https://admission.iimamritsar.ac.in/apply-register-mba": "Apply for MBA",
@@ -15768,7 +15768,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
   "down_open": true,
-  "fails": 27,
+  "fails": 28,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15828,7 +15828,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 329,
+  "fails": 330,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15943,7 +15943,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 308,
+  "fails": 309,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16096,7 +16096,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "4b5102733ad1d70d157576ad40f0ac6fb5265f2302b9bcfcaccaaaa2b9fbd167",
+  "hash": "570f404d492359327f5065bd1f562e2da8c49ad29ca34945d07775418f8b970f",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -19041,8 +19041,8 @@
  },
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
-  "down_open": true,
-  "fails": 302,
+  "down_open": false,
+  "fails": 0,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
