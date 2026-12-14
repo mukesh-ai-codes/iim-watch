@@ -14813,7 +14813,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "2cf2936308f777dc23bba762fdceda48dda4e0188603c1148a7dae670854fe0a",
+  "hash": "294e4363945e1efad8ec160c87294a6b9929671d720eecc214c78101567fa8ab",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15700,6 +15700,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -15768,7 +15769,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
   "down_open": true,
-  "fails": 30,
+  "fails": 31,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15828,7 +15829,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 332,
+  "fails": 333,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15943,7 +15944,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 311,
+  "fails": 312,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18760,7 +18761,7 @@
  "https://www.nalsar.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "e16243a2f28949889fb7fba1609b718a9cb81eceb74b3431b765ded7b144cb34",
+  "hash": "3106b1623038cf5e4aa131707f57e1020e7f3cd719a0da64bc480a66eb833a53",
   "links": {
    "https://nalsar.ac.in/": "",
    "https://nalsar.ac.in/about/annual-reports-and-financial-statements/": "Annual Reports and Financial Statements",
@@ -18792,6 +18793,7 @@
    "https://nalsar.ac.in/news-and-events/tenders-and-quotations/": "Tenders & Quotations",
    "https://nalsar.ac.in/news-and-events/tenders-and-quotations/sealed-quotation-are-invited-for-provision-of-rubber-speed-breakers-convex-mirrors-and-epoxy-road-markings-at-various-locations-on-the-nalsar-campus/": "Department of Engineering",
    "https://nalsar.ac.in/news-and-events/tenders-and-quotations/sealed-quotations-are-invited-for-the-cleaning-of-raw-and-drinking-water-tanks-at-nalsar-university-of-law/": "Department of Engineering",
+   "https://nalsar.ac.in/news-and-events/tenders-and-quotations/sealed-quotations-are-invited-for-the-cleaning-of-raw-and-drinking-water-tanks-at-nalsar/": "Department of Engineering",
    "https://nalsar.ac.in/news-and-events/tenders-and-quotations/sealed-quotations-are-invited-for-the-general-servicing-of-dg-generators-at-nalsar-university-of-law-2/": "Department of Engineering",
    "https://nalsar.ac.in/news-and-events/tenders-and-quotations/tenders-are-invited-for-construction-of-extension-of-gh-i-gym-at-nalsar-university-of-law-shameerpet-hyderabad-medchal-malkajgiri-district-telangana-state/": "Department of Engineering",
    "https://nalsar.ac.in/news-and-events/tenders-and-quotations/tenders-are-invited-for-repairs-replacement-of-defective-infrastructure-of-the-fire-fighting-system-at-nalsar-university-of-law-shameerpet-hyderabad-medchal-malkajgiri-district-telangana-state/": "Department of Engineering",
@@ -19043,7 +19045,7 @@
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
+  "hash": "af742a7d11287d051aa84df5f3ec5464ce6844614dc1e3bd9ff8a31f435df7da",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
    "https://niituniversity.in": "niituniversity.in",
@@ -19244,7 +19246,7 @@
    "https://niituniversity.in/research/centres-of-excellence/": "Centres of excellence",
    "https://niituniversity.in/research/conferences": "Conferences",
    "https://niituniversity.in/research/conferences/": "Conferences",
-   "https://niituniversity.in/research/conferences/best-practices-teaching-learning-technology-symposium": "Teaching Learning Symposium",
+   "https://niituniversity.in/research/conferences/best-practices-teaching-learning-technology-symposium": "Symposium on Best Practices in Teaching Learning using Technology 2026",
    "https://niituniversity.in/research/conferences/entente-2021": "Entente",
    "https://niituniversity.in/research/conferences/nu-research-symposium": "NU research symposium",
    "https://niituniversity.in/research/conferences/nuclearcse": "NUclearCSE",
