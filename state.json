@@ -15784,7 +15784,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
   "down_open": true,
-  "fails": 52,
+  "fails": 53,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15844,7 +15844,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 354,
+  "fails": 355,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15959,7 +15959,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 333,
+  "fails": 334,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18776,7 +18776,7 @@
  "https://www.nalsar.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "3106b1623038cf5e4aa131707f57e1020e7f3cd719a0da64bc480a66eb833a53",
+  "hash": "bc76b4cc5e62fb94b9fef2befbec7af2ff357a29769a35c858633661cbfbf67f",
   "links": {
    "https://nalsar.ac.in/": "",
    "https://nalsar.ac.in/about/annual-reports-and-financial-statements/": "Annual Reports and Financial Statements",
@@ -18823,11 +18823,12 @@
    "https://nalsar.ac.in/news/nalsar-establishes-dr-b-r-ambedkar-chair-on-constitutional-law-and-social-inclusion/": "NALSAR Establishes Dr. B.R. Ambedkar Chair on Constitutional Law and Social Inclusion",
    "https://nalsar.ac.in/news/nalsar-marks-upsc-centenary-through-collaborative-book-on-100-landmark-judgments-that-shaped-public-service-commissions/": "NALSAR marks UPSC Centenary through Collaborative Book on 100 Landmark Judgments that shaped Public Service Commissions",
    "https://nalsar.ac.in/news/nalsar-student-scholarships-2026-27/": "Applications Open for NALSAR Student Scholarships 2026-27",
-   "https://nalsar.ac.in/news/nalsar-university-launches-odr-centre-for-mediation-to-resolve-consumer-disputes/": "NALSAR launches ODR Centre for Mediation to resolve consumer disputes 13 Nov 2026",
+   "https://nalsar.ac.in/news/nalsar-university-launches-odr-centre-for-mediation-to-resolve-consumer-disputes/": "NALSAR launches ODR Centre for Mediation to resolve consumer disputes",
    "https://nalsar.ac.in/news/nalsar-university-of-law-hyderabad-and-kshetra-foundation-for-dialogues-2-day-online-workshop-on-conflict-transformation-through-the-dialogic-method-12-13-december-2026/": "Directorate of Distance Education",
    "https://nalsar.ac.in/news/notification-for-the-online-course-on-indian-electricity-law/": "Admissions Notification for the Online Course on Indian Electricity Law",
    "https://nalsar.ac.in/news/nptel-online-certification-courses-list-of-available-courses/": "NPTEL Online Certification Courses – List of Available Courses",
    "https://nalsar.ac.in/news/prof-dr-murali-karnam-appointed-to-telangana-state-legal-services-authority/": "Prof. (Dr.) Murali Karnam appointed to Telangana State Legal Services Authority",
+   "https://nalsar.ac.in/news/professor-anup-surendranath-wins-2026-franco-german-prize-for-human-rights-and-the-rule-of-law/": "Professor Anup Surendranath Wins 2026 Franco-German Prize for Human Rights and the Rule of Law 10 Dec 2026",
    "https://nalsar.ac.in/nirf/": "NIRF",
    "https://nalsar.ac.in/people/": "People",
    "https://nalsar.ac.in/people/faculty/": "Faculty",
