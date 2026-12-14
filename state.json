@@ -15766,7 +15766,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-11T09:15:54.372335+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15826,7 +15826,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 298,
+  "fails": 299,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15941,7 +15941,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 277,
+  "fails": 278,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -19039,7 +19039,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": true,
-  "fails": 271,
+  "fails": 272,
   "hash": "653d3d6b7aea4606dd8571d5968688fc3071cb760437346d2ee164f64de1fc50",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
@@ -20185,7 +20185,7 @@
  "https://www.tapmi.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "5306abc8c9b7292d9a2da887e34133ca4099d5d51876ce326d510c2b2a647e75",
+  "hash": "41af6d0f03aeb914bb5bf9afd313cbc1ac7a7f9d9ea250a18895cd5bda618914",
   "links": {
    "https://www.tapmi.edu.in": "www.tapmi.edu.in",
    "https://www.tapmi.edu.in/": "",
@@ -20209,6 +20209,8 @@
    "https://www.tapmi.edu.in/mba-courses/": "MBA Programs",
    "https://www.tapmi.edu.in/national-institutional-ranking-framework/": "NIRF",
    "https://www.tapmi.edu.in/news-blog/": "TAPMI in the News",
+   "https://www.tapmi.edu.in/news-category/tapmi-in-news/": "Articles",
+   "https://www.tapmi.edu.in/news/press-releases/": "Press Releases",
    "https://www.tapmi.edu.in/newsroom-and-media/": "Newsroom & Media",
    "https://www.tapmi.edu.in/phd-doctoral-programs/": "Doctoral Programs",
    "https://www.tapmi.edu.in/placement/": "Placement and Corporate Engagement",
