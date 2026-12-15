@@ -292,7 +292,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-15T19:31:16.923898+00:00",
   "down_open": true,
-  "fails": 6,
+  "fails": 7,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -2528,7 +2528,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-10T16:15:54.497889+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -15783,7 +15783,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-15T19:31:16.923898+00:00",
   "down_open": true,
-  "fails": 6,
+  "fails": 7,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15843,7 +15843,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-15T16:01:44.439846+00:00",
   "down_open": false,
-  "fails": 6,
+  "fails": 7,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15958,7 +15958,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 439,
+  "fails": 440,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16111,7 +16111,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "aed33c24a698110804b9975507204cffb587f30ffb144db172647d175f1f28dd",
+  "hash": "59c550461dce415b773c53bbadeb9c5970331a9820c6329fa8f76d8e773150dd",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16310,7 +16310,7 @@
  "https://www.iift.ac.in/": {
   "down_alert_at": "2026-12-15T12:31:16.059725+00:00",
   "down_open": false,
-  "fails": 13,
+  "fails": 14,
   "hash": "46f2ae156ee510b3ff93263ae2957c57f07593fff388873d72d6dd99d06a6da7",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
