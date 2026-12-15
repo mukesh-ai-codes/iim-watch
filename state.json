@@ -14064,7 +14064,7 @@
  "https://news.iimu.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "29089cbbfb2a3d0ff9fcca8477094617505359a2c85473b4fa35a72c6cbf473d",
+  "hash": "f84474303cd53602c2318436b4ee48d3c04defa788f5e8b03a6f9ab8255b7d26",
   "links": {
    "https://iimu.ac.in/": "",
    "https://news.iimu.ac.in/": "IIMU News",
@@ -14081,6 +14081,7 @@
    "https://news.iimu.ac.in/africa-rising-opportunities-for-advancing-theory-on-people-institutions-and-the-nation-state-in-international-business/": "Africa rising: Opportunities for advancing theory on people, institutions, and the nation state in international business",
    "https://news.iimu.ac.in/applications-are-invited-for-the-post-of-director/": "Applications are invited for the Post of Director",
    "https://news.iimu.ac.in/april-15-2026-prof-vijayta-doshi/": "Prof. Vijayta Doshi’s co-authored editorial, titled “Indigeneity and Indigenous Peoples Around the World: Expanding the Intersections of Business and Society”, has been accepted for publication in the",
+   "https://news.iimu.ac.in/atigya-saxena-research-paper-dec-15-2026/": "Atigya Saxena (Research Assistant)’s Research Paper titled “Strategic Economic Positioning of India’s Sustainable Agricultural Trade in G20 Markets: Competitiveness and Trade Potential Analysis” has b",
    "https://news.iimu.ac.in/author/manmohan-rathoreiimu-ac-in/": "[email protected]",
    "https://news.iimu.ac.in/b-schools-turn-consultants/": "B-Schools Turn Consultants",
    "https://news.iimu.ac.in/block-the-adblockers-strategic-choices-of-competing-platforms-and-their-impacts/": "Block the Adblockers? Strategic Choices of Competing Platforms and Their Impacts",
@@ -15780,7 +15781,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
   "down_open": true,
-  "fails": 125,
+  "fails": 126,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15840,7 +15841,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 427,
+  "fails": 428,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15955,7 +15956,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 406,
+  "fails": 407,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16305,7 +16306,7 @@
  },
  "https://www.iift.ac.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "46f2ae156ee510b3ff93263ae2957c57f07593fff388873d72d6dd99d06a6da7",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
