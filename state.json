@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c770e8e3d8cf31a8aa3e5037586b7f4c9dd0592d468d6b46ec568033429dd48b",
+  "hash": "3f6a040df31bb19235c8db4907c000e361154bbaabdf65be70a481d8526bb1de",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -999,6 +999,7 @@
    "https://christuniversity.in/events/37653": "Dec 17 2026 International Webinar Series Talk-2 17 Dec 09:15 AM - 10:30 AM Bangalore Central Campus",
    "https://christuniversity.in/events/37654": "Dec 17 2026 Public Viva-Voce Examination - B G Maya Patel 17 Dec 11:00 AM - 01:00 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37655": "Dec 17 2026 Public Viva-Voce Examination - Marian Dias 17 Dec 10:30 AM - 12:30 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37658": "Dec 18 2026 CAREERSCOPE - 2 Day National Seminar on Career Development 18 Dec - 19 Dec 09:00 AM - 12:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37659": "Dec 14 2026 Rectors Day Pre-Event Celebrations 14 Dec - 15 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
@@ -9621,8 +9622,9 @@
   "via": "direct"
  },
  "https://iimranchi.ac.in/p/ipm": {
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2026-12-15T18:31:13.134284+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "74828818bc4c58e47cec9fe9029435cd72060c8aa4c9bbbe70034ea31552aba9",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -15690,8 +15692,8 @@
  },
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
-  "down_open": true,
-  "fails": 151,
+  "down_open": false,
+  "fails": 0,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15750,8 +15752,8 @@
  },
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-15T16:01:44.439846+00:00",
-  "down_open": true,
-  "fails": 13,
+  "down_open": false,
+  "fails": 0,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15866,7 +15868,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 432,
+  "fails": 433,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16218,7 +16220,7 @@
  "https://www.iift.ac.in/": {
   "down_alert_at": "2026-12-15T12:31:16.059725+00:00",
   "down_open": false,
-  "fails": 6,
+  "fails": 7,
   "hash": "46f2ae156ee510b3ff93263ae2957c57f07593fff388873d72d6dd99d06a6da7",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
