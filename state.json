@@ -1126,7 +1126,7 @@
  },
  "https://dbe.iimb.ac.in/admissions": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "1af1b06723b4410b673c9c6de6770bec26cce4a375d916a94e0f488cec3f0218",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -1347,7 +1347,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "0e093f093d80bb5023eba49b6e4cf92bc5546e0c425e71470464db2e5d21ad8b",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -2327,7 +2327,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-10T16:15:54.497889+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -9258,7 +9258,7 @@
  },
  "https://iimranchi.ac.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "ca06b847a163cddbb747c3c3b4b0772fedafff0eef994ab5f3dcc59342862f94",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9422,7 +9422,7 @@
  },
  "https://iimranchi.ac.in/p/ipm": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "ca06b847a163cddbb747c3c3b4b0772fedafff0eef994ab5f3dcc59342862f94",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -15489,7 +15489,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
   "down_open": true,
-  "fails": 109,
+  "fails": 110,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15549,7 +15549,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 411,
+  "fails": 412,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15664,7 +15664,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 390,
+  "fails": 391,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18410,7 +18410,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "dee1bc1b33969a5f74ad760896e3c9bf3a953772e3f3fa22269c3e8714224c14",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
