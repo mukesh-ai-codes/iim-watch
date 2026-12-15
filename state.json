@@ -15781,7 +15781,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
   "down_open": true,
-  "fails": 112,
+  "fails": 113,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15841,7 +15841,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 414,
+  "fails": 415,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15956,7 +15956,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 393,
+  "fails": 394,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16109,7 +16109,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "4c42600643d90619d0900a904c9fb91f47f07c20da0b142d36d220503db02093",
+  "hash": "ec543cf45d25f41336c55f8ea5ae6efe9ebf8a971fe15a1b8e9a342e2d487281",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18774,11 +18774,12 @@
  "https://www.nalsar.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "bc76b4cc5e62fb94b9fef2befbec7af2ff357a29769a35c858633661cbfbf67f",
+  "hash": "7c7817e2f24b48ec8f0499116c6a5abba5f4c9fb517eb75fdbe4e2d395b869ea",
   "links": {
    "https://nalsar.ac.in/": "",
    "https://nalsar.ac.in/about/annual-reports-and-financial-statements/": "Annual Reports and Financial Statements",
    "https://nalsar.ac.in/about/disclosures-under-rti-act/": "Disclosures Under RTI Act",
+   "https://nalsar.ac.in/about/endowment-scheme/": "Endowment Scheme",
    "https://nalsar.ac.in/about/history-of-nalsar/": "History of NALSAR",
    "https://nalsar.ac.in/about/nalsar-committees/": "NALSAR’s Committees",
    "https://nalsar.ac.in/about/organisation/": "Organisation",
