@@ -14380,7 +14380,7 @@
  "https://npat.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "fb0af369121c167e2680265074452f5a7fe99401122374edb2d0c1cdbe656bfc",
+  "hash": "87645e7a88009e8148b0cc33ea72a1e70760c4b95c5dc17d7f6dc4ee970b7e95",
   "links": {
    "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf": "View Dates",
    "https://nmims.edu/docs/2027/NPAT_NCET_MST_NLAT-2027.pdf": "View Dates",
@@ -14660,7 +14660,6 @@
    "Mumbai",
    "Navi Mumbai",
    "Contact us",
-   "Candidate Login",
    "One Exam,",
    "Countless Opportunities",
    "Commerce | Economics | Liberal Arts | Branding & Advertising | International Studies | Management | Hospitality Management",
@@ -14742,6 +14741,7 @@
    "BBA (Hospitality Management) | BBA (Tourism Management)",
    "Steps",
    "to register",
+   "Candidate Login",
    "International",
    "Linkages",
    "NMIMS proudly collaborates with leading global universities, including the University of Leeds, Clark University, and the University of Queensland, among others. These partnerships offer students exceptional opportunities for international exposure, academic exchange, and cultural enrichment. Prepar",
@@ -15781,7 +15781,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
   "down_open": true,
-  "fails": 120,
+  "fails": 121,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15841,7 +15841,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 422,
+  "fails": 423,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15956,7 +15956,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 401,
+  "fails": 402,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16109,7 +16109,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "7786368a521b33ecb36a665299430b78b45cb540319deb2ed8107a1c056e15f1",
+  "hash": "4c42600643d90619d0900a904c9fb91f47f07c20da0b142d36d220503db02093",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
