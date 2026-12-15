@@ -2527,7 +2527,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-10T16:15:54.497889+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -15781,7 +15781,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
   "down_open": true,
-  "fails": 127,
+  "fails": 128,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15841,7 +15841,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 429,
+  "fails": 430,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15956,7 +15956,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 408,
+  "fails": 409,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16109,7 +16109,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "7786368a521b33ecb36a665299430b78b45cb540319deb2ed8107a1c056e15f1",
+  "hash": "fed46c868ae987e7e2897bdca097b975d777b48071833bbc8c0eba1d6583c338",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16242,6 +16242,7 @@
    "https://www.alliance.edu.in/ecs_event/get-to-know-about-m-tech-programs-at-au-quasar/": "05 Dec 2026 Get to Know About M. Tech. Programs at AU-QUASAR",
    "https://www.alliance.edu.in/ecs_event/international-conference-on-ic-engine-propulsion-and-combustion-2-0/": "27 Nov 2026 International Conference on IC Engine, Propulsion and Combustion – 2.0",
    "https://www.alliance.edu.in/ecs_event/teaching-data-visualisation-and-digital-storytelling/": "16 Dec 2026 Teaching Data Visualisation and Digital Storytelling",
+   "https://www.alliance.edu.in/ecs_event/union-budget-2027-investing-in-indias-human-potential/": "20 Dec 2026 Union Budget 2027: Investing in India’s Human Potential",
    "https://www.alliance.edu.in/events": "VIEW ALL EVENTS",
    "https://www.alliance.edu.in/faculties/alumni/": "Alumni",
    "https://www.alliance.edu.in/global-search/": "",
@@ -16305,8 +16306,9 @@
   "via": "direct"
  },
  "https://www.iift.ac.in/": {
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2026-12-15T12:31:16.059725+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "46f2ae156ee510b3ff93263ae2957c57f07593fff388873d72d6dd99d06a6da7",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
@@ -18704,7 +18706,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "dee1bc1b33969a5f74ad760896e3c9bf3a953772e3f3fa22269c3e8714224c14",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
