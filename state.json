@@ -2527,7 +2527,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-10T16:15:54.497889+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -15782,7 +15782,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-14T05:45:50.654954+00:00",
   "down_open": true,
-  "fails": 94,
+  "fails": 95,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15842,7 +15842,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-10T09:31:16.001080+00:00",
   "down_open": false,
-  "fails": 396,
+  "fails": 397,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15957,7 +15957,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-10T12:15:54.651333+00:00",
   "down_open": false,
-  "fails": 375,
+  "fails": 376,
   "hash": "a10b7202e469658fa1616ce33e7266e9fce8e322af5986fd3d609b8a933613ac",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16110,7 +16110,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "4b5102733ad1d70d157576ad40f0ac6fb5265f2302b9bcfcaccaaaa2b9fbd167",
+  "hash": "c3553cd4a9150b0f37d53ae8cbab914f4c91c1e8b7680fa0e2bf796104593d3f",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18702,7 +18702,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "2a99ab3b26e4803ade6d3e21c453648dba683556014b940ac1fc074b3510a691",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
@@ -20201,7 +20201,7 @@
  "https://www.tapmi.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "41af6d0f03aeb914bb5bf9afd313cbc1ac7a7f9d9ea250a18895cd5bda618914",
+  "hash": "df05e3028ef0b2e89835ebc264e9d42423f34b60ec780cb49d3133cdf2ee0af7",
   "links": {
    "https://www.tapmi.edu.in": "www.tapmi.edu.in",
    "https://www.tapmi.edu.in/": "",
@@ -20225,7 +20225,7 @@
    "https://www.tapmi.edu.in/mba-courses/": "MBA Programs",
    "https://www.tapmi.edu.in/national-institutional-ranking-framework/": "NIRF",
    "https://www.tapmi.edu.in/news-blog/": "TAPMI in the News",
-   "https://www.tapmi.edu.in/news-category/tapmi-in-news/": "Articles",
+   "https://www.tapmi.edu.in/news-category/tapmi-in-news/": "Faculty in News",
    "https://www.tapmi.edu.in/news/press-releases/": "Press Releases",
    "https://www.tapmi.edu.in/newsroom-and-media/": "Newsroom & Media",
    "https://www.tapmi.edu.in/phd-doctoral-programs/": "Doctoral Programs",
