@@ -292,7 +292,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-15T19:31:16.923898+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -15802,7 +15802,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-15T19:31:16.923898+00:00",
   "down_open": false,
-  "fails": 3,
+  "fails": 4,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15860,9 +15860,9 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/faq/": {
-  "down_alert_at": "2026-12-15T16:01:44.439846+00:00",
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2026-12-16T18:45:54.710997+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15977,7 +15977,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-15T23:15:55.372567+00:00",
   "down_open": false,
-  "fails": 3,
+  "fails": 4,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16133,7 +16133,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "9431ca50012db4f476bdfbd9a587248d407505dc55cb3d30ecf9c00e8d965265",
+  "hash": "df6dd3045bdd0c0a04775a2d7dda4a93c95a67394c32b925c1f6d6e536dde90b",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
