@@ -9468,7 +9468,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "f11a71ba87a6405d81148710f90c38c9e98dbc06db7bd53af69750bb0a851236",
+  "hash": "d58b022beffaa8b221b89b5d017a708a615fca180f8fbfd458f2903d8183142d",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9513,7 +9513,7 @@
    "https://iimranchi.ac.in/ephd/": "Executive Ph.D.",
    "https://iimranchi.ac.in/equal-opportunity-cell/": "EOC",
    "https://iimranchi.ac.in/event/15th-convocation/": "",
-   "https://iimranchi.ac.in/event/18th-foundation-day/": "18th Foundation Day",
+   "https://iimranchi.ac.in/event/18th-foundation-day/": "FD 2026",
    "https://iimranchi.ac.in/event/inauguration-of-happiness-corners/": "",
    "https://iimranchi.ac.in/event/mdoc-case-competition-grand-finale/": "PKPG26",
    "https://iimranchi.ac.in/event/smf-conference-2026/": "SMF26",
@@ -9574,6 +9574,7 @@
    "https://iimranchi.ac.in/nad/": "NAD",
    "https://iimranchi.ac.in/newsletter/": "Newsletter",
    "https://iimranchi.ac.in/nirf/": "NIRF",
+   "https://iimranchi.ac.in/nurturing-future-leadership-program/": "5 Day Residential Nurturing Future Leadership Programme",
    "https://iimranchi.ac.in/pay-online/": "Pay Online",
    "https://iimranchi.ac.in/phd": "Ph.D",
    "https://iimranchi.ac.in/phd-scholars/": "Our Scholars",
@@ -9633,7 +9634,7 @@
   "down_alert_at": "2026-12-15T18:31:13.134284+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "f11a71ba87a6405d81148710f90c38c9e98dbc06db7bd53af69750bb0a851236",
+  "hash": "d58b022beffaa8b221b89b5d017a708a615fca180f8fbfd458f2903d8183142d",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9678,7 +9679,7 @@
    "https://iimranchi.ac.in/ephd/": "Executive Ph.D.",
    "https://iimranchi.ac.in/equal-opportunity-cell/": "EOC",
    "https://iimranchi.ac.in/event/15th-convocation/": "",
-   "https://iimranchi.ac.in/event/18th-foundation-day/": "18th Foundation Day",
+   "https://iimranchi.ac.in/event/18th-foundation-day/": "FD 2026",
    "https://iimranchi.ac.in/event/inauguration-of-happiness-corners/": "",
    "https://iimranchi.ac.in/event/mdoc-case-competition-grand-finale/": "PKPG26",
    "https://iimranchi.ac.in/event/smf-conference-2026/": "SMF26",
@@ -9739,6 +9740,7 @@
    "https://iimranchi.ac.in/nad/": "NAD",
    "https://iimranchi.ac.in/newsletter/": "Newsletter",
    "https://iimranchi.ac.in/nirf/": "NIRF",
+   "https://iimranchi.ac.in/nurturing-future-leadership-program/": "5 Day Residential Nurturing Future Leadership Programme",
    "https://iimranchi.ac.in/pay-online/": "Pay Online",
    "https://iimranchi.ac.in/phd": "Ph.D",
    "https://iimranchi.ac.in/phd-scholars/": "Our Scholars",
@@ -10061,7 +10063,9 @@
    "feffc88e2e",
    "61303e339e",
    "a6b66074ba",
-   "d1b7c1e949"
+   "d1b7c1e949",
+   "e8905ed89e",
+   "30e280e96f"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10182,12 +10186,12 @@
    "27",
    "28",
    "31",
-   "18th Foundation Day",
-   "15 December 2026",
    "Startup Conclave 2026",
    "19 December 2026",
    "YCP 5.0 – 5-day Offline Residential Event",
    "21 December 2026",
+   "5 Day Residential Nurturing Future Leadership Programme",
+   "4 January 2027",
    "Nested in the City of Waterfalls,",
    "our campus inspires transformative",
    "experiences within students",
@@ -15799,7 +15803,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-15T19:31:16.923898+00:00",
   "down_open": true,
-  "fails": 80,
+  "fails": 81,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15859,7 +15863,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-15T16:01:44.439846+00:00",
   "down_open": false,
-  "fails": 56,
+  "fails": 57,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15974,7 +15978,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-15T23:15:55.372567+00:00",
   "down_open": false,
-  "fails": 39,
+  "fails": 40,
   "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16130,7 +16134,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "12571fe742c1a14c7f9c7aa93ac8dd602c98fe08dd42bfa9059c2e8964241db7",
+  "hash": "d377f385ae3ea0328778e4f9a32f88dd9aad0ff9838d5369918cf9994fec3ea3",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18734,7 +18738,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "dee1bc1b33969a5f74ad760896e3c9bf3a953772e3f3fa22269c3e8714224c14",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
