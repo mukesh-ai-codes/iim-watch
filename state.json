@@ -1127,7 +1127,7 @@
  },
  "https://dbe.iimb.ac.in/admissions": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "a655e0ceceef50dc42d88b2e8b027c743bbda73acbe65e52437b8e821265d16f",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -1462,7 +1462,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -8760,11 +8760,11 @@
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "ef82010a4f2c5e3ede89dad3bff5af7583e7529ee2429e68fbe7268b9c07015a",
+  "hash": "2905537dcf104e2e681c1d528023a8fb3c22d6a1eff60bbab99942f810ccff1b",
   "links": {
    "https://cehub.iimmumbai.ac.in/": "Circular Economy Hub",
    "https://dic.iimmumbai.ac.in/": "AI & Agentic AI for Business Leaders new-notification",
-   "https://execed.iimmumbai.ac.in/": "ePGPM Program",
+   "https://execed.iimmumbai.ac.in/": "Two Year Weekend ePGPM (MBA-ePGPM)",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/entrepreneurship-innovation-management": "Post Graduate Program for Executive in Entrepreneurship and Innovation Management (PGPEx-EIM) new-notification",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/mba": "MBA - Wealth Management new-notification",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/mba-pgpm": "Two-Year Weekend Post-Graduate in Management (MBA-PGPM) new-notification",
@@ -9202,7 +9202,8 @@
    "a3608b1909",
    "474b1ffb3b",
    "9b5eb5720b",
-   "98a6033e89"
+   "98a6033e89",
+   "cb3a545715"
   ],
   "text": [
    "IIM Mumbai - Programme Overview",
@@ -9382,7 +9383,7 @@
    "Executive MBA in Family Business",
    "MBA in Creative Industries",
    "Two-Year Weekend Post-Graduate in Management (MBA-PGPM)",
-   "ePGPM Program",
+   "Two Year Weekend ePGPM (MBA-ePGPM)",
    "MBA - Wealth Management",
    "Two Year Blended Post Graduate Programme in Management (MBA-BPGP)",
    "TWO YEAR BLENDED POST GRADUATE PROGRAMME IN LOGISTICS, SUPPLY CHAIN AND MARITIME MANAGEMENT",
@@ -9464,7 +9465,7 @@
  },
  "https://iimranchi.ac.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f11a71ba87a6405d81148710f90c38c9e98dbc06db7bd53af69750bb0a851236",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9629,7 +9630,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-15T18:31:13.134284+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f11a71ba87a6405d81148710f90c38c9e98dbc06db7bd53af69750bb0a851236",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -10335,7 +10336,7 @@
  },
  "https://iimrohtak.ac.in/ipm-admission.php": {
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "cdbf0122c585e47ef1ccbc89053710963bf38b133f75f2211efe4beeb3a9d0b1",
   "links": {
    "http://elixir.iimrohtak.ac.in/indam2022/": "",
@@ -13122,7 +13123,7 @@
  "https://krea.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "95857b2f0fe31914de9d0cfb41d7fb584785e4393a9e47b1866b238aa22c939c",
+  "hash": "f3b0e342557f0ba0e7eb157e542b685a0c36b342c630f6f5a05a90218d5b716b",
   "links": {
    "https://ifmrgsbadmissions.krea.edu.in/ifmr-bba-programme-applynow": "BBA | BBA (Hons) | Integrated MBA",
    "https://ifmrgsbadmissions.krea.edu.in/ifmr-mba-programme-applynow": "MBA",
@@ -13152,6 +13153,7 @@
    "https://krea.edu.in/krea-search/": "",
    "https://krea.edu.in/legal-and-compliance/": "Legal and Compliance",
    "https://krea.edu.in/life-at-krea/campus-life/": "Campus Life",
+   "https://krea.edu.in/life-at-krea/student-life/": "Student Life",
    "https://krea.edu.in/life-at-krea/student-support/": "Student Support",
    "https://krea.edu.in/partnerships/": "explore PARTNERSHIPS",
    "https://krea.edu.in/privacy-policy/": "Privacy Policy",
@@ -13207,7 +13209,9 @@
    "https://krea.edu.in/spotlight/dr-chirag-dharas-article-in-down-to-earth/": "November 17, 2026 SIAS Dr Chirag Dhara’s article in Down to Earth An article by Dr Chirag Dhara, Associate Professor, Environmental Studies, SIAS, co-authored with Shrutee Jalan, Research Scholar at I",
    "https://krea.edu.in/spotlight/dr-debajit-maiti-delivers-an-invited-talk-at-icgsc-2026/": "December 4, 2026 SIAS Dr Debajit Maiti delivers an invited talk at ICGSC 2026 Dr Debajit Maiti, Assistant Professor, Chemistry, School of Interwoven Arts and Sciences (SIAS) attended and delivered an ",
    "https://krea.edu.in/spotlight/dr-debankur-saha-presents-his-research-paper-at-the-11th-pan-iim-world-management-conference-2026/": "December 4, 2026 IFMR GSB Dr Debankur Saha presents his research paper at the 11th PAN-IIM World Management Conference 2026 Dr Debankur Saha, Assistant Professor, Marketing, IFMR GSB presented his res",
+   "https://krea.edu.in/spotlight/dr-dipanjali-deka-presents-at-the-music-philosophy-politics-conference-at-jnu/": "December 14, 2026 SIAS Dr Dipanjali Deka presents at the Music, Philosophy, Politics Conference at JNU Dr Dipanjali Deka, Assistant Professor, Global Arts, SIAS presented a paper called ‘Dhai Akhar Pr",
    "https://krea.edu.in/spotlight/dr-krishna-kumar-balaramans-chapter-in-uttarakhand-at-25-a-himalayan-state-with-infinite-possibilities/": "November 17, 2026 IFMR GSB Dr Krishna Kumar Balaraman’s chapter in Uttarakhand at 25: A Himalayan State with Infinite Possibilities Dr Krishna Kumar Balaraman, Associate Professor, Strategic Managemen",
+   "https://krea.edu.in/spotlight/dr-meghna-bohidars-article-in-journal-of-popular-romance-studies/": "December 15, 2026 SIAS Dr Meghna Bohidar’s article in Journal of Popular Romance Studies A recent publication of Dr Meghna Bohidar, Visiting Assistant Professor, Krea-CWP titled Affective Distancing a",
    "https://krea.edu.in/spotlight/dr-nachiket-joshi-on-mercatus-podcasts-george-mason-university/": "December 11, 2026 SIAS Dr Nachiket Joshi on Mercatus Podcasts, George Mason University Dr Nachiket Joshi, Post-Doctoral Fellow, The Moturi Satyanarayana Centre for Advanced Study in the Humanities and",
    "https://krea.edu.in/spotlight/dr-rakesh-sengupta-and-student-purvikalyani-prasannah-co-author-a-computational-neuroscience-preprint/": "December 4, 2026 SIAS Dr Rakesh Sengupta and student Purvikalyani Prasannah co-author a computational neuroscience preprint Dr Rakesh Sengupta, Assistant Professor, Psychology, SIAS, and Purvikalyani ",
    "https://krea.edu.in/spotlight/dr-srajana-kaikinis-session-for-lecture-on-the-rocks/": "November 17, 2026 SIAS Dr Srajana Kaikini’s session for Lecture on the Rocks Dr Srajana Kaikini, Assistant Professor, Philosophy, SIAS gave a lecture titled ‘Things Come Apart: A Philosophical Excursi",
@@ -13225,6 +13229,7 @@
    "https://krea.edu.in/spotlight/varuvaaiy-nominated-at-the-grammy-awards/": "November 27, 2026 SIAS Varuvaaiy nominated at the Grammy Awards Varuvaaiy, by Devan Ekambaram and Subhiksha Rangarajan, has been nominated for Best Global Music Performance at the 69th Annual Grammy…",
    "https://krea.edu.in/tag/blogs/": "Blogs",
    "https://krea.edu.in/working-papers": "Working papers and Case Studies",
+   "https://siasadmissions.krea.edu.in/application-form-for-pg-programs": "PG Diploma in Media",
    "https://siasadmissions.krea.edu.in/applynow": "BA | BA (Hons) | BSc | BSc (Hons)",
    "https://staging.krea.edu.in//sias/postgraduate-programmes/pg-diploma-in-digital-media-and-contemporary-journalism": "PG Diploma in Digital Media and Contemporary Journalism",
    "https://staging.krea.edu.in/2-2-dual-degree/": "Krea-Macquarie 2+2 Dual Degree",
@@ -15790,7 +15795,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-15T19:31:16.923898+00:00",
   "down_open": true,
-  "fails": 49,
+  "fails": 50,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15850,7 +15855,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-15T16:01:44.439846+00:00",
   "down_open": false,
-  "fails": 25,
+  "fails": 26,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15965,7 +15970,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-15T23:15:55.372567+00:00",
   "down_open": false,
-  "fails": 8,
+  "fails": 9,
   "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -17647,7 +17652,7 @@
  },
  "https://www.iimrohtak.ac.in/ipm-important-date.php": {
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "6f663e3686a25d3978f6487e91a7944e5d27886dc9f86343d62c4412a660c7d1",
   "links": {
    "http://elixir.iimrohtak.ac.in/indam2022/": "",
@@ -18719,7 +18724,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "dee1bc1b33969a5f74ad760896e3c9bf3a953772e3f3fa22269c3e8714224c14",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
