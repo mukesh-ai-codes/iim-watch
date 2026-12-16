@@ -8760,10 +8760,11 @@
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "d8fdae2224ba289c85c13f9e2afdfe5dfe2fec40f94ed2ccd0e55fd5102d594c",
+  "hash": "cc55724f90040e6d04b8daa8e95ecaf4c9ac9d0daf1b979386f52fbb8bb27f44",
   "links": {
    "https://cehub.iimmumbai.ac.in/": "Circular Economy Hub",
    "https://dic.iimmumbai.ac.in/": "AI & Agentic AI for Business Leaders new-notification",
+   "https://execed.iimmumbai.ac.in/": "ePGPM Program",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/entrepreneurship-innovation-management": "Post Graduate Program for Executive in Entrepreneurship and Innovation Management (PGPEx-EIM) new-notification",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/mba": "MBA - Wealth Management new-notification",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/mba-pgpm": "Two-Year Weekend Post-Graduate in Management (MBA-PGPM) new-notification",
@@ -9199,7 +9200,8 @@
    "a4d76cb9ce",
    "a5d1fa8441",
    "a3608b1909",
-   "474b1ffb3b"
+   "474b1ffb3b",
+   "9b5eb5720b"
   ],
   "text": [
    "IIM Mumbai - Programme Overview",
@@ -9405,6 +9407,7 @@
    "Executive Certificate Program in Strategic Sales & AI-Driven Marketing",
    "Alumni",
    "Tejas",
+   "ePGPM Program",
    "Course Content",
    "Important Dates",
    "Admission Process",
@@ -15783,7 +15786,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-15T19:31:16.923898+00:00",
   "down_open": true,
-  "fails": 38,
+  "fails": 39,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15843,7 +15846,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-15T16:01:44.439846+00:00",
   "down_open": false,
-  "fails": 14,
+  "fails": 15,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15958,7 +15961,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-15T23:15:55.372567+00:00",
   "down_open": true,
-  "fails": 23,
+  "fails": 24,
   "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16712,7 +16715,7 @@
  "https://www.iimj.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d13396b48504c8ac01039c5fa787881a65a15d73a470d2a4d7fbe4e7792cc087",
+  "hash": "9781a48f8686610e9b71e248a7b10ee76eba9c97a5d4b9466710d082128c4354",
   "links": {
    "https://edegrees.iimj.ac.in/executive-mba/": "Executive MBA 2026 Application form (Winter Cycle)",
    "https://edegrees.iimj.ac.in/executive-mba/?utm_content=iimj-embapartner_referralprograms_list": "View More",
