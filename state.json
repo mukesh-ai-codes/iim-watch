@@ -8760,7 +8760,7 @@
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "cc55724f90040e6d04b8daa8e95ecaf4c9ac9d0daf1b979386f52fbb8bb27f44",
+  "hash": "1524fba7fac3f309a321d69c0029a03acd6d28911842f19e05199443d8540ae8",
   "links": {
    "https://cehub.iimmumbai.ac.in/": "Circular Economy Hub",
    "https://dic.iimmumbai.ac.in/": "AI & Agentic AI for Business Leaders new-notification",
@@ -9380,6 +9380,7 @@
    "Executive MBA Program",
    "MBA in Creative Industries",
    "Two-Year Weekend Post-Graduate in Management (MBA-PGPM)",
+   "ePGPM Program",
    "MBA - Wealth Management",
    "Two Year Blended Post Graduate Programme in Management (MBA-BPGP)",
    "TWO YEAR BLENDED POST GRADUATE PROGRAMME IN LOGISTICS, SUPPLY CHAIN AND MARITIME MANAGEMENT",
@@ -9407,7 +9408,6 @@
    "Executive Certificate Program in Strategic Sales & AI-Driven Marketing",
    "Alumni",
    "Tejas",
-   "ePGPM Program",
    "Course Content",
    "Important Dates",
    "Admission Process",
@@ -15786,7 +15786,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-15T19:31:16.923898+00:00",
   "down_open": true,
-  "fails": 39,
+  "fails": 40,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15846,7 +15846,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-15T16:01:44.439846+00:00",
   "down_open": false,
-  "fails": 15,
+  "fails": 16,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15961,7 +15961,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-15T23:15:55.372567+00:00",
   "down_open": true,
-  "fails": 24,
+  "fails": 25,
   "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16117,7 +16117,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "aed33c24a698110804b9975507204cffb587f30ffb144db172647d175f1f28dd",
+  "hash": "980cc4efde4f8dab2350476ce66a36589481da52c17e6f659ff4a437df79c89e",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
