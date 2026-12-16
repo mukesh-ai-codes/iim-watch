@@ -15803,8 +15803,8 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-15T19:31:16.923898+00:00",
   "down_open": false,
-  "fails": 3,
-  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
+  "fails": 0,
+  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15837,6 +15837,7 @@
    "68771a79eb"
   ],
   "text": [
+   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -15862,8 +15863,8 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-15T16:01:44.439846+00:00",
   "down_open": false,
-  "fails": 3,
-  "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
+  "fails": 0,
+  "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -15964,7 +15965,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/faq/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -15977,7 +15978,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-15T23:15:55.372567+00:00",
   "down_open": false,
-  "fails": 3,
+  "fails": 0,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
