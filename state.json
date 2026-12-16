@@ -15799,7 +15799,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-15T19:31:16.923898+00:00",
   "down_open": true,
-  "fails": 69,
+  "fails": 70,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15859,7 +15859,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-15T16:01:44.439846+00:00",
   "down_open": false,
-  "fails": 45,
+  "fails": 46,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15974,7 +15974,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-15T23:15:55.372567+00:00",
   "down_open": false,
-  "fails": 28,
+  "fails": 29,
   "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16130,7 +16130,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "cd6ab143a9ed84910b7542497d4d94e0983bcbbaf59de751c931e51b3839703e",
+  "hash": "12571fe742c1a14c7f9c7aa93ac8dd602c98fe08dd42bfa9059c2e8964241db7",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16276,7 +16276,10 @@
    "https://www.alliance.edu.in/news/alliance-university-celebrates-national-library-week-2026-with-workshop-on-artificial-intelligence-for-librarians": "NEWS | 1 min read Alliance University Celebrates National Library Week 2026 with Workshop on Artificial Intelligence for Librarians 20 Nov 2026 3k Views",
    "https://www.alliance.edu.in/news/alliance-university-hosted-india-new-zealand-roundtable-to-strengthen-global-investment-and-innovation-partnerships": "NEWS | 1 min read Alliance University Hosted India–New Zealand Roundtable to Strengthen Global Investment and Innovation Partnerships",
    "https://www.alliance.edu.in/news/alliance-university-hosted-the-international-conference-on-ic-engine-propulsion-and-combustion-2-0": "NEWS | 1 min read Alliance University Hosted the International Conference on IC Engine, Propulsion and Combustion 2.0",
+   "https://www.alliance.edu.in/news/alliance-university-hosts-cubesat-hackathon-and-flight-demonstration": "NEWS | 1 min read Alliance University Hosts CubeSat Hackathon and Flight Demonstration",
    "https://www.alliance.edu.in/news/alliance-university-hosts-guest-lecture-on-game-theory-and-its-applications-in-business-decision-making": "NEWS | 1 min read Alliance University Hosts Guest Lecture on Game Theory and Its Applications in Business Decision-Making",
+   "https://www.alliance.edu.in/news/alliance-university-hosts-neural-ai-governance-fellowship-orientation": "NEWS | 1 min read Alliance University Hosts Neural AI Governance Fellowship Orientation",
+   "https://www.alliance.edu.in/news/alliance-university-inaugurates-finishing-school-for-employability": "NEWS | 1 min read Alliance University Inaugurates Finishing School for Employability 11 Dec 2026 3k Views",
    "https://www.alliance.edu.in/news/alliance-university-organised-a-hands-on-workshop-on-latex-for-mathematical-and-academic-writing": "NEWS | 1 min read Alliance University Organised a Hands-on Workshop on LaTeX for Mathematical and Academic Writing",
    "https://www.alliance.edu.in/news/alliance-university-organised-math2make-workshop-on-the-integration-of-mathematics-and-artificial-intelligence": "NEWS | 1 min read Alliance University Organised MATH2MAKE Workshop on the Integration of Mathematics and Artificial Intelligence",
    "https://www.alliance.edu.in/news/alliance-university-participates-in-roundtable-discussion-on-future-employability-at-bengaluru-skill-summit-2026": "NEWS | 1 min read Alliance University Participates in Roundtable Discussion on Future Employability at Bengaluru Skill Summit 2026",
