@@ -14386,7 +14386,7 @@
  "https://npat.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "ea44ead5173851b2e9d84ef92a1fe8a75ceab87d4c3f0000385baf7df9dfbc84",
+  "hash": "e23cb559f98cdf43bc29913df296059d9dd4b85fde8f783ebd45b862ded78d56",
   "links": {
    "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf": "View Dates",
    "https://nmims.edu/docs/2027/NPAT_NCET_MST_NLAT-2027.pdf": "View Dates",
@@ -14747,6 +14747,7 @@
    "BBA (Hospitality Management) | BBA (Tourism Management)",
    "Steps",
    "to register",
+   "Candidate Login",
    "International",
    "Linkages",
    "NMIMS proudly collaborates with leading global universities, including the University of Leeds, Clark University, and the University of Queensland, among others. These partnerships offer students exceptional opportunities for international exposure, academic exchange, and cultural enrichment. Prepar",
@@ -15786,7 +15787,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-15T19:31:16.923898+00:00",
   "down_open": true,
-  "fails": 40,
+  "fails": 41,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15846,7 +15847,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-15T16:01:44.439846+00:00",
   "down_open": false,
-  "fails": 16,
+  "fails": 17,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15960,8 +15961,8 @@
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-15T23:15:55.372567+00:00",
-  "down_open": true,
-  "fails": 25,
+  "down_open": false,
+  "fails": 0,
   "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16117,7 +16118,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "980cc4efde4f8dab2350476ce66a36589481da52c17e6f659ff4a437df79c89e",
+  "hash": "c6c584f371a92f6a40c31e0bb60d5a29daf7e8c0444d5982f0510f020bc80f3b",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16441,7 +16442,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "9e971529316fcccdc6d8da6a9da7ff80f94f5e5af4a02d1bd91fa37e20e4bd55",
+  "hash": "862bfc795e64811f332b05bdaddf452b01d6ace4f968bd993a01abc2ac62a538",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16620,7 +16621,7 @@
    "https://www.iimb.ac.in/index.php/user/119/venkatesh-panchapagesan": "Dean Administration",
    "https://www.iimb.ac.in/index.php/user/86/mukta-kulkarni": "Dean Programmes",
    "https://www.iimb.ac.in/india-finance_conference-2026": "21 st Dec India Finance Conference 2026 set to bring finance chieftains, global scholars and practitioners to IIM Bangalore Read More",
-   "https://www.iimb.ac.in/india-strategy-conference-2026": "Day Two of India Strategy Conference 2026 brings together senior academic leaders of top B-schools deliberating on future of management education, AI integration, industry partnership & leadership",
+   "https://www.iimb.ac.in/india-strategy-conference-2026": "India Strategy Conference 2026 concludes after three days of research exchange, doctoral mentoring, industry-academia engagement and paper awards",
    "https://www.iimb.ac.in/internationalization": "Internationalization",
    "https://www.iimb.ac.in/ispma-2027": "11 th Feb Centre for Software and IT Management (CSITM) to host the 9th India Software Product Management Summit Read More",
    "https://www.iimb.ac.in/job-opportunities": "Job Opportunities",
