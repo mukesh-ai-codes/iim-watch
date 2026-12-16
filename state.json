@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "3f6a040df31bb19235c8db4907c000e361154bbaabdf65be70a481d8526bb1de",
+  "hash": "a1f43cb38d90ecd788b173ced10471063c20d472b52496795f15f22552509a17",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -1001,6 +1001,7 @@
    "https://christuniversity.in/events/37655": "Dec 17 2026 Public Viva-Voce Examination - Marian Dias 17 Dec 10:30 AM - 12:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37658": "Dec 18 2026 CAREERSCOPE - 2 Day National Seminar on Career Development 18 Dec - 19 Dec 09:00 AM - 12:30 PM Bangalore Central Campus",
    "https://christuniversity.in/events/37659": "Dec 14 2026 Rectors Day Pre-Event Celebrations 14 Dec - 15 Dec 09:00 AM - 05:00 PM Bangalore Central Campus",
+   "https://christuniversity.in/events/37670": "Dec 17 2026 International Research Webinar - Reasearch Talk 17 Dec 09:15 PM - 10:00 AM Bangalore Central Campus",
    "https://christuniversity.in/examination": "Examination Information & Resources",
    "https://christuniversity.in/fcra": "FCRA",
    "https://christuniversity.in/founder": "Founder",
@@ -10335,8 +10336,9 @@
   "via": "direct"
  },
  "https://iimrohtak.ac.in/ipm-admission.php": {
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2026-12-16T07:31:13.544742+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "cdbf0122c585e47ef1ccbc89053710963bf38b133f75f2211efe4beeb3a9d0b1",
   "links": {
    "http://elixir.iimrohtak.ac.in/indam2022/": "",
@@ -15795,7 +15797,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-15T19:31:16.923898+00:00",
   "down_open": true,
-  "fails": 51,
+  "fails": 52,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15855,7 +15857,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-15T16:01:44.439846+00:00",
   "down_open": false,
-  "fails": 27,
+  "fails": 28,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15970,7 +15972,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-15T23:15:55.372567+00:00",
   "down_open": false,
-  "fails": 10,
+  "fails": 11,
   "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16403,6 +16405,7 @@
    "https://www.iift.ac.in/programme/mba-international-business-online": "MBA in International Business (Online)",
    "https://www.iift.ac.in/programme/mba-international-business-weekend": "MBA in International Business (Weekend)",
    "https://www.iift.ac.in/programme/online-certificate-programmes": "Off-Campus Programmes",
+   "https://www.iift.ac.in/programme/pgdm-ib": "PGDM (International Business) - On-Campus, 18 Months, Weekend Programme",
    "https://www.iift.ac.in/programme/phd-economics": "Doctoral Programme (Economics)",
    "https://www.iift.ac.in/programme/phd-management": "Doctoral Programme (Management)",
    "https://www.iift.ac.in/programme/post-graduate-diploma-in-management-international-business": "PGDM (International Business) - On-Campus, 18 Months, Weekend Programme",
@@ -17651,8 +17654,9 @@
   "via": "direct"
  },
  "https://www.iimrohtak.ac.in/ipm-important-date.php": {
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2026-12-16T07:31:13.544742+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "6f663e3686a25d3978f6487e91a7944e5d27886dc9f86343d62c4412a660c7d1",
   "links": {
    "http://elixir.iimrohtak.ac.in/indam2022/": "",
