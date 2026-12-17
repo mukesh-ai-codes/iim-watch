@@ -9470,7 +9470,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d58b022beffaa8b221b89b5d017a708a615fca180f8fbfd458f2903d8183142d",
+  "hash": "7fb6979e58dca623696cd8cdbfaa35ccc442d119b5a846c1bd440b37d0d66122",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9559,6 +9559,7 @@
    "https://iimranchi.ac.in/media-coverage/2026/12/27712/": "IIM Ranchi Hosts Causerie Chat with Shri. Kanwal Rekhi",
    "https://iimranchi.ac.in/media-coverage/2026/12/27791/": "IIM Ranchi Inaugurates Three-Day Strategic Management Forum Conference 2026",
    "https://iimranchi.ac.in/media-coverage/2026/12/27792/": "आईआईएम रांची में तीन दिवसीय एसएमएफ कॉन्फ्रेंस शुरू",
+   "https://iimranchi.ac.in/media-coverage/2026/12/27967/": "आईआईएम रांची ने 18वां स्थापना दिवस मनाया",
    "https://iimranchi.ac.in/media/2025/06/Home-Page-Video-1.mp4": "Video 6",
    "https://iimranchi.ac.in/media/2025/06/IIM-Ranchi-Logo-White-1024x714-1.png": "Image 9",
    "https://iimranchi.ac.in/media/2025/11/AMBA-1024x301.webp": "Image 10",
@@ -9636,7 +9637,7 @@
   "down_alert_at": "2026-12-15T18:31:13.134284+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "d58b022beffaa8b221b89b5d017a708a615fca180f8fbfd458f2903d8183142d",
+  "hash": "7fb6979e58dca623696cd8cdbfaa35ccc442d119b5a846c1bd440b37d0d66122",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9725,6 +9726,7 @@
    "https://iimranchi.ac.in/media-coverage/2026/12/27712/": "IIM Ranchi Hosts Causerie Chat with Shri. Kanwal Rekhi",
    "https://iimranchi.ac.in/media-coverage/2026/12/27791/": "IIM Ranchi Inaugurates Three-Day Strategic Management Forum Conference 2026",
    "https://iimranchi.ac.in/media-coverage/2026/12/27792/": "आईआईएम रांची में तीन दिवसीय एसएमएफ कॉन्फ्रेंस शुरू",
+   "https://iimranchi.ac.in/media-coverage/2026/12/27967/": "आईआईएम रांची ने 18वां स्थापना दिवस मनाया",
    "https://iimranchi.ac.in/media/2025/06/Home-Page-Video-1.mp4": "Video 6",
    "https://iimranchi.ac.in/media/2025/06/IIM-Ranchi-Logo-White-1024x714-1.png": "Image 9",
    "https://iimranchi.ac.in/media/2025/11/AMBA-1024x301.webp": "Image 10",
@@ -10065,7 +10067,9 @@
    "feffc88e2e",
    "61303e339e",
    "a6b66074ba",
-   "d1b7c1e949"
+   "d1b7c1e949",
+   "405c9d6b55",
+   "defb8c313b"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10250,6 +10254,8 @@
    "Raconteur: Volume 12.3 (Q4 2025)",
    "3 February 2026",
    "Media Coverage",
+   "आईआईएम रांची ने 18वां स्थापना दिवस मनाया",
+   "17 December 2026",
    "आईआईएम रांची में तीन दिवसीय एसएमएफ कॉन्फ्रेंस शुरू",
    "11 December 2026",
    "IIM Ranchi Inaugurates Three-Day Strategic Management Forum Conference 2026",
@@ -10257,7 +10263,6 @@
    "आईआईएम रांची में उद्यमी कंवल रेखी ने साझा किये स्टार्टअप के अनुभव",
    "आईआईएम रांची ने झारखंड में महिलाओं के नेतृत्व वाले उद्यमिता पर तीन दिवसीय प्रबंधन विकास कार्यक्रम आयोजित किया।",
    "4 December 2026",
-   "IIM Ranchi Hosted a Three-Day Management Development Programme on Women-Led Entrepreneurship in Jharkhand",
    "भारतीय प्रबन्धन संस्थान राँची",
    "Indian Institute of Management Ranchi",
    "Admissions",
@@ -15802,7 +15807,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-16T20:01:32.129800+00:00",
   "down_open": false,
-  "fails": 23,
+  "fails": 24,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15862,7 +15867,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-16T18:45:54.710997+00:00",
   "down_open": false,
-  "fails": 23,
+  "fails": 24,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15977,7 +15982,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-16T23:46:18.074459+00:00",
   "down_open": false,
-  "fails": 23,
+  "fails": 24,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18895,8 +18900,9 @@
   "via": "direct"
  },
  "https://www.nfsu.ac.in/": {
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2026-12-17T10:01:33.237548+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "f5d651fc4762411c4be02a9615375962a82e28bffbddde2cde64adbc8bafd2ed",
   "links": {
    "https://alumni.nfsu.ac.in/": "Alumni Read More",
