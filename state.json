@@ -15806,7 +15806,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-16T20:01:32.129800+00:00",
   "down_open": false,
-  "fails": 36,
+  "fails": 37,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -16137,7 +16137,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d3fc9d606059c89868b36d7162c318c5b439c63b6b77fda13161a1bb12c0f8bb",
+  "hash": "d60d184be5e272ee277347e5e6c7f9aec7c76a382b165075201ce1f22a4a59e7",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16267,6 +16267,7 @@
    "https://www.alliance.edu.in/ecs_event/alliance-doctoral-research-and-innovation-symposium-adris-2026/": "11 Dec 2026 Alliance Doctoral Research and Innovation Symposium ADRIS 2026",
    "https://www.alliance.edu.in/ecs_event/alliance-spandana/": "19 Dec 2026 Alliance Spandana",
    "https://www.alliance.edu.in/ecs_event/beyond-algorithms-the-human-side-of-leadership-in-the-ai-era/": "18 Dec 2026 “Beyond Algorithms: The Human Side of Leadership in the AI Era”",
+   "https://www.alliance.edu.in/ecs_event/e-city-run-2027-presented-by-elcia-trust/": "10 Jan 2027 E-City Run 2027",
    "https://www.alliance.edu.in/ecs_event/get-to-know-about-m-tech-programs-at-au-quasar/": "05 Dec 2026 Get to Know About M. Tech. Programs at AU-QUASAR",
    "https://www.alliance.edu.in/ecs_event/international-conference-on-ic-engine-propulsion-and-combustion-2-0/": "27 Nov 2026 International Conference on IC Engine, Propulsion and Combustion – 2.0",
    "https://www.alliance.edu.in/ecs_event/leadership-in-environment-forests/": "18 Dec 2026 Leadership in Environment & Forests",
