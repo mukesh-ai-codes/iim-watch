@@ -15800,8 +15800,8 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-16T20:01:32.129800+00:00",
   "down_open": false,
-  "fails": 1,
-  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
+  "fails": 0,
+  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15834,6 +15834,7 @@
    "68771a79eb"
   ],
   "text": [
+   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -15859,8 +15860,8 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-16T18:45:54.710997+00:00",
   "down_open": false,
-  "fails": 1,
-  "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
+  "fails": 0,
+  "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -15961,7 +15962,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/faq/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -15974,8 +15975,8 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-16T23:46:18.074459+00:00",
   "down_open": false,
-  "fails": 1,
-  "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
+  "fails": 0,
+  "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/cfi_27.html": "Call For Interview",
@@ -16117,7 +16118,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16459,7 +16460,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "862bfc795e64811f332b05bdaddf452b01d6ace4f968bd993a01abc2ac62a538",
+  "hash": "9de4682eddffc8c3f6c1c8c6126428b845fcc350f13572db81c14ba6093252fb",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16590,9 +16591,12 @@
    "https://www.iimb.ac.in/index.php/hyperlinking-policy": "Hyperlink Policy",
    "https://www.iimb.ac.in/index.php/iim-act-rules": "IIM Act and Rules",
    "https://www.iimb.ac.in/index.php/iimb-advances-india-indonesia-ai-economic-transformation": "IIM Bangalore advances India-Indonesia cooperation on AI and economic transformation",
+   "https://www.iimb.ac.in/index.php/iimb-bengaluru-jatre-2026": "From Campus to Community: IIM Bangalore opens two-day IIMB – Bengaluru Jatre 2026",
    "https://www.iimb.ac.in/index.php/iimb-host-india-strategy-conference-2026": "13 th Dec IIM Bangalore to host 2026 edition of India Strategy Conference from 13-15 December Read More",
    "https://www.iimb.ac.in/index.php/iimb-igbc-green-campus-rating-system": "IIM Bangalore sets a new benchmark in green campus excellence",
+   "https://www.iimb.ac.in/index.php/iimb-launches-chep-2026": "IIM Bangalore launches Centre for Health Economics and Policy (CHEP) to advance evidence-led decision-making in India's healthcare ecosystem",
    "https://www.iimb.ac.in/index.php/iimb-research": "Research",
+   "https://www.iimb.ac.in/index.php/india-strategy-conference-2026": "India Strategy Conference 2026 concludes after three days of research exchange, doctoral mentoring, industry-academia engagement and paper awards",
    "https://www.iimb.ac.in/index.php/internationalization": "Internationalization",
    "https://www.iimb.ac.in/index.php/ispma-2027": "11 th Feb Centre for Software and IT Management (CSITM) to host the 9th India Software Product Management Summit Read More",
    "https://www.iimb.ac.in/index.php/marketing": "Marketing",
@@ -16600,6 +16604,8 @@
    "https://www.iimb.ac.in/index.php/message-from-the-Chairperson": "Chairperson's Message",
    "https://www.iimb.ac.in/index.php/node/10200": "18 th Jan Centre for Teaching & Learning invites applications for Doctoral Consortium on Teaching 2027 Read More",
    "https://www.iimb.ac.in/index.php/node/11002": "3 rd Dec Research & Publications Office to host seminar on ‘Limits to VAT Self-Enforcement: Role of Network Frictions in Compliance’ Read More",
+   "https://www.iimb.ac.in/index.php/node/11552": "Research & Publications Office at IIMB inaugurates the Winter Research Methodology Workshop 2026",
+   "https://www.iimb.ac.in/index.php/node/1184": "IIM Bangalore advances India-Indonesia cooperation on AI and economic transformation",
    "https://www.iimb.ac.in/index.php/node/12074": "Celebrating Team India’s Ultra Running feat: IIMB hosts panel discussion with 2026 IAU 24H Asia and Oceania champions",
    "https://www.iimb.ac.in/index.php/node/12828": "7 th Dec R&P Office to host seminar on ‘Pricing Disadvantages Faced by Migrant Entrepreneurs: Evidence from South Africa’ held on 07 December Read More",
    "https://www.iimb.ac.in/index.php/node/14826": "Journal Article: 'Unpacking the Speed of MNE Internationalization: Theoretical Insights and Future Directions' Prof. Sandeep Yadav",
@@ -16608,6 +16614,7 @@
    "https://www.iimb.ac.in/index.php/node/14845": "Alumni from IIMs, XLRI and ISB come together for sporting extravaganza at IIM Bangalore",
    "https://www.iimb.ac.in/index.php/node/14850": "Journal Article: 'Startup multihoming in enterprise software ecosystems: The role of skill breadth and organizational learning' Prof. Vijay Venkataraman",
    "https://www.iimb.ac.in/index.php/node/14852": "9 th Jan IIM Bangalore to host Workshop on Economic Theory on 9-10 January 2027 Read More",
+   "https://www.iimb.ac.in/index.php/node/14857": "Journal Article: 'Impact of embedded leverage on trading activity in spot, options, and futures markets' Prof. Sumit Saurav",
    "https://www.iimb.ac.in/index.php/node/6609": "5 th Dec Centre for Software & IT Management jointly with IEEE CEDA Bangalore Chapter to host Semiconductor Conclave 2026 on 5th December Read More",
    "https://www.iimb.ac.in/index.php/node/7073": "26 th Nov CSITM to host 'Follow the Money' on Financial and Digital Fraud on 26 November Read More",
    "https://www.iimb.ac.in/index.php/node/7315": "Office of Diversity & Inclusion at IIM Bangalore releases a song on International Day of Persons with Disabilities",
