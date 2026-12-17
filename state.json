@@ -15801,7 +15801,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-16T20:01:32.129800+00:00",
   "down_open": false,
-  "fails": 13,
+  "fails": 14,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15861,7 +15861,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-16T18:45:54.710997+00:00",
   "down_open": false,
-  "fails": 13,
+  "fails": 14,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15976,7 +15976,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-16T23:46:18.074459+00:00",
   "down_open": false,
-  "fails": 13,
+  "fails": 14,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16336,7 +16336,7 @@
   "down_alert_at": "2026-12-15T12:31:16.059725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "79b5c2e3c2d8bd772c2e204b6f978a431121e773154fdfa4cf5bf358d264ff4e",
+  "hash": "568364e9c1fd887ddf1649a2354c92ef1ea5c9568f94183fc58657c94bbd26e7",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
    "https://cc.iift.ac.in/library/index.asp": "Library Resources",
@@ -16345,7 +16345,7 @@
    "https://docs.iift.ac.in/StudentGrievance/": "Online Student Grievance",
    "https://docs.iift.ac.in/pilotweb/ocpem2026/": "Apply Online",
    "https://docs.iift.ac.in/pilotweb/pgdmib2026/": "Apply Online",
-   "https://eiitf.iift.ac.in/eiitf10/": "10th EIITF 2027",
+   "https://eiitf.iift.ac.in/eiitf10/": "10th International Conference on Empirical Issues in International Trade & Finance 2027",
    "https://mail.iift.ac.in/": "IIFT Mail",
    "https://www.iift.ac.in": "Research Publications",
    "https://www.iift.ac.in/": "भारतीय विदेश व्यापार संस्थान INDIAN INSTITUTE OF FOREIGN TRADE (Deemed to be University)",
