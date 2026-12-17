@@ -15806,7 +15806,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-16T20:01:32.129800+00:00",
   "down_open": false,
-  "fails": 38,
+  "fails": 39,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
