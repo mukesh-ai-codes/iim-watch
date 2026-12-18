@@ -1470,7 +1470,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -4700,7 +4700,7 @@
  "https://iimj.ac.in/programs/ipm/ipm-admission-policy.php": {
   "down_open": false,
   "fails": 0,
-  "hash": "2eb795cb46a0e110dcba7c744aec838181107aa0555f6d5e2d75c6400796379b",
+  "hash": "84b61316f44dd369fe9cd7a64963062150459e27b052a0068da910d759c26017",
   "links": {
    "https://ebba.iimj.ac.in/": "How to Apply",
    "https://edegrees.iimj.ac.in/executive-mba/?utm_content=iimj-embapartner_referralprograms_list": "Executive MBA",
@@ -5217,7 +5217,8 @@
    "bf124d0033",
    "62527c1e34",
    "67fba2f357",
-   "2424765f9f"
+   "2424765f9f",
+   "0a26b1a560"
   ],
   "text": [
    "Home | Official Website of IIM Jammu| Indian Institute of Management Jammu",
@@ -5308,6 +5309,7 @@
    "Center for Small Business Development",
    "Centre for Diversity & Inclusion",
    "CITaG",
+   "CoE-DELDA",
    "International",
    "About IR",
    "Exchange Programs",
@@ -9476,7 +9478,7 @@
  },
  "https://iimranchi.ac.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "4c1a1da749d0f9bd9c9e09e034f98d9831dacaa028ae88bc627ec67332dfc4e8",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9647,7 +9649,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-15T18:31:13.134284+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "4c1a1da749d0f9bd9c9e09e034f98d9831dacaa028ae88bc627ec67332dfc4e8",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -15831,7 +15833,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-18T05:45:51.271728+00:00",
   "down_open": true,
-  "fails": 19,
+  "fails": 20,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15891,7 +15893,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-16T18:45:54.710997+00:00",
   "down_open": false,
-  "fails": 81,
+  "fails": 82,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16006,7 +16008,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-16T23:46:18.074459+00:00",
   "down_open": false,
-  "fails": 81,
+  "fails": 82,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16779,7 +16781,7 @@
  "https://www.iimj.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "215c39329259a5d814361b884fd8614290858a555ea488a693cd206a5646420c",
+  "hash": "06d6635b461781f5debb4d9a93d81e94708861de2a11167cb128c6803d8e7d38",
   "links": {
    "https://edegrees.iimj.ac.in/executive-mba/": "Executive MBA 2026 Application form (Winter Cycle)",
    "https://edegrees.iimj.ac.in/executive-mba/?utm_content=iimj-embapartner_referralprograms_list": "View More",
@@ -18780,7 +18782,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
