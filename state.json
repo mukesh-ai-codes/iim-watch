@@ -15821,9 +15821,9 @@
   "via": "direct"
  },
  "https://ug.iimb.ac.in/": {
-  "down_alert_at": "2026-12-16T20:01:32.129800+00:00",
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2026-12-18T05:45:51.271728+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15883,7 +15883,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-16T18:45:54.710997+00:00",
   "down_open": false,
-  "fails": 65,
+  "fails": 66,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15998,7 +15998,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-16T23:46:18.074459+00:00",
   "down_open": false,
-  "fails": 65,
+  "fails": 66,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16485,7 +16485,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "9de4682eddffc8c3f6c1c8c6126428b845fcc350f13572db81c14ba6093252fb",
+  "hash": "b205c439905ed8e199b45e9056ac4b7cba96670296b5316739860ff93f926841",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16567,6 +16567,7 @@
    "https://www.iimb.ac.in/iim-act-rules": "IIM Act and Rules",
    "https://www.iimb.ac.in/iimb-advances-india-indonesia-ai-economic-transformation": "IIM Bangalore advances India-Indonesia cooperation on AI and economic transformation",
    "https://www.iimb.ac.in/iimb-bengaluru-jatre-2026": "From Campus to Community: IIM Bangalore opens two-day IIMB – Bengaluru Jatre 2026",
+   "https://www.iimb.ac.in/iimb-earns-five-year-equis-reaccreditation-third-time": "IIM Bangalore earns five-year EQUIS reaccreditation for the third time",
    "https://www.iimb.ac.in/iimb-faculty-write-thought-leadership-articles": "Thought Leadership Articles",
    "https://www.iimb.ac.in/iimb-host-india-strategy-conference-2026": "14 th Dec IIM Bangalore to host 2026 edition of India Strategy Conference from 13-15 December Read More",
    "https://www.iimb.ac.in/iimb-igbc-green-campus-rating-system": "IIM Bangalore sets a new benchmark in green campus excellence",
