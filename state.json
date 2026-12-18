@@ -292,7 +292,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-16T19:31:26.783830+00:00",
   "down_open": false,
-  "fails": 24,
+  "fails": 25,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -10996,7 +10996,7 @@
  "https://iimsambalpur.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "6834ad27c3fdef069a40a3c92e79214f57c0a614f97527cce3b7bdaf7ebee429",
+  "hash": "af4cf101200cb8bc53bfed252a8d864394086be5bd3ef32197c2f49b9407eb20",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -11035,6 +11035,7 @@
    "https://iimsambalpur.ac.in/alumni/vikram-jena": "Executive MBA Vikram Jena Project Manager · Rungta Mines 2022-2024",
    "https://iimsambalpur.ac.in/board-of-governors": "Board of Governors",
    "https://iimsambalpur.ac.in/careers": "Careers & Recruitment →",
+   "https://iimsambalpur.ac.in/careers/non-teaching-staff-recruitment-2026": "Non Teaching Non Teaching Staff Recruitment 2026 Closes 11 Jan 2027",
    "https://iimsambalpur.ac.in/centres/product-management": "03 Center of Excellence for Product Management Center of Excellence for Product Management Explore →",
    "https://iimsambalpur.ac.in/centres/rangavati-center": "02 Rangavati Center <strong>RANGAVATI CENTRE FOR EXCELLENCE IN CULTURE &amp; SUSTAINABLE MANAGEMENT</strong> Explore →",
    "https://iimsambalpur.ac.in/centres/responsible-business": "01 ମାଷ୍ଟର ବୁଣାକାରଙ୍କ ପାଇଁ କ୍ଷୁଦ୍ର ବ୍ୟବସାୟ ପରିଚାଳନା ତାଲିମ କାର୍ଯ୍ୟକ୍ରମ | Research, engagement and capacity building around responsible business. Explore →",
@@ -11115,7 +11116,7 @@
  "https://iimsambalpur.ac.in/?p=17022": {
   "down_open": false,
   "fails": 0,
-  "hash": "6834ad27c3fdef069a40a3c92e79214f57c0a614f97527cce3b7bdaf7ebee429",
+  "hash": "af4cf101200cb8bc53bfed252a8d864394086be5bd3ef32197c2f49b9407eb20",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -11154,6 +11155,7 @@
    "https://iimsambalpur.ac.in/alumni/vikram-jena": "Executive MBA Vikram Jena Project Manager · Rungta Mines 2022-2024",
    "https://iimsambalpur.ac.in/board-of-governors": "Board of Governors",
    "https://iimsambalpur.ac.in/careers": "Careers & Recruitment →",
+   "https://iimsambalpur.ac.in/careers/non-teaching-staff-recruitment-2026": "Non Teaching Non Teaching Staff Recruitment 2026 Closes 11 Jan 2027",
    "https://iimsambalpur.ac.in/centres/product-management": "03 Center of Excellence for Product Management Center of Excellence for Product Management Explore →",
    "https://iimsambalpur.ac.in/centres/rangavati-center": "02 Rangavati Center <strong>RANGAVATI CENTRE FOR EXCELLENCE IN CULTURE &amp; SUSTAINABLE MANAGEMENT</strong> Explore →",
    "https://iimsambalpur.ac.in/centres/responsible-business": "01 ମାଷ୍ଟର ବୁଣାକାରଙ୍କ ପାଇଁ କ୍ଷୁଦ୍ର ବ୍ୟବସାୟ ପରିଚାଳନା ତାଲିମ କାର୍ଯ୍ୟକ୍ରମ | Research, engagement and capacity building around responsible business. Explore →",
@@ -11730,7 +11732,10 @@
    "eae2329a11",
    "d6cd6c470a",
    "2eb1aea980",
-   "f60102d769"
+   "f60102d769",
+   "3fa5a7d312",
+   "b841b6c98b",
+   "b349c25ba9"
   ],
   "text": [
    "Indian Institute of Management Sambalpur | Indian Institute of Management Sambalpur",
@@ -12112,6 +12117,9 @@
    "All tenders →",
    "Work with us",
    "All openings →",
+   "Non Teaching",
+   "Non Teaching Staff Recruitment 2026",
+   "Closes 11 Jan 2027",
    "Academic exchange",
    "Conferences",
    "All conferences →",
@@ -15811,7 +15819,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-16T20:01:32.129800+00:00",
   "down_open": false,
-  "fails": 83,
+  "fails": 84,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15871,7 +15879,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-16T18:45:54.710997+00:00",
   "down_open": false,
-  "fails": 44,
+  "fails": 45,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15986,7 +15994,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-16T23:46:18.074459+00:00",
   "down_open": false,
-  "fails": 44,
+  "fails": 45,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16142,7 +16150,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c7c17f9fd69c2a3385450897c54250c66405e006a0a52f5423652982560f109f",
+  "hash": "f7af3e93c61f354d8e5c8b64b89247b1c32de514e7c790938f4ac41830d04fbf",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
