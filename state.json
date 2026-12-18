@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "a5c02e6ae56fcb43f87a0c201ffeadb0189101c5f8888aa57d031d3fa1b4a2e2",
+  "hash": "f29e27b047c81f16d17ab90ccdd558a278e046619f913a3727d82b471b4ebc18",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -1040,6 +1040,7 @@
    "https://christuniversity.in/news/UGhEIEFkbWlzc2lvbnMgZm9yIHRoZSBEZWNlbWJlciAyMDI2IENvaG9ydCAoRnVsbC1UaW1lIGFuZCBQYXJ0LVRpbWUp": "Read Full Story",
    "https://christuniversity.in/news/UmVnaXN0ZXIgZm9yIENIUklTVCBVbml2ZXJzaXR5IE1pY3JvLUNyZWRlbnRpYWwgQ291cnNlcyBvbiBvciBiZWZvcmUgMzAgTm92IDIwMjY=": "Read Full Story",
    "https://christuniversity.in/news/UmVnaXN0cmF0aW9ucyBPcGVuIGZvciBDT0dOSVRPIC0gVGhlIEZsYWdzaGlwIEJ1c2luZXNzIEZlc3Q=": "Read Full Story",
+   "https://christuniversity.in/news/UmVxdWlyZW1lbnQgZm9yIE5hbm9maWJlciBlbGVjdHJvc3Bpbm5pbmc=": "Read Full Story",
    "https://christuniversity.in/news/V2VsY29tZSB0byBQcm9mLiBDYXJvbCBELiBSeWZmLCBVbml2ZXJzaXR5IG9mIFdpc2NvbnNpbi1NYWRpc29u": "Read Full Story",
    "https://christuniversity.in/news/VW5pdmVyc2l0eSBBdWRpdGlvbnMgZm9yIE5yaXR0YSAtIDIwMjc=": "Read Full Story",
    "https://christuniversity.in/newsletters": "Newsletters",
@@ -15854,7 +15855,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-18T05:45:51.271728+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15913,7 +15914,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-16T18:45:54.710997+00:00",
   "down_open": false,
-  "fails": 117,
+  "fails": 118,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16028,7 +16029,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-16T23:46:18.074459+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
