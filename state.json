@@ -14895,7 +14895,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "32e1985c8e1693587aba650cb7166e8d929782faf917a3e2804c393f0dbb9d9d",
+  "hash": "83ec929404ac739b14e434ab37002a5dd676a6b46636ab21208587ed95f6d949",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15785,6 +15785,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261214205920.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -15853,7 +15854,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-18T05:45:51.271728+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15913,7 +15914,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-16T18:45:54.710997+00:00",
   "down_open": false,
-  "fails": 96,
+  "fails": 97,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16028,7 +16029,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-16T23:46:18.074459+00:00",
   "down_open": false,
-  "fails": 96,
+  "fails": 97,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
