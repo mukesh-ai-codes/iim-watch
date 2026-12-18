@@ -1134,7 +1134,7 @@
  },
  "https://dbe.iimb.ac.in/admissions": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "a655e0ceceef50dc42d88b2e8b027c743bbda73acbe65e52437b8e821265d16f",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -9474,7 +9474,7 @@
  },
  "https://iimranchi.ac.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "4c1a1da749d0f9bd9c9e09e034f98d9831dacaa028ae88bc627ec67332dfc4e8",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9643,7 +9643,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-15T18:31:13.134284+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "4c1a1da749d0f9bd9c9e09e034f98d9831dacaa028ae88bc627ec67332dfc4e8",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -15825,7 +15825,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-18T05:45:51.271728+00:00",
   "down_open": true,
-  "fails": 11,
+  "fails": 12,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15885,7 +15885,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-16T18:45:54.710997+00:00",
   "down_open": false,
-  "fails": 73,
+  "fails": 74,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16000,7 +16000,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-16T23:46:18.074459+00:00",
   "down_open": false,
-  "fails": 73,
+  "fails": 74,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16156,7 +16156,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "97ae964fbfc084e947c5aa9307c759cf001921370f69b4f9bda086414ef97f97",
+  "hash": "f5bb9077482941b81b961a0a77d2155fde2292353eb659adc5bf57bff5d64cf3",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16276,6 +16276,7 @@
    "https://www.alliance.edu.in/": "Alliance University",
    "https://www.alliance.edu.in/about-us/eminent-visitors/": "Eminent Visitors",
    "https://www.alliance.edu.in/admissions/educational-loan-assistance/": "Educational loan assistance",
+   "https://www.alliance.edu.in/alliance-quasar-campus/": "Alliance Quasar Campus",
    "https://www.alliance.edu.in/associated-schools/": "Associated Schools",
    "https://www.alliance.edu.in/au-events/adris2026/": "ADRIS (Alliance Doctoral Research and Innovation Symposium) 2026 : December 11-12, 2026",
    "https://www.alliance.edu.in/au-events/icicepc2026/": "ICICEPC 2.0 (International Conference on IC Engine, Propulsion and Combustion – 2.0) 2026: November 27-29, 2026",
@@ -16299,6 +16300,7 @@
    "https://www.alliance.edu.in/iqac/": "IQAC",
    "https://www.alliance.edu.in/login/": "Sign in or Register",
    "https://www.alliance.edu.in/mandatory-disclosure/": "Mandatory Disclosures",
+   "https://www.alliance.edu.in/news/adris-2026-advancing-interdisciplinary-research-and-innovation": "NEWS | 1 min read ADRIS 2026: Advancing Interdisciplinary Research and Innovation 12 Dec 2026 3k Views",
    "https://www.alliance.edu.in/news/alliance-university-celebrates-71st-kannada-rajyotsava-with-cultural-and-literary-activities": "NEWS | 1 min read Alliance University Celebrates 71st Kannada Rajyotsava with Cultural and Literary Activities",
    "https://www.alliance.edu.in/news/alliance-university-celebrates-national-library-week-2026-with-workshop-on-artificial-intelligence-for-librarians": "NEWS | 1 min read Alliance University Celebrates National Library Week 2026 with Workshop on Artificial Intelligence for Librarians 20 Nov 2026 3k Views",
    "https://www.alliance.edu.in/news/alliance-university-hosted-india-new-zealand-roundtable-to-strengthen-global-investment-and-innovation-partnerships": "NEWS | 1 min read Alliance University Hosted India–New Zealand Roundtable to Strengthen Global Investment and Innovation Partnerships",
@@ -16306,6 +16308,8 @@
    "https://www.alliance.edu.in/news/alliance-university-hosts-cubesat-hackathon-and-flight-demonstration": "NEWS | 1 min read Alliance University Hosts CubeSat Hackathon and Flight Demonstration",
    "https://www.alliance.edu.in/news/alliance-university-hosts-guest-lecture-on-game-theory-and-its-applications-in-business-decision-making": "NEWS | 1 min read Alliance University Hosts Guest Lecture on Game Theory and Its Applications in Business Decision-Making",
    "https://www.alliance.edu.in/news/alliance-university-hosts-neural-ai-governance-fellowship-orientation": "NEWS | 1 min read Alliance University Hosts Neural AI Governance Fellowship Orientation",
+   "https://www.alliance.edu.in/news/alliance-university-hosts-risc-v-roadshow-2026": "NEWS | 1 min read Alliance University Hosts RISC-V Roadshow 2026",
+   "https://www.alliance.edu.in/news/alliance-university-hosts-workshop-on-dance-writing": "NEWS | 1 min read Alliance University Hosts Workshop on Dance Writing",
    "https://www.alliance.edu.in/news/alliance-university-inaugurates-finishing-school-for-employability": "NEWS | 1 min read Alliance University Inaugurates Finishing School for Employability 11 Dec 2026 3k Views",
    "https://www.alliance.edu.in/news/alliance-university-organised-a-hands-on-workshop-on-latex-for-mathematical-and-academic-writing": "NEWS | 1 min read Alliance University Organised a Hands-on Workshop on LaTeX for Mathematical and Academic Writing",
    "https://www.alliance.edu.in/news/alliance-university-organised-math2make-workshop-on-the-integration-of-mathematics-and-artificial-intelligence": "NEWS | 1 min read Alliance University Organised MATH2MAKE Workshop on the Integration of Mathematics and Artificial Intelligence",
@@ -18769,7 +18773,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
