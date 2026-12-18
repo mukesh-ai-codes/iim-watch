@@ -1135,7 +1135,7 @@
  },
  "https://dbe.iimb.ac.in/admissions": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "a655e0ceceef50dc42d88b2e8b027c743bbda73acbe65e52437b8e821265d16f",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -1470,7 +1470,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -9479,7 +9479,7 @@
  },
  "https://iimranchi.ac.in/": {
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "4c1a1da749d0f9bd9c9e09e034f98d9831dacaa028ae88bc627ec67332dfc4e8",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9551,6 +9551,7 @@
    "https://iimranchi.ac.in/mba-ba": "MBA-BA",
    "https://iimranchi.ac.in/mba-ba/": "MBA-BA",
    "https://iimranchi.ac.in/mba-hr": "MBA-HR",
+   "https://iimranchi.ac.in/mba-hr-old/": "MBA-HR",
    "https://iimranchi.ac.in/mba-hr/": "MBA-HR",
    "https://iimranchi.ac.in/mba/": "MBA",
    "https://iimranchi.ac.in/media-coverage/": "Media Coverage",
@@ -9650,7 +9651,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-15T18:31:13.134284+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "4c1a1da749d0f9bd9c9e09e034f98d9831dacaa028ae88bc627ec67332dfc4e8",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9722,6 +9723,7 @@
    "https://iimranchi.ac.in/mba-ba": "MBA-BA",
    "https://iimranchi.ac.in/mba-ba/": "MBA-BA",
    "https://iimranchi.ac.in/mba-hr": "MBA-HR",
+   "https://iimranchi.ac.in/mba-hr-old/": "MBA-HR",
    "https://iimranchi.ac.in/mba-hr/": "MBA-HR",
    "https://iimranchi.ac.in/mba/": "MBA",
    "https://iimranchi.ac.in/media-coverage/": "Media Coverage",
@@ -15834,7 +15836,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-18T05:45:51.271728+00:00",
   "down_open": true,
-  "fails": 21,
+  "fails": 22,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15894,7 +15896,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-16T18:45:54.710997+00:00",
   "down_open": false,
-  "fails": 83,
+  "fails": 84,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16009,7 +16011,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-16T23:46:18.074459+00:00",
   "down_open": false,
-  "fails": 83,
+  "fails": 84,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16165,7 +16167,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "b601ed84a245d7ff1906ba9bc7846071a6fad55f1cbbc009fe14cc77a5fe119d",
+  "hash": "1fb15100fd6f03291a2016e454f40c4ca176d9e8a7e9d74ed6f3cbed80ac0737",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18784,7 +18786,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
