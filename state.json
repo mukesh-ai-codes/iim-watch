@@ -10996,7 +10996,7 @@
  "https://iimsambalpur.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "af4cf101200cb8bc53bfed252a8d864394086be5bd3ef32197c2f49b9407eb20",
+  "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -11063,6 +11063,7 @@
    "https://iimsambalpur.ac.in/notices/last-date-for-submission-of-applications-for-the-ex-phd-iim-sambalpur-dba-iae-bordeaux-university-school-of-management-dual-degree-co-diplomation-has-been-extended-to-15th-september-2026": "Last date for submission of applications for the Ex-PhD IIM Sambalpur & DBA IAE Bordeaux University School of Management (Dual Degree/Co -Diplomation ) has been extended to 15th September 2026.",
    "https://iimsambalpur.ac.in/notices/mba-2026-28-admissions-policy": "MBA 2026-28 Admissions Policy",
    "https://iimsambalpur.ac.in/notices/mba-ba-2026-28-admissions-policy": "MBA-BA 2026-28 Admissions Policy",
+   "https://iimsambalpur.ac.in/notices/non-teaching-recruitment-2026": "Non-Teaching Recruitment 2026",
    "https://iimsambalpur.ac.in/notices/pm-modi-visit": "Visit of Hon'ble Prime Minister Shri Narendra Modi to the Inauguration of Permanent Campus of IIM Sambalpur",
    "https://iimsambalpur.ac.in/notices/result-list-of-provisionally-shortlisted-candidates-for-phd-full-time-admission-2026": "Result : List of Provisionally Shortlisted Candidates for PhD (Full-time) Admission 2026",
    "https://iimsambalpur.ac.in/phd-scholars": "PhD Scholars",
@@ -11116,7 +11117,7 @@
  "https://iimsambalpur.ac.in/?p=17022": {
   "down_open": false,
   "fails": 0,
-  "hash": "af4cf101200cb8bc53bfed252a8d864394086be5bd3ef32197c2f49b9407eb20",
+  "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -11183,6 +11184,7 @@
    "https://iimsambalpur.ac.in/notices/last-date-for-submission-of-applications-for-the-ex-phd-iim-sambalpur-dba-iae-bordeaux-university-school-of-management-dual-degree-co-diplomation-has-been-extended-to-15th-september-2026": "Last date for submission of applications for the Ex-PhD IIM Sambalpur & DBA IAE Bordeaux University School of Management (Dual Degree/Co -Diplomation ) has been extended to 15th September 2026.",
    "https://iimsambalpur.ac.in/notices/mba-2026-28-admissions-policy": "MBA 2026-28 Admissions Policy",
    "https://iimsambalpur.ac.in/notices/mba-ba-2026-28-admissions-policy": "MBA-BA 2026-28 Admissions Policy",
+   "https://iimsambalpur.ac.in/notices/non-teaching-recruitment-2026": "Non-Teaching Recruitment 2026",
    "https://iimsambalpur.ac.in/notices/pm-modi-visit": "Visit of Hon'ble Prime Minister Shri Narendra Modi to the Inauguration of Permanent Campus of IIM Sambalpur",
    "https://iimsambalpur.ac.in/notices/result-list-of-provisionally-shortlisted-candidates-for-phd-full-time-admission-2026": "Result : List of Provisionally Shortlisted Candidates for PhD (Full-time) Admission 2026",
    "https://iimsambalpur.ac.in/phd-scholars": "PhD Scholars",
@@ -11735,7 +11737,8 @@
    "f60102d769",
    "3fa5a7d312",
    "b841b6c98b",
-   "b349c25ba9"
+   "b349c25ba9",
+   "f872525707"
   ],
   "text": [
    "Indian Institute of Management Sambalpur | Indian Institute of Management Sambalpur",
@@ -11879,15 +11882,15 @@
    "01",
    "🔇",
    "Latest Update",
-   "Visit of Hon'ble Prime Minister Shri Narendra Modi to the Inauguration of Permanent Campus of IIM Sambalpur",
-   "◆",
    "MBA-BA 2026-28 Admissions Policy",
+   "◆",
    "MBA 2026-28 Admissions Policy",
    "IIM Sambalpur Foundation Stone Laying on 2nd Jan 2021 Gallery",
    "NEW",
    "Result : List of Provisionally Shortlisted Candidates for PhD (Full-time) Admission 2026",
-   "Advertisement for Non-Teaching Staff Recruitment for IIM Sambalpur (Delhi Centre)",
    "Last date for submission of applications for the Ex-PhD IIM Sambalpur & DBA IAE Bordeaux University School of Management (Dual Degree/Co -Diplomation ) has been extended to 15th September 2026.",
+   "Non-Teaching Recruitment 2026",
+   "Visit of Hon'ble Prime Minister Shri Narendra Modi to the Inauguration of Permanent Campus of IIM Sambalpur",
    "View all →",
    "⤢",
    "View image",
@@ -15819,7 +15822,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-16T20:01:32.129800+00:00",
   "down_open": false,
-  "fails": 98,
+  "fails": 99,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15879,7 +15882,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-16T18:45:54.710997+00:00",
   "down_open": false,
-  "fails": 59,
+  "fails": 60,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15994,7 +15997,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-16T23:46:18.074459+00:00",
   "down_open": false,
-  "fails": 59,
+  "fails": 60,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
