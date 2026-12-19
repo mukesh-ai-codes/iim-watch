@@ -9542,7 +9542,7 @@
    "https://iimranchi.ac.in/internal-committee-under-posh-act/": "IC(POSH)",
    "https://iimranchi.ac.in/internationalization": "About",
    "https://iimranchi.ac.in/internationalization-old/": "Internationalisation",
-   "https://iimranchi.ac.in/internationalization/": "Student Exchange Programme (STEP)",
+   "https://iimranchi.ac.in/internationalization/": "Internationalisation",
    "https://iimranchi.ac.in/ipm": "IPM",
    "https://iimranchi.ac.in/ipm-old/": "IPM",
    "https://iimranchi.ac.in/ipm/": "IPM",
@@ -9656,7 +9656,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-15T18:31:13.134284+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "8815e8854c81aadcf993c94f565fba03abd5566525f6ac2d26816be02e9716ff",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -15768,7 +15768,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-19T07:31:14.264810+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15828,7 +15828,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-19T02:01:33.252957+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -15943,7 +15943,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-18T19:15:57.629346+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16099,7 +16099,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "a237e768198043a29e08acf8965d6b7ca9d4348a67f3ecde0b9d59b800127ba1",
+  "hash": "5fe74dff62834f3dc490ca495ce063c7231094efa77e7c7da00851618e197851",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16523,7 +16523,7 @@
    "https://www.iimb.ac.in/iimb-igbc-green-campus-rating-system": "IIM Bangalore sets a new benchmark in green campus excellence",
    "https://www.iimb.ac.in/iimb-joins-cobs": "Council on Business & Society (CoBS)",
    "https://www.iimb.ac.in/iimb-launches-chep-2026": "IIM Bangalore launches Centre for Health Economics and Policy (CHEP) to advance evidence-led decision-making in India's healthcare ecosystem",
-   "https://www.iimb.ac.in/iimb-research": "Research",
+   "https://www.iimb.ac.in/iimb-research": "View all",
    "https://www.iimb.ac.in/iimb-research/about-irb": "IIMB Institutional Review Board (IRB)",
    "https://www.iimb.ac.in/iimb-research/iimb-institutional-review-board": "IIMB Institutional Review Board (IRB)",
    "https://www.iimb.ac.in/iimb_conferences": "UPCOMING EVENTS",
@@ -18719,7 +18719,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
