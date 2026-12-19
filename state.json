@@ -859,7 +859,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "f7f1c50484a5b94b6f40ce9b76167a4a91c689542b7dd3d5c1441dfb4e48e5fd",
+  "hash": "df7b577fbe622c84264cd77b45bc756ada9c46b090db37f52a7f540416dc7222",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -1036,6 +1036,7 @@
    "https://christuniversity.in/news": "VIEW ALL ARCHIVES",
    "https://christuniversity.in/news/Q2FsbCBmb3IgVm9sdW50ZWVycyAtIFRoZW1hdGljIFNlcnZpY2UtTGVhcm5pbmcgUHJvamVjdHM=": "Read Full Story",
    "https://christuniversity.in/news/QWRkLW9uIENvdXJzZSBvZiBTdG9jayBNYXJrZXQgUHJpY2UgQWN0aW9u": "Read Full Story",
+   "https://christuniversity.in/news/R1lNIC0gRXZlbiBTZW1lc3RlciBNZW1iZXJzaGlw": "Read Full Story",
    "https://christuniversity.in/news/T1VUIE9GIEZSQU1FOiBNZWRpYSBhbmQgSHVtYW4gRXhwZXJpZW5jZSAtIE1lZGlhIFBzeWNob2xvZ3kgUmVzZWFyY2ggQ29sbG9xdWl1bSAyNw==": "Read Full Story",
    "https://christuniversity.in/news/T25saW5lIERlZ3JlZSBQcm9ncmFtbWVzIC0gQWRtaXNzaW9ucyBhcmUgT3BlbiBmb3IgRmVicnVhcnkgMjAyNyBCYXRjaA==": "Read Full Story",
    "https://christuniversity.in/news/UGhEIEFkbWlzc2lvbnMgZm9yIHRoZSBEZWNlbWJlciAyMDI2IENvaG9ydCAoRnVsbC1UaW1lIGFuZCBQYXJ0LVRpbWUp": "Read Full Story",
@@ -15903,7 +15904,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-19T07:31:14.264810+00:00",
   "down_open": false,
-  "fails": 9,
+  "fails": 0,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15962,7 +15963,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-19T02:01:33.252957+00:00",
   "down_open": false,
-  "fails": 9,
+  "fails": 0,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16077,7 +16078,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-18T19:15:57.629346+00:00",
   "down_open": false,
-  "fails": 9,
+  "fails": 0,
   "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16233,7 +16234,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "8a738e16208bfc03160da671aa0cc692cc77e308e2fe17094bb366a826025e70",
+  "hash": "a237e768198043a29e08acf8965d6b7ca9d4348a67f3ecde0b9d59b800127ba1",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
