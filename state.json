@@ -9482,7 +9482,7 @@
  "https://iimranchi.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "9891a3c68666187b2edfeee29678ecf64a57d187de16263b2abd4369d88f4d81",
+  "hash": "5d08f3e1603c6337897d7f8fa7c91c9d601e1931a0f843947b483b3b7254a7a3",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9659,7 +9659,7 @@
   "down_alert_at": "2026-12-15T18:31:13.134284+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "9891a3c68666187b2edfeee29678ecf64a57d187de16263b2abd4369d88f4d81",
+  "hash": "5d08f3e1603c6337897d7f8fa7c91c9d601e1931a0f843947b483b3b7254a7a3",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -10115,7 +10115,9 @@
    "3c75c65357",
    "502f506e27",
    "47998bbb78",
-   "5a33cb7ddd"
+   "5a33cb7ddd",
+   "f514558b8e",
+   "56707e8862"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10400,7 +10402,9 @@
    "Faculty Development Programmes",
    "Others:",
    "EEC Brochure",
-   "Our Prominent Association"
+   "Our Prominent Association",
+   "International Immersion",
+   "Faculty Engagement"
   ],
   "via": "direct"
  },
@@ -15893,7 +15897,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-19T07:31:14.264810+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15953,7 +15957,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-19T02:01:33.252957+00:00",
   "down_open": false,
-  "fails": 4,
+  "fails": 5,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16068,7 +16072,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-18T19:15:57.629346+00:00",
   "down_open": false,
-  "fails": 4,
+  "fails": 5,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18844,7 +18848,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
