@@ -292,7 +292,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-18T19:31:16.476570+00:00",
   "down_open": false,
-  "fails": 13,
+  "fails": 14,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -695,7 +695,7 @@
  },
  "https://apps.iimshillong.ac.in/admission/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "a916c870cbf005876e1d904416187abc84917035f102e41fdb290f6e46a3e593",
   "links": {
    "https://apps.iimshillong.ac.in/admission/student_verify.php": "📄 View My Submitted Application",
@@ -2926,7 +2926,7 @@
  },
  "https://iimidr.ac.in/announcements/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "144184be1601fd2232ddb21370a483b4f2301258e1854c3ca69027e4492c1b6f",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -3238,7 +3238,7 @@
  },
  "https://iimidr.ac.in/placements/final-placement/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "031f86a6af02492600c8ec5cd36099a303a7c7601404727d2d8a0b767c35e6b5",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -3604,7 +3604,7 @@
  },
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "30eefd216fd08eac6cb99f5dbb1ad03c24bc443458ae13ee8310049e486e2dec",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -4134,7 +4134,7 @@
  },
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "e77299700a6f01abc961b15377b1e35c53bf031ea0348829016cf9ac49e4603c",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -9482,7 +9482,7 @@
  },
  "https://iimranchi.ac.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "4745abc5ab446bce688782abab35655a4c4287d63af2a7d7bdf1b5f9411bbd1c",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9662,7 +9662,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-15T18:31:13.134284+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "4745abc5ab446bce688782abab35655a4c4287d63af2a7d7bdf1b5f9411bbd1c",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -15904,7 +15904,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-19T07:31:14.264810+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15964,7 +15964,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-19T02:01:33.252957+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16079,7 +16079,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-18T19:15:57.629346+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16235,7 +16235,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "a237e768198043a29e08acf8965d6b7ca9d4348a67f3ecde0b9d59b800127ba1",
+  "hash": "ba5ec14f433c8000028792250e8af0ac6ac4f99f51a680832fbf451e63a7eefc",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18855,7 +18855,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
