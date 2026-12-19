@@ -1137,7 +1137,7 @@
  },
  "https://dbe.iimb.ac.in/admissions": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "a655e0ceceef50dc42d88b2e8b027c743bbda73acbe65e52437b8e821265d16f",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -2539,7 +2539,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-10T16:15:54.497889+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -9481,8 +9481,8 @@
  },
  "https://iimranchi.ac.in/": {
   "down_open": false,
-  "fails": 2,
-  "hash": "4c1a1da749d0f9bd9c9e09e034f98d9831dacaa028ae88bc627ec67332dfc4e8",
+  "fails": 0,
+  "hash": "9891a3c68666187b2edfeee29678ecf64a57d187de16263b2abd4369d88f4d81",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9517,7 +9517,7 @@
    "https://iimranchi.ac.in/drc2024/": "DRC 2024",
    "https://iimranchi.ac.in/drc2025/": "DRC 2025",
    "https://iimranchi.ac.in/drc2026/": "DRC 2026",
-   "https://iimranchi.ac.in/eec": "About",
+   "https://iimranchi.ac.in/eec": "About EEC",
    "https://iimranchi.ac.in/eec/": "Executive Education Certificate Programmes",
    "https://iimranchi.ac.in/eecold/": "Executive Education & Consultancy",
    "https://iimranchi.ac.in/emba": "Executive MBA",
@@ -9526,7 +9526,7 @@
    "https://iimranchi.ac.in/ephd": "Executive Ph.D",
    "https://iimranchi.ac.in/ephd-old/": "Executive Ph.D.",
    "https://iimranchi.ac.in/ephd-scholars/": "Our Executive Ph.D. Scholars",
-   "https://iimranchi.ac.in/ephd/": "Executive Ph.D.",
+   "https://iimranchi.ac.in/ephd/": "Executive Ph.d",
    "https://iimranchi.ac.in/equal-opportunity-cell/": "EOC",
    "https://iimranchi.ac.in/event/15th-convocation/": "",
    "https://iimranchi.ac.in/event/18th-foundation-day/": "FD 2026",
@@ -9594,6 +9594,7 @@
    "https://iimranchi.ac.in/media/2026/08/Newsletter-Raconteur-V13-N2.pdf": "Raconteur: Volume 13.2 (Q2 2026)",
    "https://iimranchi.ac.in/media/2026/10/Newsletter-Raconteur-V13-N3.pdf": "Raconteur: Volume 13.3 (Q3 2026)",
    "https://iimranchi.ac.in/media/2026/11/Concept_Note_IIMRanchi-Startup-Conclave_19-Dec-2026_FV-1.pdf": "Startup Conclave 2026",
+   "https://iimranchi.ac.in/media/2026/12/IIM-Ranchi-EEC-Brochure.pdf": "EEC Brochure",
    "https://iimranchi.ac.in/nad/": "NAD",
    "https://iimranchi.ac.in/newsletter/": "Newsletter",
    "https://iimranchi.ac.in/nirf/": "NIRF",
@@ -9604,6 +9605,7 @@
    "https://iimranchi.ac.in/phd/": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "https://iimranchi.ac.in/placements": "Corporate Relations",
    "https://iimranchi.ac.in/placements/": "Summer Internship Placements",
+   "https://iimranchi.ac.in/programmes/": "Programme Overview",
    "https://iimranchi.ac.in/publication/": "Publications",
    "https://iimranchi.ac.in/publication/2026/08/25501/": "Priya Premi, Keyoor Purani (2026). Confiding in a maven or a charmer? Impression management behavior of artificially intelligent conversational agents and consumer self-disclosure. European Journal of",
    "https://iimranchi.ac.in/publication/2026/09/24404/": "Ponymythili Muralidharan, Deva Rangarajan, Arun Sharma, Rajeshwari Krishnamurthy & Shibashish Chakraborty (2026). Examining the antecedents and manifestations of customer advocacy by salespeople. Jour",
@@ -9656,8 +9658,8 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-15T18:31:13.134284+00:00",
   "down_open": false,
-  "fails": 2,
-  "hash": "4c1a1da749d0f9bd9c9e09e034f98d9831dacaa028ae88bc627ec67332dfc4e8",
+  "fails": 0,
+  "hash": "9891a3c68666187b2edfeee29678ecf64a57d187de16263b2abd4369d88f4d81",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9692,7 +9694,7 @@
    "https://iimranchi.ac.in/drc2024/": "DRC 2024",
    "https://iimranchi.ac.in/drc2025/": "DRC 2025",
    "https://iimranchi.ac.in/drc2026/": "DRC 2026",
-   "https://iimranchi.ac.in/eec": "About",
+   "https://iimranchi.ac.in/eec": "About EEC",
    "https://iimranchi.ac.in/eec/": "Executive Education Certificate Programmes",
    "https://iimranchi.ac.in/eecold/": "Executive Education & Consultancy",
    "https://iimranchi.ac.in/emba": "Executive MBA",
@@ -9701,7 +9703,7 @@
    "https://iimranchi.ac.in/ephd": "Executive Ph.D",
    "https://iimranchi.ac.in/ephd-old/": "Executive Ph.D.",
    "https://iimranchi.ac.in/ephd-scholars/": "Our Executive Ph.D. Scholars",
-   "https://iimranchi.ac.in/ephd/": "Executive Ph.D.",
+   "https://iimranchi.ac.in/ephd/": "Executive Ph.d",
    "https://iimranchi.ac.in/equal-opportunity-cell/": "EOC",
    "https://iimranchi.ac.in/event/15th-convocation/": "",
    "https://iimranchi.ac.in/event/18th-foundation-day/": "FD 2026",
@@ -9769,6 +9771,7 @@
    "https://iimranchi.ac.in/media/2026/08/Newsletter-Raconteur-V13-N2.pdf": "Raconteur: Volume 13.2 (Q2 2026)",
    "https://iimranchi.ac.in/media/2026/10/Newsletter-Raconteur-V13-N3.pdf": "Raconteur: Volume 13.3 (Q3 2026)",
    "https://iimranchi.ac.in/media/2026/11/Concept_Note_IIMRanchi-Startup-Conclave_19-Dec-2026_FV-1.pdf": "Startup Conclave 2026",
+   "https://iimranchi.ac.in/media/2026/12/IIM-Ranchi-EEC-Brochure.pdf": "EEC Brochure",
    "https://iimranchi.ac.in/nad/": "NAD",
    "https://iimranchi.ac.in/newsletter/": "Newsletter",
    "https://iimranchi.ac.in/nirf/": "NIRF",
@@ -9779,6 +9782,7 @@
    "https://iimranchi.ac.in/phd/": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "https://iimranchi.ac.in/placements": "Corporate Relations",
    "https://iimranchi.ac.in/placements/": "Summer Internship Placements",
+   "https://iimranchi.ac.in/programmes/": "Programme Overview",
    "https://iimranchi.ac.in/publication/": "Publications",
    "https://iimranchi.ac.in/publication/2026/08/25501/": "Priya Premi, Keyoor Purani (2026). Confiding in a maven or a charmer? Impression management behavior of artificially intelligent conversational agents and consumer self-disclosure. European Journal of",
    "https://iimranchi.ac.in/publication/2026/09/24404/": "Ponymythili Muralidharan, Deva Rangarajan, Arun Sharma, Rajeshwari Krishnamurthy & Shibashish Chakraborty (2026). Examining the antecedents and manifestations of customer advocacy by salespeople. Jour",
@@ -10095,7 +10099,23 @@
    "feffc88e2e",
    "61303e339e",
    "a6b66074ba",
-   "d1b7c1e949"
+   "d1b7c1e949",
+   "70e2ea50d4",
+   "234eb5ce50",
+   "bb390d873c",
+   "c2678bb9f0",
+   "54b96d0410",
+   "c515fb42c4",
+   "78cdab3abf",
+   "cf9b77061f",
+   "eca7091d1d",
+   "158350cd0d",
+   "ec325d77cd",
+   "67efce7f86",
+   "3c75c65357",
+   "502f506e27",
+   "47998bbb78",
+   "5a33cb7ddd"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10118,10 +10138,11 @@
    "Annual Research Report",
    "Research Webinar Series",
    "Programmes",
+   "Programme Overview",
    "Doctoral",
-   "Ph.D.",
+   "Ph.d",
    "Our Scholars",
-   "Executive Ph.D.",
+   "Executive Ph.d",
    "Our Executive Ph.D. Scholars",
    "Post Graduate",
    "MBA",
@@ -10366,7 +10387,20 @@
    "Doctoral Research Conference:",
    "Doctoral:",
    "Post-Graduate:",
-   "Integrated (BBA & MBA):"
+   "Integrated (BBA & MBA):",
+   "About EEC",
+   "Key Figures",
+   "MDPs:",
+   "Customized",
+   "Open",
+   "AIP",
+   "LECP",
+   "LDPs:",
+   "Collaborative",
+   "Faculty Development Programmes",
+   "Others:",
+   "EEC Brochure",
+   "Our Prominent Association"
   ],
   "via": "direct"
  },
@@ -15859,8 +15893,8 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-19T07:31:14.264810+00:00",
   "down_open": false,
-  "fails": 2,
-  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
+  "fails": 0,
+  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15893,6 +15927,7 @@
    "68771a79eb"
   ],
   "text": [
+   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -15918,7 +15953,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-19T02:01:33.252957+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16033,7 +16068,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-18T19:15:57.629346+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16189,7 +16224,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "018be58197fb81405a9f8d37ba185f8c197bf0882a44f8c66beecdb35440a054",
+  "hash": "a237e768198043a29e08acf8965d6b7ca9d4348a67f3ecde0b9d59b800127ba1",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18809,7 +18844,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
