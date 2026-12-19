@@ -15953,7 +15953,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-19T02:01:33.252957+00:00",
   "down_open": false,
-  "fails": 3,
+  "fails": 4,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16068,7 +16068,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-18T19:15:57.629346+00:00",
   "down_open": false,
-  "fails": 3,
+  "fails": 4,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
