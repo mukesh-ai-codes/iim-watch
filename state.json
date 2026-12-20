@@ -292,7 +292,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-20T19:45:58.951203+00:00",
   "down_open": true,
-  "fails": 16,
+  "fails": 17,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -2928,7 +2928,7 @@
  "https://iimidr.ac.in/announcements/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 5,
+  "fails": 0,
   "hash": "144184be1601fd2232ddb21370a483b4f2301258e1854c3ca69027e4492c1b6f",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -3241,7 +3241,7 @@
  "https://iimidr.ac.in/placements/final-placement/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 5,
+  "fails": 0,
   "hash": "031f86a6af02492600c8ec5cd36099a303a7c7601404727d2d8a0b767c35e6b5",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -3608,7 +3608,7 @@
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 5,
+  "fails": 0,
   "hash": "30eefd216fd08eac6cb99f5dbb1ad03c24bc443458ae13ee8310049e486e2dec",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -4139,7 +4139,7 @@
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 5,
+  "fails": 0,
   "hash": "e77299700a6f01abc961b15377b1e35c53bf031ea0348829016cf9ac49e4603c",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -16243,7 +16243,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "9baa5dc0a2f8f65998167ba93edf6118df7972c3f9f24090c748ad2682d4bd10",
+  "hash": "4cc8d711efe66d71fb15c316d3cc0d744851ae7a24cade4ff7eab84f95391d4d",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18865,7 +18865,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
