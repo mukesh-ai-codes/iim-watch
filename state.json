@@ -292,7 +292,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-18T19:31:16.476570+00:00",
   "down_open": false,
-  "fails": 24,
+  "fails": 25,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -695,7 +695,7 @@
  },
  "https://apps.iimshillong.ac.in/admission/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "a916c870cbf005876e1d904416187abc84917035f102e41fdb290f6e46a3e593",
   "links": {
    "https://apps.iimshillong.ac.in/admission/student_verify.php": "📄 View My Submitted Application",
@@ -2927,7 +2927,7 @@
  "https://iimidr.ac.in/announcements/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "144184be1601fd2232ddb21370a483b4f2301258e1854c3ca69027e4492c1b6f",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -3240,7 +3240,7 @@
  "https://iimidr.ac.in/placements/final-placement/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "031f86a6af02492600c8ec5cd36099a303a7c7601404727d2d8a0b767c35e6b5",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -3607,7 +3607,7 @@
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "30eefd216fd08eac6cb99f5dbb1ad03c24bc443458ae13ee8310049e486e2dec",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -4138,7 +4138,7 @@
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "e77299700a6f01abc961b15377b1e35c53bf031ea0348829016cf9ac49e4603c",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -15908,7 +15908,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-19T07:31:14.264810+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15967,7 +15967,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-19T02:01:33.252957+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16082,7 +16082,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-19T23:16:00.605569+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16238,7 +16238,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "ba5ec14f433c8000028792250e8af0ac6ac4f99f51a680832fbf451e63a7eefc",
+  "hash": "220e444223a730b3f1a2915507e53cbf6c7cd9c05fef8baf00b7e9f862ad35dc",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
