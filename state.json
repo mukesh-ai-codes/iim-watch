@@ -2,7 +2,7 @@
  "https://admissions.iimsirmaur.ac.in/": {
   "down_alert_at": "2026-12-21T09:01:53.272581+00:00",
   "down_open": true,
-  "fails": 23,
+  "fails": 24,
   "hash": "16e46791dc163048e08bf990bea5a6879ad1c0eef8d653e6fa857406fbb244bc",
   "links": {
    "https://admissions.iimsirmaur.ac.in/": "भारतीय प्रबंधन संस्थान सिरमौर INDIAN INSTITUTE OF MANAGEMENT SIRMAUR",
@@ -9490,7 +9490,7 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "ab1def8ff9a57672c62a4a72f67859833b53f140d6514459e44931001d45e5b7",
+  "hash": "4c0de045788e938bb9a6205b80b8bafe8659c60cea2b90eb698fee898727fd04",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9519,6 +9519,7 @@
    "https://iimranchi.ac.in/career/2026/12/27779/": "|| Notice regarding PI date || Manager (Academics) ||",
    "https://iimranchi.ac.in/career/2026/12/27785/": "|| Notice for Faculty Recruitment ||",
    "https://iimranchi.ac.in/career/2026/12/27889/": "Recruitment for the post of Student Intern",
+   "https://iimranchi.ac.in/career/2026/12/28363/": "Recruitment for the Post of Manager (Academics)",
    "https://iimranchi.ac.in/careers/": "Careers",
    "https://iimranchi.ac.in/category/student-diaries/": "Student Diaries & Blogs",
    "https://iimranchi.ac.in/centres/": "Centres",
@@ -9671,7 +9672,7 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "ab1def8ff9a57672c62a4a72f67859833b53f140d6514459e44931001d45e5b7",
+  "hash": "4c0de045788e938bb9a6205b80b8bafe8659c60cea2b90eb698fee898727fd04",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9700,6 +9701,7 @@
    "https://iimranchi.ac.in/career/2026/12/27779/": "|| Notice regarding PI date || Manager (Academics) ||",
    "https://iimranchi.ac.in/career/2026/12/27785/": "|| Notice for Faculty Recruitment ||",
    "https://iimranchi.ac.in/career/2026/12/27889/": "Recruitment for the post of Student Intern",
+   "https://iimranchi.ac.in/career/2026/12/28363/": "Recruitment for the Post of Manager (Academics)",
    "https://iimranchi.ac.in/careers/": "Careers",
    "https://iimranchi.ac.in/category/student-diaries/": "Student Diaries & Blogs",
    "https://iimranchi.ac.in/centres/": "Centres",
@@ -10132,7 +10134,8 @@
    "5a33cb7ddd",
    "9f921c34ab",
    "f514558b8e",
-   "56707e8862"
+   "56707e8862",
+   "5e1666d9a9"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10207,12 +10210,12 @@
    "18",
    "Announcements",
    "View All",
+   "Recruitment for the Post of Manager (Academics)",
+   "21 December 2026",
    "MBA (Executive) Admissions for the 2027–29 Winter Batch are now OPEN!",
    "14 December 2026",
    "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "Recruitment for the post of Student Intern",
-   "Open Tender Enquiry (OTE) for Procurement of Desktop Computers.",
-   "12 December 2026",
    "Upcoming Events",
    "PREV",
    "December 2026",
@@ -10255,7 +10258,6 @@
    "28",
    "31",
    "YCP 5.0 – 5-day Offline Residential Event",
-   "21 December 2026",
    "5 Day Residential Nurturing Future Leadership Programme",
    "4 January 2027",
    "International Conference on Indian Business-2027",
@@ -15919,7 +15921,7 @@
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
+  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15952,6 +15954,7 @@
    "68771a79eb"
   ],
   "text": [
+   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -16248,7 +16251,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d830017163b798a005db0109cea64623323c08a20b27db580390597bab59cab1",
+  "hash": "6c0868836ae39a3290050a25521eb4dc586da957e0eeeed41d35ea592b22beef",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18225,7 +18228,7 @@
  "https://www.iimshillong.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "58a9dcbf87a9bc7f00ac38a0dacf9834fe829949d9175896871258a8db9d154f",
+  "hash": "3e0f422fa947d7a79f494fe2a2d08ef058a34b216df2fa3ee33765e95697ec58",
   "links": {
    "http://lms.iimshillong.ac.in/": "LMS",
    "https://alumni.iimshillong.ac.in/": "Alumni Portal",
