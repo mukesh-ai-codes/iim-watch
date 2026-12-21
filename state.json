@@ -292,7 +292,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-20T19:45:58.951203+00:00",
   "down_open": true,
-  "fails": 22,
+  "fails": 23,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -695,7 +695,7 @@
  },
  "https://apps.iimshillong.ac.in/admission/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "a916c870cbf005876e1d904416187abc84917035f102e41fdb290f6e46a3e593",
   "links": {
    "https://apps.iimshillong.ac.in/admission/student_verify.php": "📄 View My Submitted Application",
@@ -1474,7 +1474,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -2928,7 +2928,7 @@
  "https://iimidr.ac.in/announcements/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "144184be1601fd2232ddb21370a483b4f2301258e1854c3ca69027e4492c1b6f",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -3241,7 +3241,7 @@
  "https://iimidr.ac.in/placements/final-placement/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "031f86a6af02492600c8ec5cd36099a303a7c7601404727d2d8a0b767c35e6b5",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -3608,7 +3608,7 @@
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "30eefd216fd08eac6cb99f5dbb1ad03c24bc443458ae13ee8310049e486e2dec",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -4139,7 +4139,7 @@
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "e77299700a6f01abc961b15377b1e35c53bf031ea0348829016cf9ac49e4603c",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -9488,8 +9488,8 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
-  "hash": "4745abc5ab446bce688782abab35655a4c4287d63af2a7d7bdf1b5f9411bbd1c",
+  "fails": 0,
+  "hash": "ab1def8ff9a57672c62a4a72f67859833b53f140d6514459e44931001d45e5b7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9545,7 +9545,7 @@
    "https://iimranchi.ac.in/event/space-conclave-2026/": "SC26",
    "https://iimranchi.ac.in/faculty": "Faculty List",
    "https://iimranchi.ac.in/faculty/": "Faculty",
-   "https://iimranchi.ac.in/icib-2027/": "International Conference Indian Business-2027",
+   "https://iimranchi.ac.in/icib-2027/": "International Conference on Indian Business-2027",
    "https://iimranchi.ac.in/iim-ranchi": "iim-ranchi",
    "https://iimranchi.ac.in/iip/": "Innovate & Impact Programme (IIP)",
    "https://iimranchi.ac.in/internal-committee-under-posh-act/": "IC(POSH)",
@@ -9648,7 +9648,7 @@
    "https://iimranchi.ac.in/sscv/": "Student Services",
    "https://iimranchi.ac.in/sslp/": "SSLP262",
    "https://iimranchi.ac.in/staff": "Staff",
-   "https://iimranchi.ac.in/startup-conclave-dec2026/": "Startup Conclave 2026",
+   "https://iimranchi.ac.in/startup-conclave-dec2026/": "SC 2026",
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
    "https://iimranchi.ac.in/tender/": "Tender",
    "https://iimranchi.ac.in/tender/2026/11/26589/": "Providing Integrated Services of Catering, Housekeeping, Manpower & Hospitality Management Services at IIM Ranchi",
@@ -9668,8 +9668,8 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
-  "hash": "4745abc5ab446bce688782abab35655a4c4287d63af2a7d7bdf1b5f9411bbd1c",
+  "fails": 0,
+  "hash": "ab1def8ff9a57672c62a4a72f67859833b53f140d6514459e44931001d45e5b7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9725,7 +9725,7 @@
    "https://iimranchi.ac.in/event/space-conclave-2026/": "SC26",
    "https://iimranchi.ac.in/faculty": "Faculty List",
    "https://iimranchi.ac.in/faculty/": "Faculty",
-   "https://iimranchi.ac.in/icib-2027/": "International Conference Indian Business-2027",
+   "https://iimranchi.ac.in/icib-2027/": "International Conference on Indian Business-2027",
    "https://iimranchi.ac.in/iim-ranchi": "iim-ranchi",
    "https://iimranchi.ac.in/iip/": "Innovate & Impact Programme (IIP)",
    "https://iimranchi.ac.in/internal-committee-under-posh-act/": "IC(POSH)",
@@ -9828,7 +9828,7 @@
    "https://iimranchi.ac.in/sscv/": "Student Services",
    "https://iimranchi.ac.in/sslp/": "SSLP262",
    "https://iimranchi.ac.in/staff": "Staff",
-   "https://iimranchi.ac.in/startup-conclave-dec2026/": "Startup Conclave 2026",
+   "https://iimranchi.ac.in/startup-conclave-dec2026/": "SC 2026",
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
    "https://iimranchi.ac.in/tender/": "Tender",
    "https://iimranchi.ac.in/tender/2026/11/26589/": "Providing Integrated Services of Catering, Housekeeping, Manpower & Hospitality Management Services at IIM Ranchi",
@@ -10129,7 +10129,9 @@
    "5a33cb7ddd",
    "9f921c34ab",
    "f514558b8e",
-   "56707e8862"
+   "56707e8862",
+   "3039ee4a22",
+   "d8ea40918d"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10251,12 +10253,12 @@
    "27",
    "28",
    "31",
-   "Startup Conclave 2026",
-   "19 December 2026",
    "YCP 5.0 – 5-day Offline Residential Event",
    "21 December 2026",
    "5 Day Residential Nurturing Future Leadership Programme",
    "4 January 2027",
+   "International Conference on Indian Business-2027",
+   "22 January 2027",
    "Nested in the City of Waterfalls,",
    "our campus inspires transformative",
    "experiences within students",
@@ -15912,7 +15914,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
-  "fails": 3,
+  "fails": 4,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15972,7 +15974,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
-  "fails": 3,
+  "fails": 4,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16085,9 +16087,9 @@
   "via": "reader"
  },
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
-  "down_alert_at": "2026-12-19T23:16:00.605569+00:00",
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -18865,7 +18867,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
