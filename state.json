@@ -2,7 +2,7 @@
  "https://admissions.iimsirmaur.ac.in/": {
   "down_alert_at": "2026-12-21T09:01:53.272581+00:00",
   "down_open": true,
-  "fails": 30,
+  "fails": 31,
   "hash": "16e46791dc163048e08bf990bea5a6879ad1c0eef8d653e6fa857406fbb244bc",
   "links": {
    "https://admissions.iimsirmaur.ac.in/": "भारतीय प्रबंधन संस्थान सिरमौर INDIAN INSTITUTE OF MANAGEMENT SIRMAUR",
@@ -16096,7 +16096,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
+  "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/cfi_27.html": "Call For Interview",
@@ -16238,7 +16238,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
