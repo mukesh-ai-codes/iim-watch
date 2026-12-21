@@ -695,7 +695,7 @@
  },
  "https://apps.iimshillong.ac.in/admission/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "a916c870cbf005876e1d904416187abc84917035f102e41fdb290f6e46a3e593",
   "links": {
    "https://apps.iimshillong.ac.in/admission/student_verify.php": "📄 View My Submitted Application",
@@ -2928,7 +2928,7 @@
  "https://iimidr.ac.in/announcements/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "144184be1601fd2232ddb21370a483b4f2301258e1854c3ca69027e4492c1b6f",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -3241,7 +3241,7 @@
  "https://iimidr.ac.in/placements/final-placement/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "031f86a6af02492600c8ec5cd36099a303a7c7601404727d2d8a0b767c35e6b5",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -3608,7 +3608,7 @@
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "30eefd216fd08eac6cb99f5dbb1ad03c24bc443458ae13ee8310049e486e2dec",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -4139,7 +4139,7 @@
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "e77299700a6f01abc961b15377b1e35c53bf031ea0348829016cf9ac49e4603c",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -9489,7 +9489,7 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "4fc85e11b01f38f91841d8a73c6d97f241c9c3ff4266f16ff6332d590358d410",
+  "hash": "ab1def8ff9a57672c62a4a72f67859833b53f140d6514459e44931001d45e5b7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9531,7 +9531,7 @@
    "https://iimranchi.ac.in/eecold/": "Executive Education & Consultancy",
    "https://iimranchi.ac.in/emba": "Executive MBA",
    "https://iimranchi.ac.in/emba-old/": "MBA (Executive)",
-   "https://iimranchi.ac.in/emba/": "MBA (Executive) Admissions for the 2027–29 Winter Batch are now OPEN",
+   "https://iimranchi.ac.in/emba/": "MBA (Executive) Admissions for the 2027–29 Winter Batch are now OPEN!",
    "https://iimranchi.ac.in/ephd": "Executive Ph.D",
    "https://iimranchi.ac.in/ephd-old/": "Executive Ph.D.",
    "https://iimranchi.ac.in/ephd-scholars/": "Our Executive Ph.D. Scholars",
@@ -9559,7 +9559,7 @@
    "https://iimranchi.ac.in/irjms": "IIM Ranchi Journal of Management Studies",
    "https://iimranchi.ac.in/irjms/": "IIM Ranchi Journal of Management Studies",
    "https://iimranchi.ac.in/library/": "Library",
-   "https://iimranchi.ac.in/life-iim-ranchi/": "Life@IIM Ranchi",
+   "https://iimranchi.ac.in/life-iim-ranchi/": "Student Engagement & Development Activities",
    "https://iimranchi.ac.in/mba": "MBA",
    "https://iimranchi.ac.in/mba-ba": "MBA-BA",
    "https://iimranchi.ac.in/mba-ba-old/": "MBA-BA",
@@ -9598,11 +9598,11 @@
    "https://iimranchi.ac.in/media/2026/02/NewsletterRaconteurV12N3.pdf": "Raconteur: Volume 12.3 (Q4 2025)",
    "https://iimranchi.ac.in/media/2026/04/Merit-Scholarship.pdf": "Merit-Scholarship.pdf",
    "https://iimranchi.ac.in/media/2026/04/Merit-cum-Means.pdf": "Merit-cum-Means.pdf",
-   "https://iimranchi.ac.in/media/2026/06/Newsletter-Raconteur-V13-N1.pdf": "Raconteur:Volume 13.1 (Q1 2026)",
+   "https://iimranchi.ac.in/media/2026/06/Newsletter-Raconteur-V13-N1.pdf": "Raconteur: Volume 13.1 (Q1 2026)",
    "https://iimranchi.ac.in/media/2026/06/QS-EMBA-Rank-White-1024x398.webp": "Image 11",
    "https://iimranchi.ac.in/media/2026/07/IIM-Ranchi-Biodiversity-Report.pdf": "Bio-Diversity",
-   "https://iimranchi.ac.in/media/2026/08/Newsletter-Raconteur-V13-N2.pdf": "Raconteur:Volume 13.2 (Q2 2026)",
-   "https://iimranchi.ac.in/media/2026/10/Newsletter-Raconteur-V13-N3.pdf": "Raconteur:Volume 13.3 (Q3 2026)",
+   "https://iimranchi.ac.in/media/2026/08/Newsletter-Raconteur-V13-N2.pdf": "Raconteur: Volume 13.2 (Q2 2026)",
+   "https://iimranchi.ac.in/media/2026/10/Newsletter-Raconteur-V13-N3.pdf": "Raconteur: Volume 13.3 (Q3 2026)",
    "https://iimranchi.ac.in/media/2026/11/Concept_Note_IIMRanchi-Startup-Conclave_19-Dec-2026_FV-1.pdf": "Startup Conclave 2026",
    "https://iimranchi.ac.in/media/2026/12/IIM-Ranchi-EEC-Brochure.pdf": "EEC Brochure",
    "https://iimranchi.ac.in/nad/": "NAD",
@@ -9612,9 +9612,9 @@
    "https://iimranchi.ac.in/pay-online/": "Pay Online",
    "https://iimranchi.ac.in/phd": "Ph.D",
    "https://iimranchi.ac.in/phd-scholars/": "Our Scholars",
-   "https://iimranchi.ac.in/phd/": "Ph.D. Admissions for the 2027–31 Batch are now OPEN",
+   "https://iimranchi.ac.in/phd/": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "https://iimranchi.ac.in/placements": "Corporate Relations",
-   "https://iimranchi.ac.in/placements/": "Placements",
+   "https://iimranchi.ac.in/placements/": "Summer Internship Placements",
    "https://iimranchi.ac.in/programmes/": "Programme Overview",
    "https://iimranchi.ac.in/publication/": "Publications",
    "https://iimranchi.ac.in/publication/2026/08/25501/": "Priya Premi, Keyoor Purani (2026). Confiding in a maven or a charmer? Impression management behavior of artificially intelligent conversational agents and consumer self-disclosure. European Journal of",
@@ -9643,12 +9643,12 @@
    "https://iimranchi.ac.in/rti/": "RTI",
    "https://iimranchi.ac.in/screen-reader-access/": "Screen Reader Access",
    "https://iimranchi.ac.in/sitemap.xml": "Sitemap",
-   "https://iimranchi.ac.in/social-impact/": "Social Impact",
+   "https://iimranchi.ac.in/social-impact/": "Young Changemakers Programme",
    "https://iimranchi.ac.in/space-conclave-2026/": "",
    "https://iimranchi.ac.in/sscv/": "Student Services",
    "https://iimranchi.ac.in/sslp/": "SSLP262",
    "https://iimranchi.ac.in/staff": "Staff",
-   "https://iimranchi.ac.in/startup-conclave-dec2026/": "",
+   "https://iimranchi.ac.in/startup-conclave-dec2026/": "SC 2026",
    "https://iimranchi.ac.in/student-wellness/": "Student Wellness",
    "https://iimranchi.ac.in/tender/": "Tender",
    "https://iimranchi.ac.in/tender/2026/11/26589/": "Providing Integrated Services of Catering, Housekeeping, Manpower & Hospitality Management Services at IIM Ranchi",
@@ -9663,12 +9663,12 @@
    "https://smf2026.iimranchi.ac.in/": "SMF Conference 2026"
   },
   "name": "IIM Ranchi (home)",
-  "via": "reader"
+  "via": "direct"
  },
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "ab1def8ff9a57672c62a4a72f67859833b53f140d6514459e44931001d45e5b7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -15914,7 +15914,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -15974,7 +15974,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16089,7 +16089,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16245,7 +16245,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "46dfd9f59aefd66fc16fd10fea853c8ef8d7e6f8705a336248cb504395c241ce",
+  "hash": "5bb93d7800e47282545b885f88b75b1c31afcc68b130d6133dcef9316b4c0aa4",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18867,7 +18867,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
