@@ -2928,7 +2928,7 @@
  "https://iimidr.ac.in/announcements/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "144184be1601fd2232ddb21370a483b4f2301258e1854c3ca69027e4492c1b6f",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -3241,7 +3241,7 @@
  "https://iimidr.ac.in/placements/final-placement/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "031f86a6af02492600c8ec5cd36099a303a7c7601404727d2d8a0b767c35e6b5",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -3608,7 +3608,7 @@
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "30eefd216fd08eac6cb99f5dbb1ad03c24bc443458ae13ee8310049e486e2dec",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -4139,7 +4139,7 @@
  "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/": {
   "down_alert_at": "2026-12-19T22:31:37.685979+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "e77299700a6f01abc961b15377b1e35c53bf031ea0348829016cf9ac49e4603c",
   "links": {
    "https://alumniportal.iimidr.ac.in/": "Alumni Portal",
@@ -16454,11 +16454,12 @@
   "down_alert_at": "2026-12-15T12:31:16.059725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "29de7bdf8e1816bc5ee26d128b96a48ec2245af005553a08c53b8fa613bf80b0",
+  "hash": "a58b174b20ba7284fb4ae37f4f3f09cacbae3f2272aaa8308d05b8d03a798250",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
    "https://cc.iift.ac.in/library/index.asp": "Library Resources",
    "https://cc.iift.ac.in/vigilance/index.asp": "Vigilance",
+   "https://docs.iift.ac.in/Pilotweb/cpeim/": "Apply Online",
    "https://docs.iift.ac.in/Pilotweb/cpemkkd/": "Apply Online",
    "https://docs.iift.ac.in/StudentGrievance/": "Online Student Grievance",
    "https://docs.iift.ac.in/pilotweb/ocpem2026/": "Apply Online",
@@ -16565,6 +16566,7 @@
    "https://www.iift.ac.in/uploads/manage-files/2026/11/brochure-itl-mdp.pdf": "3 Days Open MDP on International Trade Logistics (20-22 January 2027)",
    "https://www.iift.ac.in/uploads/manage-files/2026/11/certificate-programme-brochuer.pdf": "Brochure",
    "https://www.iift.ac.in/uploads/manage-files/2026/11/pgdmib.pdf": "Brochure",
+   "https://www.iift.ac.in/uploads/manage-files/2026/12/cpeim-brochure.pdf": "Brochure",
    "https://www.iift.ac.in/uploads/manage-files/2026/12/ocpeim-batch-9.pdf": "Brochure",
    "https://www.iift.ac.in/uploads/manage-files/2026/12/pgdm-ib-hrm-entrance-paper.pdf": "Sample Question Paper",
    "https://www.iift.ac.in/uploads/manage-files/2026/12/selection_criteria_mba_2027-29-final.pdf": "Selection Criteria for Full Time MBA(IB) and MBA(BA) 2027-29 Programmes",
