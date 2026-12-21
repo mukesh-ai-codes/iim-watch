@@ -2,7 +2,7 @@
  "https://admissions.iimsirmaur.ac.in/": {
   "down_alert_at": "2026-12-21T09:01:53.272581+00:00",
   "down_open": true,
-  "fails": 36,
+  "fails": 37,
   "hash": "16e46791dc163048e08bf990bea5a6879ad1c0eef8d653e6fa857406fbb244bc",
   "links": {
    "https://admissions.iimsirmaur.ac.in/": "भारतीय प्रबंधन संस्थान सिरमौर INDIAN INSTITUTE OF MANAGEMENT SIRMAUR",
@@ -14954,7 +14954,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "daaa0b7c8b50d99eec9ba9bd450454fb0c9331d2690e5632c752a53a177c7065",
+  "hash": "410d1df2e8f3330148d721de2d7339956838361c5b891f015a194c1fb5f106e4",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15850,6 +15850,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261220153030.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261221170648.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261221181802.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -16249,7 +16250,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "dce78f78346e61275e14ff03497bf1c99c0b5224152f6ecc66612f47f6542979",
+  "hash": "896b7fc0b899a229994e474252e525c3905b7cf59b694a22a5d0cbbb264c57ae",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
