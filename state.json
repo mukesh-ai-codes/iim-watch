@@ -2,7 +2,7 @@
  "https://admissions.iimsirmaur.ac.in/": {
   "down_alert_at": "2026-12-21T09:01:53.272581+00:00",
   "down_open": true,
-  "fails": 7,
+  "fails": 8,
   "hash": "16e46791dc163048e08bf990bea5a6879ad1c0eef8d653e6fa857406fbb244bc",
   "links": {
    "https://admissions.iimsirmaur.ac.in/": "भारतीय प्रबंधन संस्थान सिरमौर INDIAN INSTITUTE OF MANAGEMENT SIRMAUR",
@@ -16244,7 +16244,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "ab38b75a27d63387c1a6292385e1297b9ad63d61195489dbb02c0aaf41f8c3b0",
+  "hash": "5ec106598827180ecb8c3559777b2b99622e0eae83b34ef2928ae9e6f4d5837b",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16584,7 +16584,7 @@
  },
  "https://www.iimb.ac.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "99d00e828ece3526418f2d9c2e2c0600363767f58456b34e76ad1347152a2652",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
