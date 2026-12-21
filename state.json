@@ -15916,7 +15916,7 @@
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
+  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15949,6 +15949,7 @@
    "68771a79eb"
   ],
   "text": [
+   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -15975,7 +15976,7 @@
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "b1efb825624a533a6a9c98bc372ed57960d0785870460605f37619a3c06484a6",
+  "hash": "c6914123eb3a9f3299f198946b12b9788868dbbaaf72ae218010d27536c61abd",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -16076,7 +16077,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/faq/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16090,7 +16091,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "78a205e256c0263a9c4bff62901e76f4776cc5b067f83438ddea5978b87a2a44",
+  "hash": "437bea80deb1c207ecff29ece3bbb1d8964a5c0f6d4b33578bdfa131dc7b45ef",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/cfi_27.html": "Call For Interview",
@@ -16232,7 +16233,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16245,7 +16246,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "aa37ed904377dc9af993d5144456a116594b8ac806bba42c3406e2af6d6f4d29",
+  "hash": "8eb92abe83e6748f23803850b4ff174837033f5025718bcc67e13fc941b36e31",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16376,10 +16377,12 @@
    "https://www.alliance.edu.in/ecs_event/alliance-doctoral-research-and-innovation-symposium-adris-2026/": "11 Dec 2026 Alliance Doctoral Research and Innovation Symposium ADRIS 2026",
    "https://www.alliance.edu.in/ecs_event/alliance-spandana/": "19 Dec 2026 Alliance Spandana",
    "https://www.alliance.edu.in/ecs_event/beyond-algorithms-the-human-side-of-leadership-in-the-ai-era/": "18 Dec 2026 “Beyond Algorithms: The Human Side of Leadership in the AI Era”",
+   "https://www.alliance.edu.in/ecs_event/discover-the-alliance-mba-advantage-at-open-house-2027/": "09 Jan 2027 Discover the Alliance MBA Advantage at Open House 2027!",
    "https://www.alliance.edu.in/ecs_event/e-city-run-2027-presented-by-elcia-trust/": "10 Jan 2027 E-City Run 2027",
    "https://www.alliance.edu.in/ecs_event/get-to-know-about-m-tech-programs-at-au-quasar/": "05 Dec 2026 Get to Know About M. Tech. Programs at AU-QUASAR",
    "https://www.alliance.edu.in/ecs_event/international-conference-on-ic-engine-propulsion-and-combustion-2-0/": "27 Nov 2026 International Conference on IC Engine, Propulsion and Combustion – 2.0",
    "https://www.alliance.edu.in/ecs_event/leadership-in-environment-forests/": "18 Dec 2026 Leadership in Environment & Forests",
+   "https://www.alliance.edu.in/ecs_event/main-character-energy-a-career-in-film-media/": "22 Dec 2026 Main Character Energy: A Career in Film & Media",
    "https://www.alliance.edu.in/ecs_event/teaching-data-visualisation-and-digital-storytelling/": "16 Dec 2026 Teaching Data Visualisation and Digital Storytelling",
    "https://www.alliance.edu.in/ecs_event/union-budget-2027-investing-in-indias-human-potential/": "20 Dec 2026 Union Budget 2027: Investing in India’s Human Potential",
    "https://www.alliance.edu.in/events": "VIEW ALL EVENTS",
@@ -19517,7 +19520,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "1abddf4052b9da6166457ee3872600acfaa1b54f1a02e55896445240dddf5709",
+  "hash": "29c337063d2cda3bfaad22de000e1531564c4bf3b7e16d98517cb0159caf43e3",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Ahmedabad",
