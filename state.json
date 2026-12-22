@@ -9481,7 +9481,7 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "4c0de045788e938bb9a6205b80b8bafe8659c60cea2b90eb698fee898727fd04",
+  "hash": "c91b3fd7a743580716dcade62bfc1d10ef6da6f33ddb604bb85bb21d40341304",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://app.iimranchi.ac.in/admission/dp/register": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
@@ -9654,7 +9654,7 @@
    "https://iimranchi.ac.in/tender/2026/12/27797/": "Open Tender Enquiry (OTE) for Procurement of Desktop Computers.",
    "https://iimranchi.ac.in/website-policies-disclosures/": "Website Policies & Disclosure",
    "https://iimranchi.ac.in/ycp": "ycp",
-   "https://iimranchi.ac.in/ycp/": "YCP 5.0 – 5-day Offline Residential Event",
+   "https://iimranchi.ac.in/ycp/": "Young Changemakers Programme",
    "https://smf2026.iimranchi.ac.in/": "SMF Conference 2026"
   },
   "name": "IIM Ranchi (home)",
@@ -9664,7 +9664,7 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "4c0de045788e938bb9a6205b80b8bafe8659c60cea2b90eb698fee898727fd04",
+  "hash": "c91b3fd7a743580716dcade62bfc1d10ef6da6f33ddb604bb85bb21d40341304",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://app.iimranchi.ac.in/admission/dp/register": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
@@ -9837,7 +9837,7 @@
    "https://iimranchi.ac.in/tender/2026/12/27797/": "Open Tender Enquiry (OTE) for Procurement of Desktop Computers.",
    "https://iimranchi.ac.in/website-policies-disclosures/": "Website Policies & Disclosure",
    "https://iimranchi.ac.in/ycp": "ycp",
-   "https://iimranchi.ac.in/ycp/": "YCP 5.0 – 5-day Offline Residential Event",
+   "https://iimranchi.ac.in/ycp/": "Young Changemakers Programme",
    "https://smf2026.iimranchi.ac.in/": "SMF Conference 2026"
   },
   "name": "IIM Ranchi IPM",
@@ -10248,7 +10248,6 @@
    "27",
    "28",
    "31",
-   "YCP 5.0 – 5-day Offline Residential Event",
    "5 Day Residential Nurturing Future Leadership Programme",
    "4 January 2027",
    "International Conference on Indian Business-2027",
