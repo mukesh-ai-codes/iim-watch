@@ -8772,7 +8772,7 @@
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "dc6ab58254b094fc9b8ec98d06c489a1c1ec783fc1407df1566b4632d3899cb7",
+  "hash": "d74b95f79ea2aabd58a2489a7fc04445ed1acf49bbdde5b97af2a24a5328287e",
   "links": {
    "https://cehub.iimmumbai.ac.in/": "Circular Economy Hub",
    "https://dic.iimmumbai.ac.in/": "AI & Agentic AI for Business Leaders new-notification",
@@ -9217,7 +9217,8 @@
    "9b5eb5720b",
    "98a6033e89",
    "cb3a545715",
-   "4f866775e9"
+   "4f866775e9",
+   "3115ed4c88"
   ],
   "text": [
    "IIM Mumbai - Programme Overview",
@@ -9411,6 +9412,7 @@
    "One-year PGPEx on Logistics and Operations Excellence through Digitization",
    "One year Blended Post Graduate in Financial Economics and Management",
    "Certificate Program",
+   "Executive Certificate Programme in Operational Excellence",
    "Executive Certificate Programme in Strategic AI Leadership and Organizational Transformation",
    "Future Leadership Program in Human Resource Management",
    "AI-Enabled Senior Management Programme",
