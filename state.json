@@ -8772,13 +8772,13 @@
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "d74b95f79ea2aabd58a2489a7fc04445ed1acf49bbdde5b97af2a24a5328287e",
+  "hash": "204aef60c6cb426c2ebd224ecdd436e97ffb87186694b720cebe69144ccc41c3",
   "links": {
    "https://cehub.iimmumbai.ac.in/": "Circular Economy Hub",
    "https://dic.iimmumbai.ac.in/": "AI & Agentic AI for Business Leaders new-notification",
    "https://execed.iimmumbai.ac.in/": "Two Year Weekend ePGPM (MBA-ePGPM)",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/entrepreneurship-innovation-management": "Post Graduate Program for Executive in Entrepreneurship and Innovation Management (PGPEx-EIM) new-notification",
-   "https://execed.iimmumbai.ac.in/program/iim-mumbai/epgpm": "Two Year Weekend ePGPM (MBA-ePGPM)",
+   "https://execed.iimmumbai.ac.in/program/iim-mumbai/epgpm": "Two Year Weekend ePGPM (MBA-ePGPM) new-notification",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/mba": "MBA - Wealth Management new-notification",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/mba-pgpm": "Two-Year Weekend Post-Graduate in Management (MBA-PGPM) new-notification",
    "https://execed.iimmumbai.ac.in/program/iim-mumbai/media-entertainment": "MBA in Creative Industries new-notification",
@@ -9218,7 +9218,8 @@
    "98a6033e89",
    "cb3a545715",
    "4f866775e9",
-   "3115ed4c88"
+   "3115ed4c88",
+   "4e1ce9ed48"
   ],
   "text": [
    "IIM Mumbai - Programme Overview",
@@ -9241,7 +9242,8 @@
    "CSR and Collaboration",
    "Global Online Course on GenAI for Business Decision Making",
    "Toggle navigation",
-   "Admission for BS Programme in Digital Science and Business Management (Batch 2026-2030) has been closed. ||",
+   "Two Year Weekend ePGPM (MBA-ePGPM)",
+   "|| Admission for BS Programme in Digital Science and Business Management (Batch 2026-2030) has been closed. ||",
    "Calling Startup Proposal at IIM Mumbai Incubation Center (AIC-NIFIE)",
    "|| Institute Ranked 6",
    "th",
@@ -9398,7 +9400,6 @@
    "15 Months Executive MBA in Family Business",
    "MBA in Creative Industries",
    "Two-Year Weekend Post-Graduate in Management (MBA-PGPM)",
-   "Two Year Weekend ePGPM (MBA-ePGPM)",
    "MBA - Wealth Management",
    "Two Year Blended Post Graduate Programme in Management (MBA-BPGP)",
    "TWO YEAR BLENDED POST GRADUATE PROGRAMME IN LOGISTICS, SUPPLY CHAIN AND MARITIME MANAGEMENT",
@@ -9412,10 +9413,10 @@
    "One-year PGPEx on Logistics and Operations Excellence through Digitization",
    "One year Blended Post Graduate in Financial Economics and Management",
    "Certificate Program",
-   "Executive Certificate Programme in Operational Excellence",
    "Executive Certificate Programme in Strategic AI Leadership and Organizational Transformation",
    "Future Leadership Program in Human Resource Management",
    "AI-Enabled Senior Management Programme",
+   "Executive Certificate Programme in Operational Excellence",
    "Leadership Programme in Supply Chain Management",
    "Executive Certificate Program in Project Management and Analytics – Batch 04",
    "Executive Certificate Program on AI, Blockchain & Cybersecurity Leadership",
@@ -9482,7 +9483,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "0a4bbd555fb21420047219e9b2738573285af7db4c5dcddc860e447e4c1c68d7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9669,7 +9670,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "0a4bbd555fb21420047219e9b2738573285af7db4c5dcddc860e447e4c1c68d7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -18876,7 +18877,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
@@ -19524,7 +19525,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "69488fcdd507b4e6ab04a84fea80dc62fc7d3065c24f60fcff04b6b79b8a81ab",
+  "hash": "74cc164623e891429887ebe2419469f99f527eea9dde42f45d39827bb80c4bf9",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Ahmedabad",
