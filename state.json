@@ -283,7 +283,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-22T19:31:36.830887+00:00",
   "down_open": true,
-  "fails": 4,
+  "fails": 5,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -9483,7 +9483,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "0a4bbd555fb21420047219e9b2738573285af7db4c5dcddc860e447e4c1c68d7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9670,7 +9670,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "0a4bbd555fb21420047219e9b2738573285af7db4c5dcddc860e447e4c1c68d7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -18878,7 +18878,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
