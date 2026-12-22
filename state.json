@@ -2533,7 +2533,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-19T11:31:15.733978+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "b54a016c78746249a1cf7e4b8ff2124c8c02acf334ba14d7899a384b5f3ec37a",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
