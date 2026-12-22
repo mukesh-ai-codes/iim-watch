@@ -283,7 +283,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-22T19:31:36.830887+00:00",
   "down_open": true,
-  "fails": 21,
+  "fails": 22,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -2533,7 +2533,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-19T11:31:15.733978+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "b54a016c78746249a1cf7e4b8ff2124c8c02acf334ba14d7899a384b5f3ec37a",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -15983,7 +15983,7 @@
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "50c5d5105d15efe5eec0b4425697ffb4f3d61a6e81fb70051f57a5fefd8dbe46",
+  "hash": "875fe4e1ee436c921d503908fd21c06b73bc20d77ca81a869cf6c461e0ff770a",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -16083,7 +16083,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/faq/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
