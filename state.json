@@ -850,7 +850,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "82cc32200f08128618f9419df8ae1d56457c9790584e3c79dc98276a994f7865",
+  "hash": "d0e882626923a0d71f429b5e91362b028bc0b731f525ebd6911af768671df1ca",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -16250,7 +16250,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d830017163b798a005db0109cea64623323c08a20b27db580390597bab59cab1",
+  "hash": "5ec106598827180ecb8c3559777b2b99622e0eae83b34ef2928ae9e6f4d5837b",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
