@@ -1465,7 +1465,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -9480,7 +9480,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "c91b3fd7a743580716dcade62bfc1d10ef6da6f33ddb604bb85bb21d40341304",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9663,7 +9663,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "c91b3fd7a743580716dcade62bfc1d10ef6da6f33ddb604bb85bb21d40341304",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -16452,7 +16452,7 @@
   "down_alert_at": "2026-12-15T12:31:16.059725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "a58b174b20ba7284fb4ae37f4f3f09cacbae3f2272aaa8308d05b8d03a798250",
+  "hash": "ddf071d2d11041b980f04e04f26a70229875de84b34b992adac44420f99f4f6d",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
    "https://cc.iift.ac.in/library/index.asp": "Library Resources",
@@ -18868,7 +18868,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
