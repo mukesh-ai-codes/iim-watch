@@ -2,7 +2,7 @@
  "https://admissions.iimsirmaur.ac.in/": {
   "down_alert_at": "2026-12-21T09:01:53.272581+00:00",
   "down_open": true,
-  "fails": 72,
+  "fails": 73,
   "hash": "16e46791dc163048e08bf990bea5a6879ad1c0eef8d653e6fa857406fbb244bc",
   "links": {
    "https://admissions.iimsirmaur.ac.in/": "भारतीय प्रबंधन संस्थान सिरमौर INDIAN INSTITUTE OF MANAGEMENT SIRMAUR",
@@ -15920,7 +15920,7 @@
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
+  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15953,7 +15953,6 @@
    "68771a79eb"
   ],
   "text": [
-   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -16250,7 +16249,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "5ec106598827180ecb8c3559777b2b99622e0eae83b34ef2928ae9e6f4d5837b",
+  "hash": "3319be551a26c9806dacc6ba663446826f9fee6dd285b722540c59044f3bf8c2",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
