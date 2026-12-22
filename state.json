@@ -2534,7 +2534,7 @@
   "down_alert_at": "2026-12-19T11:31:15.733978+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "f4c8f74ad688e331af2da5e201390d2b9bfacb4af5ca2b8bd9b4e90e93435a3f",
+  "hash": "b54a016c78746249a1cf7e4b8ff2124c8c02acf334ba14d7899a384b5f3ec37a",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
    "https://iimbg.ac.in/": "Home ❯",
@@ -2548,6 +2548,7 @@
    "https://iimbg.ac.in/anti-ragging/": "Anti-Ragging",
    "https://iimbg.ac.in/board-of-governors/": "Board of Governors",
    "https://iimbg.ac.in/careers/": "Careers @IIM Bodh Gaya",
+   "https://iimbg.ac.in/cdn-cgi/l/email-protection": "[email protected]",
    "https://iimbg.ac.in/centres/": "Centres",
    "https://iimbg.ac.in/conferences/": "Conferences",
    "https://iimbg.ac.in/copyright-policy/": "Copyright Policy",
@@ -2757,7 +2758,8 @@
    "894031ed8d",
    "84ec3e71d2",
    "9745dde9bb",
-   "ef54f1b96c"
+   "ef54f1b96c",
+   "7a202dcdf1"
   ],
   "text": [
    "Integrated Programme in Management (IPM) | Indian Institute of Management Bodh Gaya",
@@ -2853,9 +2855,7 @@
    "Call",
    ": 98355-55408",
    "Email:",
-   "chairpersonipm@iimbg.ac.in",
-   "ipmadmission@iimbg.ac.in",
-   "ipm@iimbg.ac.in",
+   "[email protected]",
    "Indian Institute of Management Bodh Gaya is committed to creating socially responsible managers and emotionally mature, mindful leaders who can make meaningful contributions to society.",
    "Address:",
    "Uruvela, Prabandh Vihar",
