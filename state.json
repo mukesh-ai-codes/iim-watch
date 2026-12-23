@@ -16260,7 +16260,7 @@
  "https://www.alliance.edu.in/": {
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "485f7b9ec114b1f498d81e4f7ebbe329ff20c382a64ecf1f9cbfc196371f38b7",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
