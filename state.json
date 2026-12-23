@@ -9484,9 +9484,9 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "9288915edc5e2ff3aec40a28f7006c14b673b12b7e3d068a4ee5635906a32289",
+  "hash": "2a6d5938f4c8f20b2ea96fb878f07204781b8d3ea9d562497b05c294d77909bf",
   "links": {
-   "https://aim-ama2027.iimranchi.ac.in/": "AIM–AMA Conference 2027",
+   "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://app.iimranchi.ac.in/admission/dp/register": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9672,9 +9672,9 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "9288915edc5e2ff3aec40a28f7006c14b673b12b7e3d068a4ee5635906a32289",
+  "hash": "2a6d5938f4c8f20b2ea96fb878f07204781b8d3ea9d562497b05c294d77909bf",
   "links": {
-   "https://aim-ama2027.iimranchi.ac.in/": "AIM–AMA Conference 2027",
+   "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://app.iimranchi.ac.in/admission/dp/register": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -10140,7 +10140,9 @@
    "f514558b8e",
    "56707e8862",
    "f4719c09bb",
-   "63fbc193ca"
+   "63fbc193ca",
+   "e570900c1b",
+   "41487ff084"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10266,13 +10268,14 @@
    "4 January 2027",
    "International Conference on Indian Business-2027",
    "22 January 2027",
+   "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
+   "15 July 2027",
    "Nested in the City of Waterfalls,",
    "our campus inspires transformative",
    "experiences within students",
    "Conferences",
    "Dynamic platforms of knowledge exchange, fostering innovation and insights across diverse management domains",
    "International Conference Indian Business-2027",
-   "AIM–AMA Conference 2027",
    "Placements",
    "Where potential meets opportunity. Crafting destinies and propelling careers towards an extraordinary future",
    "Achievements",
@@ -15997,7 +16000,7 @@
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "50c5d5105d15efe5eec0b4425697ffb4f3d61a6e81fb70051f57a5fefd8dbe46",
+  "hash": "875fe4e1ee436c921d503908fd21c06b73bc20d77ca81a869cf6c461e0ff770a",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -16097,7 +16100,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/faq/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -19545,7 +19548,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "222fec539842744b7a03e240eb5d3e9543293c1b28c4664fa4c8fc8a91e2f51b",
+  "hash": "17be61ce6afd9b8a7f969f172b166125bcfe9e553c12613cbbc1b6dfd06ad207",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Ahmedabad",
