@@ -15940,7 +15940,7 @@
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
+  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15973,6 +15973,7 @@
    "68771a79eb"
   ],
   "text": [
+   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -16113,7 +16114,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "0a9e804c42a610639d581b3c0a7183a0f1a3c034bbd2a88a90dbb07d7930c838",
+  "hash": "8de08ec6b132c6d980b081ad2c8dd2b257344a6d4d51ae9c22f4c9756b0372a2",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/cfi_27.html": "Call For Interview",
@@ -16253,7 +16254,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16610,7 +16611,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "eb13e9504910ff1e23a0ef111d87beb408a6a1fbd4154d67904eb6f70650b006",
+  "hash": "ece557e235a6e7ff9fd51303e13af2f80dff2796923d2706625f5b75831d6464",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16839,6 +16840,7 @@
    "https://www.iimb.ac.in/node/7716": "14 th Dec Research & Publications Office to host seminar on ‘The Fault in Our Stars: Star Ratings Boost Product Appeal but Reduce Perceived Quality Gaps’ on 14 December Read More",
    "https://www.iimb.ac.in/node/7780": "Prof. Deepak Chandrashekar to be Associate Editor of International Journal of Global Business and Competitiveness (JGBC)",
    "https://www.iimb.ac.in/node/780": "26 th Nov Centre for Capital Markets & Risk Management to conduct Bloomberg certificate programme on 26 & 27 November Read More",
+   "https://www.iimb.ac.in/node/8003": "Good regulation enables growth, says SEBI Chairman Tuhin Kanta Pandey in his valedictory address at IIMB",
    "https://www.iimb.ac.in/node/833": "11 th Jan IIM Bangalore to host 18th IMR Doctoral Conference on 11-12 January 2027 Read More",
    "https://www.iimb.ac.in/node/9855": "Photo Gallery",
    "https://www.iimb.ac.in/node/9860": "IIMB doctoral scholar Indu Poornima awarded Fulbright-Nehru Doctoral Fellowship 2026-27",
