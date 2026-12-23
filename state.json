@@ -9483,7 +9483,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "0a4bbd555fb21420047219e9b2738573285af7db4c5dcddc860e447e4c1c68d7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9670,7 +9670,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "0a4bbd555fb21420047219e9b2738573285af7db4c5dcddc860e447e4c1c68d7",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -13225,7 +13225,7 @@
  "https://krea.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "07f81a6d162624f0027e04eb4bfe7d3c4bf4fcb62e3b48e053a80ebdf02801ef",
+  "hash": "28b82d9f198abb231c57f5df4e632c795358fdbd3813958c50a0c293858fa0b2",
   "links": {
    "https://ifmrgsbadmissions.krea.edu.in/ifmr-bba-programme-applynow": "BBA | BBA (Hons) | Integrated MBA",
    "https://ifmrgsbadmissions.krea.edu.in/ifmr-mba-programme-applynow": "MBA",
@@ -13242,9 +13242,15 @@
    "https://krea.edu.in/about/philosophy-pedagogy/": "Philosophy and Pedagogy",
    "https://krea.edu.in/applications/": "Apply Now",
    "https://krea.edu.in/blogs/": "View more",
+   "https://krea.edu.in/blogs/eeg-analysis-bootcamp-from-raw-data-to-brain-responses/": "SIAS Blogs EEG Analysis Bootcamp: From Raw Data to Brain Responses By Sanjana Raman Campus Communications Associate",
+   "https://krea.edu.in/blogs/ifmr-gsb-welcomes-the-lt-c-emba-cohort-of-2021-24-2/": "IFMR GSB welcomes the L&T C EMBA cohort of 2021-24 IFMR GSB at Krea University welcomed the new cohort of L&T Executives to the EMBA program 2021-24. Packed with engaging sessions and presentations wi",
+   "https://krea.edu.in/blogs/where-cognition-begins-aarthi-venkateshs-journey-from-krea-to-ubc/": "SIAS Blogs Where Cognition Begins: Aarthi Venkatesh’s Journey from Krea to UBC By Sanjana Raman Campus Communications Associate",
    "https://krea.edu.in/contact-us/": "Contact Us",
    "https://krea.edu.in/eligibility/eligibility-msc-finance/": "MSc Finance",
    "https://krea.edu.in/eligibility/eligibility-pg-diploma-in-digital-media-and-contemporary-journalism/": "PG Diploma in Digital Media and Contemporary Journalism",
+   "https://krea.edu.in/event/careers-unscripted-information-session/": "IFMR GSB , SIAS Careers Unscripted : Information Session with Catalyst – AIC and LEAD at Krea University Venue Online 2:30 pm -4:00 pm, 2 December, 2026",
+   "https://krea.edu.in/event/krea-virtual-open-house/": "SIAS Krea Virtual Open House Venue Online 6:00 pm -7:00 pm, 28 November, 2026",
+   "https://krea.edu.in/event/more-than-the-game-sport-identity-and-resilience/": "IFMR GSB , SIAS More Than the Game : Sport, Identity and Resilience Venue SH 1 12:00 pm -1:15 pm, 8 December, 2026",
    "https://krea.edu.in/events/": "View more",
    "https://krea.edu.in/home": "Economics and Finance",
    "https://krea.edu.in/ifmr-gsb/admissions/imba/eligibility/": "BBA | BBA (Hons) | Integrated MBA",
@@ -13255,6 +13261,9 @@
    "https://krea.edu.in/ifmr-gsb/undergraduate-programmes/imba/": "BBA | BBA (Hons) | Integrated MBA",
    "https://krea.edu.in/infrastructure-facilities/": "OUR INFRASTRUCTURE",
    "https://krea.edu.in/krea-news/": "View more",
+   "https://krea.edu.in/krea-news/finance-for-operations-mdp-conducted-for-tafe-and-tmtl-managers-across-two-batches/": "Finance for Operations: MDP conducted for TAFE and TMTL Managers across two batches",
+   "https://krea.edu.in/krea-news/krea-university-ranks-second-among-39-selected-indian-academic-institutions-in-research-citation-impact-openalex-data-2020-2026/": "Krea University Ranks Second Among 39 Selected Indian Academic Institutions in Research Citation Impact: OpenAlex Data, 2020–2026",
+   "https://krea.edu.in/krea-news/krea-university-signs-an-mou-with-lucy-cavendish-college-university-of-cambridge/": "Krea University signs an MoU with Lucy Cavendish College, University of Cambridge",
    "https://krea.edu.in/krea-search/": "",
    "https://krea.edu.in/legal-and-compliance/": "Legal and Compliance",
    "https://krea.edu.in/life-at-krea/campus-life/": "Campus Life",
@@ -16250,7 +16259,7 @@
  "https://www.alliance.edu.in/": {
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": true,
-  "fails": 6,
+  "fails": 7,
   "hash": "03a25af5839bb212b27a74d63d751b4c1b18cd73354c9965f72869abcf4e7e41",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
@@ -18882,7 +18891,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
