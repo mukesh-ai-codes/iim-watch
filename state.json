@@ -15983,7 +15983,7 @@
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "875fe4e1ee436c921d503908fd21c06b73bc20d77ca81a869cf6c461e0ff770a",
+  "hash": "50c5d5105d15efe5eec0b4425697ffb4f3d61a6e81fb70051f57a5fefd8dbe46",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -16083,7 +16083,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/faq/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16250,7 +16250,7 @@
  "https://www.alliance.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "03a25af5839bb212b27a74d63d751b4c1b18cd73354c9965f72869abcf4e7e41",
+  "hash": "87e59558e497a8d85746d30d40fb8d547d4fbfa097d389055e44a6273445dd31",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16397,7 +16397,9 @@
    "https://www.alliance.edu.in/iqac/": "IQAC",
    "https://www.alliance.edu.in/login/": "Sign in or Register",
    "https://www.alliance.edu.in/mandatory-disclosure/": "Mandatory Disclosures",
-   "https://www.alliance.edu.in/news/adris-2026-advancing-interdisciplinary-research-and-innovation": "NEWS | 1 min read ADRIS 2026: Advancing Interdisciplinary Research and Innovation 12 Dec 2026 3k Views",
+   "https://www.alliance.edu.in/news/adris-2026-advancing-interdisciplinary-research-and-innovation": "NEWS | 1 min read ADRIS 2026: Advancing Interdisciplinary Research and Innovation",
+   "https://www.alliance.edu.in/news/alliance-spandana-2026-supporting-education-and-empowering-young-learners": "NEWS | 1 min read Alliance Spandana 2026: Supporting Education and Empowering Young Learners 19 Dec 2026 3k Views",
+   "https://www.alliance.edu.in/news/alliance-university-celebrated-bharatiya-bhasha-utsav-2026": "NEWS | 1 min read Alliance University Celebrated Bharatiya Bhasha Utsav 2026",
    "https://www.alliance.edu.in/news/alliance-university-celebrates-71st-kannada-rajyotsava-with-cultural-and-literary-activities": "NEWS | 1 min read Alliance University Celebrates 71st Kannada Rajyotsava with Cultural and Literary Activities",
    "https://www.alliance.edu.in/news/alliance-university-celebrates-national-library-week-2026-with-workshop-on-artificial-intelligence-for-librarians": "NEWS | 1 min read Alliance University Celebrates National Library Week 2026 with Workshop on Artificial Intelligence for Librarians 20 Nov 2026 3k Views",
    "https://www.alliance.edu.in/news/alliance-university-hosted-india-new-zealand-roundtable-to-strengthen-global-investment-and-innovation-partnerships": "NEWS | 1 min read Alliance University Hosted India–New Zealand Roundtable to Strengthen Global Investment and Innovation Partnerships",
