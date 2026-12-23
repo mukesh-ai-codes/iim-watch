@@ -14995,7 +14995,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "7b6775111974b35a51e46da2e4941997cdfc1e26e50d13856913105aaaf34ae3",
+  "hash": "6e60ca2d98f57335359cf39b67f2f82d4c6adeaacf8cd8818e9c2daf13c9aa49",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15893,6 +15893,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261221181802.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261222164757.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261223205824.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -18923,7 +18924,7 @@
  "https://www.jagsom.edu.in/": {
   "down_alert_at": "2026-12-23T07:31:27.209961+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
@@ -19573,7 +19574,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "17be61ce6afd9b8a7f969f172b166125bcfe9e553c12613cbbc1b6dfd06ad207",
+  "hash": "65cd7a92adfd6ed97b904a866b3932b80ef13dfe1199fc45437ccadc109f7d20",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Ahmedabad",
