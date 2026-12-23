@@ -1465,7 +1465,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -9483,7 +9483,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "14c5070026d03914191dbaedbacd495f7da0c897e05cedb0aff9c4a4c8639093",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -9677,7 +9677,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "14c5070026d03914191dbaedbacd495f7da0c897e05cedb0aff9c4a4c8639093",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -15962,7 +15962,7 @@
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
+  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15995,7 +15995,6 @@
    "68771a79eb"
   ],
   "text": [
-   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -16136,7 +16135,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "8de08ec6b132c6d980b081ad2c8dd2b257344a6d4d51ae9c22f4c9756b0372a2",
+  "hash": "0a9e804c42a610639d581b3c0a7183a0f1a3c034bbd2a88a90dbb07d7930c838",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/cfi_27.html": "Call For Interview",
@@ -16276,7 +16275,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16290,7 +16289,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "dd319f1f1257e7ccb54bf5c48e5c9bff8a979f02b7acd328471d39b7f5814ce9",
+  "hash": "a2228c5fab03743ffa1b9213aeff35a20ca4b8d3dadae90b10d0827ff865305e",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18996,7 +18995,7 @@
  "https://www.nalsar.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "28b2a32a7ab52af776eb3c505875667b0bafc2403bfac363231b1880b8954d70",
+  "hash": "d1c5ebc285d0169bf850946a89a739eef84b099254f1d1cf0bdf76996cd20733",
   "links": {
    "https://nalsar.ac.in/": "",
    "https://nalsar.ac.in/about/annual-reports-and-financial-statements/": "Annual Reports and Financial Statements",
@@ -19025,6 +19024,7 @@
    "https://nalsar.ac.in/naac/naac-cycle-2/": "NAAC",
    "https://nalsar.ac.in/news-and-events/": "News and Events",
    "https://nalsar.ac.in/news-and-events/job-openings/": "Job Openings",
+   "https://nalsar.ac.in/news-and-events/job-openings/advertisement-for-the-post-of-implementation-coordinator-for-the-alpn-project/": "Animal Law Centre",
    "https://nalsar.ac.in/news-and-events/job-openings/advertisement-for-the-post-of-research-assistant-law-and-economic-regulation/": "Research Assistant – Law and Economic Regulation",
    "https://nalsar.ac.in/news-and-events/job-openings/advertisement-for-the-post-of-research-associate-for-the-project-a-scoping-report-on-broiler-chicken-welfare-in-india/": "Animal Law Centre",
    "https://nalsar.ac.in/news-and-events/job-openings/call-for-applications-legal-fellows-for-pune/": "Legal Fellow for Fair Trial Programme",
