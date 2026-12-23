@@ -283,7 +283,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-22T19:31:36.830887+00:00",
   "down_open": true,
-  "fails": 22,
+  "fails": 23,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -2533,7 +2533,7 @@
  "https://iimbg.ac.in/programs/ipm": {
   "down_alert_at": "2026-12-19T11:31:15.733978+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "b54a016c78746249a1cf7e4b8ff2124c8c02acf334ba14d7899a384b5f3ec37a",
   "links": {
    "https://blog.iimbg.ac.in/": "IIMBG Blogs",
@@ -15983,7 +15983,7 @@
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "875fe4e1ee436c921d503908fd21c06b73bc20d77ca81a869cf6c461e0ff770a",
+  "hash": "50c5d5105d15efe5eec0b4425697ffb4f3d61a6e81fb70051f57a5fefd8dbe46",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -16083,7 +16083,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/faq/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -18879,18 +18879,18 @@
  "https://www.jagsom.edu.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
+  "hash": "cf7066cabfa80a118768acc9d664c90e222af4611ad360dc0b77e0f839e61303",
   "links": {
-   "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
+   "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply",
    "https://admissions.jagsom.edu.in/post-graduate-management-programs": "PGDM/MBA",
-   "https://admissions.jagsom.edu.in/post-graduate-management-programs/": "PGDM/MBA Admissions",
+   "https://admissions.jagsom.edu.in/post-graduate-management-programs/": "PGDM/MBA",
    "https://brandschool.jagsom.edu.in/": "Brand School Admissions",
    "https://jagsom.edu.in": "jagsom.edu.in",
    "https://jagsom.edu.in/": "",
    "https://jagsom.edu.in//about/": "T-Shaped Professionals",
    "https://jagsom.edu.in/about": "JAGSoM @ Glance",
-   "https://jagsom.edu.in/about/": "T-Shaped Professionals",
-   "https://jagsom.edu.in/about/message-from-the-chairman/": "Message from the Chairman",
+   "https://jagsom.edu.in/about/": "Vision & Mission",
+   "https://jagsom.edu.in/about/message-from-the-chairman/": "Our Leadership",
    "https://jagsom.edu.in/academics/bangalore-campus/pgdm-executive/": "PGDM Executive",
    "https://jagsom.edu.in/academics/bangalore-campus/pgdm-for-smes/": "PGDM for SMEs",
    "https://jagsom.edu.in/academics/bangalore-campus/pgdm-general/": "PGDM in Bangalore",
@@ -18916,7 +18916,7 @@
    "https://jagsom.edu.in/events/kanyathon-2026-first-chapter-in-jammu/": "Click here",
    "https://jagsom.edu.in/events/kanyathon-2026/": "Click here",
    "https://jagsom.edu.in/executive-phd/": "Executive PHD",
-   "https://jagsom.edu.in/happenings-at-jagsom/": "View All Events",
+   "https://jagsom.edu.in/happenings-at-jagsom/": "News & Events",
    "https://jagsom.edu.in/helpline/": "Helpline",
    "https://jagsom.edu.in/industry-connect/partner-with-jagsom/capstone-project-request-for-problem/": "Capstone Project (Request for Problem)",
    "https://jagsom.edu.in/industry-connect/partner-with-jagsom/career-placement-services/": "Placement Services",
