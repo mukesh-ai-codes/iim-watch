@@ -850,7 +850,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d0e882626923a0d71f429b5e91362b028bc0b731f525ebd6911af768671df1ca",
+  "hash": "048337243bdf767f995ef7c83148ad7af5ba787eba1dcfe8dc82af318abf91f1",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -1035,6 +1035,7 @@
    "https://christuniversity.in/news/UmVnaXN0ZXIgZm9yIENIUklTVCBVbml2ZXJzaXR5IE1pY3JvLUNyZWRlbnRpYWwgQ291cnNlcyBvbiBvciBiZWZvcmUgMzAgTm92IDIwMjY=": "Read Full Story",
    "https://christuniversity.in/news/UmVnaXN0cmF0aW9ucyBPcGVuIGZvciBDT0dOSVRPIC0gVGhlIEZsYWdzaGlwIEJ1c2luZXNzIEZlc3Q=": "Read Full Story",
    "https://christuniversity.in/news/UmVxdWlyZW1lbnQgZm9yIE5hbm9maWJlciBlbGVjdHJvc3Bpbm5pbmc=": "Read Full Story",
+   "https://christuniversity.in/news/V29ybGQgVW5pdmVyc2l0eSBSYW5raW5ncyBmb3IgSW5ub3ZhdGlvbiAoV1VSSSkgMjAyNg==": "Read Full Story",
    "https://christuniversity.in/news/V2VsY29tZSB0byBQcm9mLiBDYXJvbCBELiBSeWZmLCBVbml2ZXJzaXR5IG9mIFdpc2NvbnNpbi1NYWRpc29u": "Read Full Story",
    "https://christuniversity.in/news/VW5pdmVyc2l0eSBBdWRpdGlvbnMgZm9yIE5yaXR0YSAtIDIwMjc=": "Read Full Story",
    "https://christuniversity.in/newsletters": "Newsletters",
@@ -14996,7 +14997,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "6e60ca2d98f57335359cf39b67f2f82d4c6adeaacf8cd8818e9c2daf13c9aa49",
+  "hash": "827453f36f179d8b4b57be7a9c26df8859ba0450dab662cf158f23b5a3695a35",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15964,7 +15965,7 @@
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
+  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15997,6 +15998,7 @@
    "68771a79eb"
   ],
   "text": [
+   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -16137,7 +16139,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "0a9e804c42a610639d581b3c0a7183a0f1a3c034bbd2a88a90dbb07d7930c838",
+  "hash": "8de08ec6b132c6d980b081ad2c8dd2b257344a6d4d51ae9c22f4c9756b0372a2",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/cfi_27.html": "Call For Interview",
@@ -16277,7 +16279,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
