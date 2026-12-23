@@ -15962,7 +15962,7 @@
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
+  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15995,6 +15995,7 @@
    "68771a79eb"
   ],
   "text": [
+   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -16135,7 +16136,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "0a9e804c42a610639d581b3c0a7183a0f1a3c034bbd2a88a90dbb07d7930c838",
+  "hash": "8de08ec6b132c6d980b081ad2c8dd2b257344a6d4d51ae9c22f4c9756b0372a2",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/cfi_27.html": "Call For Interview",
@@ -16275,7 +16276,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16289,7 +16290,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "a2228c5fab03743ffa1b9213aeff35a20ca4b8d3dadae90b10d0827ff865305e",
+  "hash": "9a90049446d15b5244a01799d18d9b399055a6faf07d6c6c9557f8b196c068bc",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16919,7 +16920,7 @@
  "https://www.iimj.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "06d6635b461781f5debb4d9a93d81e94708861de2a11167cb128c6803d8e7d38",
+  "hash": "df1e136b899094b3102c1bc3b7430400cb0eda74742ddeae279daefc92474755",
   "links": {
    "https://edegrees.iimj.ac.in/executive-mba/": "Executive MBA 2026 Application form (Winter Cycle)",
    "https://edegrees.iimj.ac.in/executive-mba/?utm_content=iimj-embapartner_referralprograms_list": "View More",
