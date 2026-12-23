@@ -8772,7 +8772,7 @@
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "0400f0c6c087a860ff816506b2533cf4bfe9209757bf4052b725c596bef6c628",
+  "hash": "b28f9d2a26b11d59f0dbe733a1767c117314572e2349a8590dd40062c2d19025",
   "links": {
    "https://cehub.iimmumbai.ac.in/": "Circular Economy Hub",
    "https://dic.iimmumbai.ac.in/": "AI & Agentic AI for Business Leaders new-notification",
@@ -9240,9 +9240,8 @@
    "new-notification",
    "Careers",
    "CSR and Collaboration",
-   "Global Online Course on GenAI for Business Decision Making",
-   "Toggle navigation",
    "Two Year Weekend ePGPM (MBA-ePGPM)",
+   "Toggle navigation",
    "|| Admission for BS Programme in Digital Science and Business Management (Batch 2026-2030) has been closed. ||",
    "Calling Startup Proposal at IIM Mumbai Incubation Center (AIC-NIFIE)",
    "|| Institute Ranked 6",
@@ -9312,6 +9311,7 @@
    "Fee Structure",
    "VLFM Brochure",
    "GLOBAL CERTIFICATION",
+   "Global Online Course on GenAI for Business Decision Making",
    "Global Online Certification Course on AI, Analytics, and Disruptive Technologies for Business Intelligence",
    "Generative AI for Data-Driven Business Decision-Making",
    "Smart SC Digitization 2025",
@@ -9484,8 +9484,9 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "783a305c1bad1bcae2beaf85ae3a615e26431a2afa3d0c818a5f1df487cdff88",
+  "hash": "9288915edc5e2ff3aec40a28f7006c14b673b12b7e3d068a4ee5635906a32289",
   "links": {
+   "https://aim-ama2027.iimranchi.ac.in/": "AIM–AMA Conference 2027",
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://app.iimranchi.ac.in/admission/dp/register": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9662,7 +9663,7 @@
    "https://iimranchi.ac.in/website-policies-disclosures/": "Website Policies & Disclosure",
    "https://iimranchi.ac.in/ycp": "ycp",
    "https://iimranchi.ac.in/ycp/": "Young Changemakers Programme",
-   "https://smf2026.iimranchi.ac.in/": "SMF Conference 2026"
+   "https://smf2026.iimranchi.ac.in/": ""
   },
   "name": "IIM Ranchi (home)",
   "via": "direct"
@@ -9671,8 +9672,9 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "783a305c1bad1bcae2beaf85ae3a615e26431a2afa3d0c818a5f1df487cdff88",
+  "hash": "9288915edc5e2ff3aec40a28f7006c14b673b12b7e3d068a4ee5635906a32289",
   "links": {
+   "https://aim-ama2027.iimranchi.ac.in/": "AIM–AMA Conference 2027",
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://app.iimranchi.ac.in/admission/dp/register": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "https://iimranchi.ac.in/": "© 2026 Indian Institute of Management Ranchi",
@@ -9849,7 +9851,7 @@
    "https://iimranchi.ac.in/website-policies-disclosures/": "Website Policies & Disclosure",
    "https://iimranchi.ac.in/ycp": "ycp",
    "https://iimranchi.ac.in/ycp/": "Young Changemakers Programme",
-   "https://smf2026.iimranchi.ac.in/": "SMF Conference 2026"
+   "https://smf2026.iimranchi.ac.in/": ""
   },
   "name": "IIM Ranchi IPM",
   "seen": [
@@ -10137,7 +10139,8 @@
    "9f921c34ab",
    "f514558b8e",
    "56707e8862",
-   "f4719c09bb"
+   "f4719c09bb",
+   "63fbc193ca"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10268,8 +10271,8 @@
    "experiences within students",
    "Conferences",
    "Dynamic platforms of knowledge exchange, fostering innovation and insights across diverse management domains",
-   "SMF Conference 2026",
    "International Conference Indian Business-2027",
+   "AIM–AMA Conference 2027",
    "Placements",
    "Where potential meets opportunity. Crafting destinies and propelling careers towards an extraordinary future",
    "Achievements",
