@@ -16249,7 +16249,7 @@
  },
  "https://www.alliance.edu.in/": {
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "03a25af5839bb212b27a74d63d751b4c1b18cd73354c9965f72869abcf4e7e41",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
