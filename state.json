@@ -9483,8 +9483,8 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
-  "hash": "0a4bbd555fb21420047219e9b2738573285af7db4c5dcddc860e447e4c1c68d7",
+  "fails": 0,
+  "hash": "783a305c1bad1bcae2beaf85ae3a615e26431a2afa3d0c818a5f1df487cdff88",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://app.iimranchi.ac.in/admission/dp/register": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
@@ -9533,7 +9533,7 @@
    "https://iimranchi.ac.in/ephd": "Executive Ph.D",
    "https://iimranchi.ac.in/ephd-old/": "Executive Ph.D.",
    "https://iimranchi.ac.in/ephd-scholars/": "Our Executive Ph.D. Scholars",
-   "https://iimranchi.ac.in/ephd/": "Executive Ph.d",
+   "https://iimranchi.ac.in/ephd/": "Executive PhD Programme",
    "https://iimranchi.ac.in/equal-opportunity-cell/": "EOC",
    "https://iimranchi.ac.in/event/15th-convocation/": "",
    "https://iimranchi.ac.in/event/18th-foundation-day/": "FD 2026",
@@ -9670,8 +9670,8 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
-  "hash": "0a4bbd555fb21420047219e9b2738573285af7db4c5dcddc860e447e4c1c68d7",
+  "fails": 0,
+  "hash": "783a305c1bad1bcae2beaf85ae3a615e26431a2afa3d0c818a5f1df487cdff88",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
    "https://app.iimranchi.ac.in/admission/dp/register": "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
@@ -9720,7 +9720,7 @@
    "https://iimranchi.ac.in/ephd": "Executive Ph.D",
    "https://iimranchi.ac.in/ephd-old/": "Executive Ph.D.",
    "https://iimranchi.ac.in/ephd-scholars/": "Our Executive Ph.D. Scholars",
-   "https://iimranchi.ac.in/ephd/": "Executive Ph.d",
+   "https://iimranchi.ac.in/ephd/": "Executive PhD Programme",
    "https://iimranchi.ac.in/equal-opportunity-cell/": "EOC",
    "https://iimranchi.ac.in/event/15th-convocation/": "",
    "https://iimranchi.ac.in/event/18th-foundation-day/": "FD 2026",
@@ -10136,7 +10136,8 @@
    "5a33cb7ddd",
    "9f921c34ab",
    "f514558b8e",
-   "56707e8862"
+   "56707e8862",
+   "f4719c09bb"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10163,7 +10164,7 @@
    "Doctoral",
    "Ph.d",
    "Our Scholars",
-   "Executive Ph.d",
+   "Executive PhD Programme",
    "Our Executive Ph.D. Scholars",
    "Post Graduate",
    "MBA",
@@ -15932,7 +15933,7 @@
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
+  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15965,7 +15966,6 @@
    "68771a79eb"
   ],
   "text": [
-   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -16106,7 +16106,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "8de08ec6b132c6d980b081ad2c8dd2b257344a6d4d51ae9c22f4c9756b0372a2",
+  "hash": "0a9e804c42a610639d581b3c0a7183a0f1a3c034bbd2a88a90dbb07d7930c838",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/cfi_27.html": "Call For Interview",
@@ -16246,7 +16246,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16259,7 +16259,7 @@
  "https://www.alliance.edu.in/": {
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": true,
-  "fails": 7,
+  "fails": 8,
   "hash": "03a25af5839bb212b27a74d63d751b4c1b18cd73354c9965f72869abcf4e7e41",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
@@ -18891,7 +18891,7 @@
  },
  "https://www.jagsom.edu.in/": {
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
