@@ -1465,7 +1465,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -9483,7 +9483,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "783a305c1bad1bcae2beaf85ae3a615e26431a2afa3d0c818a5f1df487cdff88",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9670,7 +9670,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "783a305c1bad1bcae2beaf85ae3a615e26431a2afa3d0c818a5f1df487cdff88",
   "links": {
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -15934,7 +15934,7 @@
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
+  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -15967,7 +15967,6 @@
    "68771a79eb"
   ],
   "text": [
-   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -16108,7 +16107,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "8de08ec6b132c6d980b081ad2c8dd2b257344a6d4d51ae9c22f4c9756b0372a2",
+  "hash": "0a9e804c42a610639d581b3c0a7183a0f1a3c034bbd2a88a90dbb07d7930c838",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/cfi_27.html": "Call For Interview",
@@ -16248,7 +16247,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16262,7 +16261,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "bcbd5c5d503fd24e99aedfb3a209a3dc905b14108b20d2668d575ab9b11943a7",
+  "hash": "485f7b9ec114b1f498d81e4f7ebbe329ff20c382a64ecf1f9cbfc196371f38b7",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18894,7 +18893,7 @@
  "https://www.jagsom.edu.in/": {
   "down_alert_at": "2026-12-23T07:31:27.209961+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
