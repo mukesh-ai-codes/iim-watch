@@ -283,7 +283,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-22T19:31:36.830887+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -16279,7 +16279,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "f53ed8eff753f5d24ff1aa3377a26c356e87bc4b4fdc9e4d061046f3fa76d4a3",
+  "hash": "d0ffbdb8341a122cd63652506702755b43c6aafc06049fa3bd6c0240464602f1",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
