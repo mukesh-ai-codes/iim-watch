@@ -13989,7 +13989,7 @@
  "https://mithibai.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d9478d7928c0263e8a6f015b78222fa1823095b818c3c179deaedf814217bad4",
+  "hash": "17ce3ce7e51fa3947bf2f952657c53bc56a743e41bad4738f23e77e44c1e8dd3",
   "links": {
    "http://www.mithibai.ac.in/naac/Website/Degree%20College_Prospectus_2023-24.pdf": "Prospectus",
    "https://mithibai.ac.in/academic-calendar/": "Academic Calendar",
@@ -14191,6 +14191,7 @@
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/Bachelor-of-management-studies-Semester-I-Academic-Year-2026-2027.pdf": "NOTICE – Regular End Semester Examination Tentative Schedule of Bachelor of Management Studies, Semester- I Academic Year 2026 -2027",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/Career-Guidance-Session-for-FYJC-Students.pdf": "Career Guidance Session for F. Y. J. C. Arts / Science / Commerce Students",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/FYJC-Notice-Dec-26.pdf": "Time Table of FYJC Arts, Commerce & Science Regular students lectures and practicals from 18th December to 21st December, 2026.",
+   "https://www.mithibai.ac.in/wp-content/uploads/2026/12/FYJC-Physical-Education-Examination-Notice-Dec-26.pdf": "Physical Education Examination of FYJC Arts, Commerce & Science Regular students",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/Finall-Brochure-5.pdf": "See More",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/GUIDENCE-LECTURES-FOR-S.Y.J.C.-COMMERCE-STUDENTS.pdf": "GUIDENCE LECTURES FOR S.Y.J.C. COMMERCE STUDENTS",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/MA-.pdf": "Notice for the commencement of regular lectures and practicals for Fourth Year Honours Sem-VIII & PG",
@@ -16107,7 +16108,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "0a9e804c42a610639d581b3c0a7183a0f1a3c034bbd2a88a90dbb07d7930c838",
+  "hash": "8de08ec6b132c6d980b081ad2c8dd2b257344a6d4d51ae9c22f4c9756b0372a2",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/cfi_27.html": "Call For Interview",
@@ -16247,7 +16248,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -19541,7 +19542,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "88c6e2e0e19ec8ca4e5cf2c49ce98407f866b7eb505b580e7b836433344ef8f1",
+  "hash": "69874d131b644b9114d5e7c3715d0cb2cd686eae6c293f0d2eaec1292bfb64a1",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Ahmedabad",
