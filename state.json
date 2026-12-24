@@ -18912,7 +18912,7 @@
  "https://www.jagsom.edu.in/": {
   "down_alert_at": "2026-12-23T07:31:27.209961+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "ce0a423ec88dc10a8de91d776272a596fb515a949f6b215bd21a8876157c870b",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
