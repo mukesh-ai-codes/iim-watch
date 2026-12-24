@@ -283,7 +283,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-22T19:31:36.830887+00:00",
   "down_open": false,
-  "fails": 23,
+  "fails": 24,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -12337,7 +12337,7 @@
  },
  "https://jgu.edu.in/jgbs/admissions/bbahons": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "32ab8c304bf8407232d4bcdf5baf2f60d7a406f2afb778993a32da4a29a0fd6e",
   "links": {
    "http://www.jgu.edu.in": "www.jgu.edu.in",
@@ -12750,7 +12750,7 @@
  },
  "https://jgu.edu.in/jgbs/admissions/integrated-bba-hons-mba": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "ce7305293b156084002a61b0bce54bcf7b5f1528c77bb9a0aa45d03e49560b22",
   "links": {
    "http://www.jgu.edu.in": "www.jgu.edu.in",
