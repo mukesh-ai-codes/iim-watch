@@ -9485,7 +9485,7 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "62c0172c94af50cb03766351120fdce956d4cc5c553a7f0ffda8f73426e1071c",
+  "hash": "a33c0ab74348df4a339ac755e79817aeaca9c66475d6f042ab048ef07171f8ed",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9681,7 +9681,7 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "62c0172c94af50cb03766351120fdce956d4cc5c553a7f0ffda8f73426e1071c",
+  "hash": "a33c0ab74348df4a339ac755e79817aeaca9c66475d6f042ab048ef07171f8ed",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -10157,7 +10157,8 @@
    "5a33cb7ddd",
    "9f921c34ab",
    "f514558b8e",
-   "56707e8862"
+   "56707e8862",
+   "63fbc193ca"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10291,6 +10292,7 @@
    "Conferences",
    "Dynamic platforms of knowledge exchange, fostering innovation and insights across diverse management domains",
    "International Conference Indian Business-2027",
+   "AIM–AMA Conference 2027",
    "Placements",
    "Where potential meets opportunity. Crafting destinies and propelling careers towards an extraordinary future",
    "Achievements",
