@@ -16319,7 +16319,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "05c934d7b705f35d51929167f3f52b2734dcadd75ddafbc608045f4b28d577aa",
+  "hash": "28ac0bb4eae7a62ea3d5b23104932fe637cb200e1212f0032952f6d1ef24f837",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -18953,7 +18953,7 @@
  "https://www.jagsom.edu.in/": {
   "down_alert_at": "2026-12-23T07:31:27.209961+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 3,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
