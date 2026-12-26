@@ -12373,7 +12373,7 @@
  },
  "https://jgu.edu.in/jgbs/admissions/bbahons": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "32ab8c304bf8407232d4bcdf5baf2f60d7a406f2afb778993a32da4a29a0fd6e",
   "links": {
    "http://www.jgu.edu.in": "www.jgu.edu.in",
@@ -12786,7 +12786,7 @@
  },
  "https://jgu.edu.in/jgbs/admissions/integrated-bba-hons-mba": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "ce7305293b156084002a61b0bce54bcf7b5f1528c77bb9a0aa45d03e49560b22",
   "links": {
    "http://www.jgu.edu.in": "www.jgu.edu.in",
@@ -16325,7 +16325,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "48a2aa3d7742064d8f53c4a642a751b1e1820f77aebc720ae2b9f181ae2de499",
+  "hash": "2c62dc2642962105916a7247e36806fa4157b5287ff51573218627aec7d1d21d",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
