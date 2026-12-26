@@ -11125,7 +11125,7 @@
  "https://iimsambalpur.ac.in/": {
   "down_alert_at": "2026-12-26T08:45:59.474634+00:00",
   "down_open": false,
-  "fails": 20,
+  "fails": 21,
   "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
@@ -11247,7 +11247,7 @@
  "https://iimsambalpur.ac.in/?p=17022": {
   "down_alert_at": "2026-12-26T08:45:59.474634+00:00",
   "down_open": false,
-  "fails": 20,
+  "fails": 21,
   "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
@@ -12373,7 +12373,7 @@
  },
  "https://jgu.edu.in/jgbs/admissions/bbahons": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "32ab8c304bf8407232d4bcdf5baf2f60d7a406f2afb778993a32da4a29a0fd6e",
   "links": {
    "http://www.jgu.edu.in": "www.jgu.edu.in",
@@ -12786,7 +12786,7 @@
  },
  "https://jgu.edu.in/jgbs/admissions/integrated-bba-hons-mba": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "ce7305293b156084002a61b0bce54bcf7b5f1528c77bb9a0aa45d03e49560b22",
   "links": {
    "http://www.jgu.edu.in": "www.jgu.edu.in",
