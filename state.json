@@ -11125,7 +11125,7 @@
  "https://iimsambalpur.ac.in/": {
   "down_alert_at": "2026-12-26T08:45:59.474634+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
@@ -11247,7 +11247,7 @@
  "https://iimsambalpur.ac.in/?p=17022": {
   "down_alert_at": "2026-12-26T08:45:59.474634+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
@@ -18963,7 +18963,7 @@
  "https://www.jagsom.edu.in/": {
   "down_alert_at": "2026-12-25T18:01:38.952974+00:00",
   "down_open": false,
-  "fails": 3,
+  "fails": 4,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
