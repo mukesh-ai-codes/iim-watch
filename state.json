@@ -11124,7 +11124,7 @@
  },
  "https://iimsambalpur.ac.in/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
@@ -11245,7 +11245,7 @@
  },
  "https://iimsambalpur.ac.in/?p=17022": {
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
