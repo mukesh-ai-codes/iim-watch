@@ -11125,7 +11125,7 @@
  "https://iimsambalpur.ac.in/": {
   "down_alert_at": "2026-12-26T08:45:59.474634+00:00",
   "down_open": false,
-  "fails": 7,
+  "fails": 8,
   "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
@@ -11247,7 +11247,7 @@
  "https://iimsambalpur.ac.in/?p=17022": {
   "down_alert_at": "2026-12-26T08:45:59.474634+00:00",
   "down_open": false,
-  "fails": 7,
+  "fails": 8,
   "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
@@ -16325,7 +16325,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "07cfe794948dd727a8260b55a9b970af30d6de3a64299917ee317567809e9693",
+  "hash": "624149e48b58d6ef142d210bd81a592582271d2e1ded3fbfa5f53b6863a2029d",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
