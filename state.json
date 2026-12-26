@@ -11125,7 +11125,7 @@
  "https://iimsambalpur.ac.in/": {
   "down_alert_at": "2026-12-26T08:45:59.474634+00:00",
   "down_open": false,
-  "fails": 15,
+  "fails": 16,
   "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
@@ -11247,7 +11247,7 @@
  "https://iimsambalpur.ac.in/?p=17022": {
   "down_alert_at": "2026-12-26T08:45:59.474634+00:00",
   "down_open": false,
-  "fails": 15,
+  "fails": 16,
   "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
@@ -16325,7 +16325,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "3369fc994a227b1056d4c2ceb3c400683d0b32562b371147f99a148e2e018111",
+  "hash": "624149e48b58d6ef142d210bd81a592582271d2e1ded3fbfa5f53b6863a2029d",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -19118,8 +19118,8 @@
  },
  "https://www.nfsu.ac.in/": {
   "down_alert_at": "2026-12-26T12:31:20.103477+00:00",
-  "down_open": true,
-  "fails": 4,
+  "down_open": false,
+  "fails": 0,
   "hash": "96711c08c3d28f1ceb221a81ee87a8ac59afe55661527221362e96d413e6f02d",
   "links": {
    "https://alumni.nfsu.ac.in/": "Alumni Read More",
