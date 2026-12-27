@@ -15024,7 +15024,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "790a13ad3ff2624421118ee34dbf587a60da004f488e4b51ec82ecf39ba66ddd",
+  "hash": "25a9b634c051d6be25b35360e4cc61154d75045582fec4536b7170cae678164b",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -16327,7 +16327,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "3a71c23820ad06a5d17c27e6773df19447b68a7c26ed3c8fef0c91a108cc6853",
+  "hash": "2c62dc2642962105916a7247e36806fa4157b5287ff51573218627aec7d1d21d",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
