@@ -15032,7 +15032,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "40b608205b01033fd1d2cbafdfa080bae56794273daf1d1af6bb3ddbf3a47ec2",
+  "hash": "4053ab7fef8a9f500d2abb7689a41695f4eac59bcdddf0ac8c5643e1332c1b99",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15939,6 +15939,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261227210544.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261227220512.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261228183106.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261228203515.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
