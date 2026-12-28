@@ -1131,7 +1131,7 @@
  },
  "https://dbe.iimb.ac.in/admissions": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "a655e0ceceef50dc42d88b2e8b027c743bbda73acbe65e52437b8e821265d16f",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -1466,7 +1466,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "ccd614bf43456af323890e3fb8f13b9dd2e800ea3c2989d66babe353aef3e9ad",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -9484,7 +9484,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "febffede0c3f67f95edb00e68294a68e99e068ec923bebb0fb92d71e69d84aec",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -9692,7 +9692,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "febffede0c3f67f95edb00e68294a68e99e068ec923bebb0fb92d71e69d84aec",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -16006,7 +16006,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -16066,7 +16066,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "50c5d5105d15efe5eec0b4425697ffb4f3d61a6e81fb70051f57a5fefd8dbe46",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16180,7 +16180,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "8de08ec6b132c6d980b081ad2c8dd2b257344a6d4d51ae9c22f4c9756b0372a2",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -19630,7 +19630,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "eccd4c5464c3c8985b8d1b96739bfc921f230c5818de7977438194579de737fa",
+  "hash": "80133bdc52d9c7c6f6c02d4a3a0a138ad6bc984abb97fe7f7b6d646a369e34d5",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Ahmedabad",
