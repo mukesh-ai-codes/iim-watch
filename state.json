@@ -19915,7 +19915,7 @@
  "https://www.set-test.org/": {
   "down_open": false,
   "fails": 0,
-  "hash": "4e9e17201742df9ba5d7e6f0db35ec85b0130e95939fbf987e137a45d26d5f30",
+  "hash": "189e2538e0535a5eac2182a8a83887ef332996e6505bba114d9331a0d6188192",
   "links": {
    "https://www.set-test.org": "www.set-test.org",
    "https://www.set-test.org/": "Click Here",
@@ -19930,6 +19930,7 @@
    "https://www.set-test.org/differently": "Persons with Disabilities",
    "https://www.set-test.org/differently-abled": "Persons with Disabilities",
    "https://www.set-test.org/disclaimer": "Disclaimer",
+   "https://www.set-test.org/documents/SET-2027 Bulletin.pdf": "SET Bulletin 2027",
    "https://www.set-test.org/documents/terms-and-conditions.pdf": "Terms and Conditions",
    "https://www.set-test.org/documents/ug-prospectus.pdf": "Prospectus 2027-2028",
    "https://www.set-test.org/economics-school": "SSE, Pune Symbiosis School Of Economics [SSE], Pune B.Sc. (Economics) - Honours / Honours with Research B.Sc. (Economics) - Honours/ Honours with Research - Dual Degree in collaboration with Universit",
