@@ -19009,6 +19009,7 @@
    "https://jagsom.edu.in/bespoke-curriculum/": "Bespoke Curriculum",
    "https://jagsom.edu.in/cdn-cgi/l/email-protection": "[email protected]",
    "https://jagsom.edu.in/contact-us/": "Contact",
+   "https://jagsom.edu.in/ddgm": "International Pathway",
    "https://jagsom.edu.in/events/alumni-webinar-on-ai-digital-workforce/": "Click here",
    "https://jagsom.edu.in/events/confluence-episode-1/": "Click here",
    "https://jagsom.edu.in/events/international-conference-on-sustainable-india/": "Click here",
@@ -19913,7 +19914,7 @@
  "https://www.set-test.org/": {
   "down_open": false,
   "fails": 0,
-  "hash": "249bc152b8c767056963ce6db78c5a0e20c3e6552395c479861a48e5ab79f93c",
+  "hash": "4a925e65d2dfce184a5e9b8442012201f20c9461b8c7b053b7b07534439e84f8",
   "links": {
    "https://www.set-test.org": "www.set-test.org",
    "https://www.set-test.org/": "Apply Now",
@@ -19942,7 +19943,7 @@
    "https://www.set-test.org/scms-nagpur": "SCMS, Nagpur Symbiosis Centre For Management Studies [SCMS], Nagpur B.B.A. - Honours / Honours with Research Apply Now",
    "https://www.set-test.org/sicsr": "SICSR, Pune Symbiosis Institute Of Computer Studies And Research [SICSR], Pune B.C.A. - Honours / Honours with Research B.B.A. (Information Technology) - Honours / Honours with Research Apply Now",
    "https://www.set-test.org/sit": "SIT, Pune Symbiosis Institute Of Technology [SIT], Pune Bachelor of Technology (Artificial Intelligence and Machine Learning, Civil Engineering, Computer Science and Engineering, Electronics and Telec",
-   "https://www.set-test.org/sit-hyderabad": "SIT, Hyderabad Symbiosis Institute Of Technology [SIT], Hyderabad Bachelor of Technology (Computer Engineering, Computer Science and Engineering, Computer Science and Technology, Computer Science and ",
+   "https://www.set-test.org/sit-hyderabad": "SIT, Hyderabad Symbiosis Institute Of Technology [SIT], Hyderabad Bachelor of Technology (Computer Science and Engineering) Bachelor of Technology (Computer Science and Technology) Bachelor of Technol",
    "https://www.set-test.org/sit-nagpur": "SIT, Nagpur Symbiosis Institute Of Technology [SIT], Nagpur Bachelor of Technology (Computer Science and Engineering) Apply Now",
    "https://www.set-test.org/sscans": "Symbiosis School of Culinary Arts and Nutritional Sciences [SSCANS], Pune",
    "https://www.set-test.org/ssi-pune": "SSI, Pune Symbiosis Statistical Institute [SSI], Pune B.Sc. (Applied Statistics and Data Science) - Honours / Honours with Research Apply Now",
@@ -20241,7 +20242,10 @@
    "69ebe62183",
    "fbd06ad6fc",
    "79b91af612",
-   "da49a94414"
+   "da49a94414",
+   "c16c26b9c9",
+   "7d56dad058",
+   "86a32a4f22"
   ],
   "text": [
    "SET Exam 2027 - Symbiosis UG Entrance Test (Official Website)",
@@ -20369,6 +20373,9 @@
    "Bachelor of Technology (Computer Science and Engineering)",
    "SIT, Hyderabad",
    "Symbiosis Institute Of Technology [SIT], Hyderabad",
+   "Bachelor of Technology (Computer Science and Technology)",
+   "Bachelor of Technology in Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+   "Bachelor of Technology (Electronics and Communication Engineering)",
    "Bachelor of Technology (Computer Engineering, Computer Science and Engineering, Computer Science and Technology, Computer Science and Engineering – Artificial Intelligence and Machine Learning)",
    "How To Register",
    "Admit Card",
