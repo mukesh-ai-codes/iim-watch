@@ -9484,7 +9484,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "febffede0c3f67f95edb00e68294a68e99e068ec923bebb0fb92d71e69d84aec",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -9692,7 +9692,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 2,
   "hash": "febffede0c3f67f95edb00e68294a68e99e068ec923bebb0fb92d71e69d84aec",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
