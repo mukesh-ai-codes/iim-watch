@@ -9485,7 +9485,7 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "a33c0ab74348df4a339ac755e79817aeaca9c66475d6f042ab048ef07171f8ed",
+  "hash": "72fcb64d02116df04f59bf8ea75c7aaf0004d30da724643fd3dbbec54cffaf48",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9625,6 +9625,7 @@
    "https://iimranchi.ac.in/newsletter/": "Newsletter",
    "https://iimranchi.ac.in/nirf/": "NIRF",
    "https://iimranchi.ac.in/nurturing-future-leadership-program/": "5 Day Residential Nurturing Future Leadership Programme",
+   "https://iimranchi.ac.in/one-year-mba-program-page/": "1-Year MBA",
    "https://iimranchi.ac.in/pay-online/": "Pay Online",
    "https://iimranchi.ac.in/phd": "Ph.D",
    "https://iimranchi.ac.in/phd-scholars/": "Our Scholars",
@@ -9692,7 +9693,7 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "a33c0ab74348df4a339ac755e79817aeaca9c66475d6f042ab048ef07171f8ed",
+  "hash": "72fcb64d02116df04f59bf8ea75c7aaf0004d30da724643fd3dbbec54cffaf48",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9832,6 +9833,7 @@
    "https://iimranchi.ac.in/newsletter/": "Newsletter",
    "https://iimranchi.ac.in/nirf/": "NIRF",
    "https://iimranchi.ac.in/nurturing-future-leadership-program/": "5 Day Residential Nurturing Future Leadership Programme",
+   "https://iimranchi.ac.in/one-year-mba-program-page/": "1-Year MBA",
    "https://iimranchi.ac.in/pay-online/": "Pay Online",
    "https://iimranchi.ac.in/phd": "Ph.D",
    "https://iimranchi.ac.in/phd-scholars/": "Our Scholars",
@@ -10180,7 +10182,8 @@
    "5a33cb7ddd",
    "9f921c34ab",
    "f514558b8e",
-   "56707e8862"
+   "56707e8862",
+   "9705cfce90"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10418,6 +10421,7 @@
    "Publication",
    "Ph.D",
    "Executive Ph.D",
+   "1-Year MBA",
    "Executive Education Programmes (EEPs)",
    "Executive Education Certificate Programmes",
    "In-Company Programmes",
@@ -16173,7 +16177,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "0a9e804c42a610639d581b3c0a7183a0f1a3c034bbd2a88a90dbb07d7930c838",
+  "hash": "8de08ec6b132c6d980b081ad2c8dd2b257344a6d4d51ae9c22f4c9756b0372a2",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/cfi_27.html": "Call For Interview",
@@ -16314,7 +16318,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
