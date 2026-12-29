@@ -3,7 +3,7 @@
   "down_alert_at": "2026-12-21T09:01:53.272581+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "14b520d12a20e511d25575818fb7d14816e56954d83a30b5803db40441266b8f",
+  "hash": "2909d7fd51db654fe923132c33178979f54b57fb822bbd9812aa5fa93e18935e",
   "links": {
    "https://admissions.iimsirmaur.ac.in/": "भारतीय प्रबंधन संस्थान सिरमौर INDIAN INSTITUTE OF MANAGEMENT SIRMAUR",
    "https://admissions.iimsirmaur.ac.in/bms-admissions-policy-2026": "Admission Policy",
@@ -164,7 +164,14 @@
    "5e1465e0a3",
    "0d0ea33bce",
    "f9e66e82af",
-   "2cfaf84100"
+   "2cfaf84100",
+   "c980431462",
+   "dc36375e8e",
+   "9a041a86dd",
+   "b32c91295e",
+   "874fdf2d10",
+   "d4a6b63c41",
+   "95ebdab23f"
   ],
   "text": [
    "Admission | IIM Sirmaur | Himachal Pradesh | India",
@@ -185,10 +192,15 @@
    "Register Now",
    "Latest Updates",
    "Update",
-   ".",
+   "Applications for Admission into PhD Programme will open on 01.01.2027",
+   "Applications for Admission into PhD (Executive) Programme will open on 01.01.2027",
+   "Applications for PGPEX LSM and BMS (VLM) Programme are open",
    "Timelines",
-   "Last date to apply for:",
+   "PhD Applications : 01.01.2027 - 28.02.2027",
+   "PhD (Executive) Applications : 01.01.2027 - 28.02.2027",
+   "BMS (Virtual Learning Mode) - Batch II - 11.01.2027",
    "Merit List Announcement:",
+   "No active merit list is there.",
    "Academic Programmes",
    "Doctoral Programmes",
    "PhD",
@@ -9485,7 +9497,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "febffede0c3f67f95edb00e68294a68e99e068ec923bebb0fb92d71e69d84aec",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -9693,7 +9705,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "febffede0c3f67f95edb00e68294a68e99e068ec923bebb0fb92d71e69d84aec",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -16009,8 +16021,8 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
-  "fails": 1,
-  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
+  "fails": 0,
+  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -16043,7 +16055,6 @@
    "68771a79eb"
   ],
   "text": [
-   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -16069,8 +16080,8 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
-  "fails": 1,
-  "hash": "50c5d5105d15efe5eec0b4425697ffb4f3d61a6e81fb70051f57a5fefd8dbe46",
+  "fails": 0,
+  "hash": "875fe4e1ee436c921d503908fd21c06b73bc20d77ca81a869cf6c461e0ff770a",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -16170,7 +16181,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/faq/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16183,8 +16194,8 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
-  "fails": 1,
-  "hash": "8de08ec6b132c6d980b081ad2c8dd2b257344a6d4d51ae9c22f4c9756b0372a2",
+  "fails": 0,
+  "hash": "0a9e804c42a610639d581b3c0a7183a0f1a3c034bbd2a88a90dbb07d7930c838",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/cfi_27.html": "Call For Interview",
@@ -16325,7 +16336,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions[at]iimb[dot]ac[dot]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16339,7 +16350,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "07cfe794948dd727a8260b55a9b970af30d6de3a64299917ee317567809e9693",
+  "hash": "624149e48b58d6ef142d210bd81a592582271d2e1ded3fbfa5f53b6863a2029d",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
