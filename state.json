@@ -16786,7 +16786,7 @@
    "https://www.iimb.ac.in/iimb-igbc-green-campus-rating-system": "IIM Bangalore sets a new benchmark in green campus excellence",
    "https://www.iimb.ac.in/iimb-joins-cobs": "Council on Business & Society (CoBS)",
    "https://www.iimb.ac.in/iimb-launches-chep-2026": "IIM Bangalore launches Centre for Health Economics and Policy (CHEP) to advance evidence-led decision-making in India's healthcare ecosystem",
-   "https://www.iimb.ac.in/iimb-research": "View all",
+   "https://www.iimb.ac.in/iimb-research": "Research",
    "https://www.iimb.ac.in/iimb-research/about-irb": "IIMB Institutional Review Board (IRB)",
    "https://www.iimb.ac.in/iimb-research/iimb-institutional-review-board": "IIMB Institutional Review Board (IRB)",
    "https://www.iimb.ac.in/iimb-signed-mou-south-western-railway": "IIM Bangalore and South Western Railway partner to strengthen rail freight transportation in India",
@@ -18995,7 +18995,7 @@
  "https://www.jagsom.edu.in/": {
   "down_alert_at": "2026-12-25T18:01:38.952974+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
@@ -19649,7 +19649,7 @@
  "https://www.nmims.edu/": {
   "down_open": false,
   "fails": 0,
-  "hash": "266061cd409d50de2a72196d024deb00fe615ea2d8a927a2f79054a297aee457",
+  "hash": "acf677c79e019ccf4988219949e7b8e22e0d95cc34970cc9f65626352a852a29",
   "links": {
    "https://advertising.nmims.edu/": "Branding & Advertising",
    "https://ahmedabad.nmims.edu/": "Ahmedabad",
