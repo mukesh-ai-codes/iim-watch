@@ -13449,7 +13449,7 @@
  },
  "https://management.nirmauni.ac.in/admission-aid/undergraduate/bba-mba-five-year-integrated/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "72361b7327b5606ef45905693653171a5cd2f69f500842cbb8ff427aa084acdf",
   "links": {
    "http://internationalrelations.nirmauni.ac.in/admissions": "http://internationalrelations.nirmauni.ac.in/admissions",
