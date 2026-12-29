@@ -16019,7 +16019,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
-  "fails": 2,
+  "fails": 0,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -16079,8 +16079,8 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
-  "fails": 2,
-  "hash": "dbd3490d273987ca94dd3ccd3aae424792d71ab5a25271ab44eb478d3c785e70",
+  "fails": 0,
+  "hash": "875fe4e1ee436c921d503908fd21c06b73bc20d77ca81a869cf6c461e0ff770a",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -16181,7 +16181,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions\\[at\\]iimb\\[dot\\]ac\\[dot\\]in](https://ug.iimb.ac.in/faq/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16194,8 +16194,8 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
-  "fails": 2,
-  "hash": "cf73d789fc8c34c4ebfee421f0043fdc27c43a8b0f9cf4b4e0949551b2cd9268",
+  "fails": 0,
+  "hash": "c55be97ad2d1397c46d418fecee333ab4c920124d7693794375ee45293dd33da",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/Schedule_Int_27.html": "Overseas/international Call for Interview",
@@ -16342,7 +16342,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions\\[at\\]iimb\\[dot\\]ac\\[dot\\]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16356,7 +16356,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "02f99ec8b9c72836bbf61fbc7f8b63dbe9df0a8920412cb4101724c7c0c42f2a",
+  "hash": "3a71c23820ad06a5d17c27e6773df19447b68a7c26ed3c8fef0c91a108cc6853",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -16700,7 +16700,7 @@
  "https://www.iimb.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "c5640b570e8d63ef359f19cafe9fd3a1db4d8db03c4e17dba302e2d6af9c2f5a",
+  "hash": "1ba81f0d06cf431dcd71b427f832f4ff3b164d963d98540a453934f91511b7b4",
   "links": {
    "https://blog.iimb.ac.in/": "Blog",
    "https://dbe.iimb.ac.in/": "BBA in Digital Business and Entrepreneurship (BBA DBE)",
@@ -16907,6 +16907,7 @@
    "https://www.iimb.ac.in/node/11002": "3 rd Dec Research & Publications Office to host seminar on ‘Limits to VAT Self-Enforcement: Role of Network Frictions in Compliance’ Read More",
    "https://www.iimb.ac.in/node/11017": "16 th Dec Research & Publications Office to host seminar on ‘Order revealed: Median and kth-rank choice without a given line’ on 16 December Read More",
    "https://www.iimb.ac.in/node/11059": "21 st Dec Research & Publications Office to host seminar on ‘Traditional Sales versus Subscription Rentals in Retail’ on 21 December Read More",
+   "https://www.iimb.ac.in/node/11233": "16 th Jan A night of music, rhythm, tradition and heritage at IIMB: SPIC MACAY – IIM Bangalore Chapter to present Yamini 2027 Read More",
    "https://www.iimb.ac.in/node/11552": "Research & Publications Office at IIMB inaugurates the Winter Research Methodology Workshop 2026",
    "https://www.iimb.ac.in/node/1184": "IIM Bangalore advances India-Indonesia cooperation on AI and economic transformation",
    "https://www.iimb.ac.in/node/12074": "Celebrating Team India’s Ultra Running feat: IIMB hosts panel discussion with 2026 IAU 24H Asia and Oceania champions",
