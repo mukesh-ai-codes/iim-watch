@@ -299,7 +299,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-29T19:31:41.140729+00:00",
   "down_open": false,
-  "fails": 5,
+  "fails": 6,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -16105,7 +16105,7 @@
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "dbd3490d273987ca94dd3ccd3aae424792d71ab5a25271ab44eb478d3c785e70",
+  "hash": "875fe4e1ee436c921d503908fd21c06b73bc20d77ca81a869cf6c461e0ff770a",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -16206,7 +16206,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions\\[at\\]iimb\\[dot\\]ac\\[dot\\]in](https://ug.iimb.ac.in/faq/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16381,7 +16381,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "2c62dc2642962105916a7247e36806fa4157b5287ff51573218627aec7d1d21d",
+  "hash": "48a2aa3d7742064d8f53c4a642a751b1e1820f77aebc720ae2b9f181ae2de499",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
