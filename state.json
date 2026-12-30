@@ -13463,7 +13463,7 @@
  },
  "https://management.nirmauni.ac.in/admission-aid/undergraduate/bba-mba-five-year-integrated/": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "72361b7327b5606ef45905693653171a5cd2f69f500842cbb8ff427aa084acdf",
   "links": {
    "http://internationalrelations.nirmauni.ac.in/admissions": "http://internationalrelations.nirmauni.ac.in/admissions",
@@ -16035,7 +16035,7 @@
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
+  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -16068,7 +16068,6 @@
    "68771a79eb"
   ],
   "text": [
-   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -16210,7 +16209,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "cf73d789fc8c34c4ebfee421f0043fdc27c43a8b0f9cf4b4e0949551b2cd9268",
+  "hash": "c55be97ad2d1397c46d418fecee333ab4c920124d7693794375ee45293dd33da",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/Schedule_Int_27.html": "Overseas/international Call for Interview",
@@ -16357,7 +16356,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions\\[at\\]iimb\\[dot\\]ac\\[dot\\]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -19952,10 +19951,10 @@
  "https://www.set-test.org/": {
   "down_open": false,
   "fails": 0,
-  "hash": "189e2538e0535a5eac2182a8a83887ef332996e6505bba114d9331a0d6188192",
+  "hash": "b56a05a2a3b185d8d49fbbdc43b5af60c5b4da6af98c8f663c1227c3ed6e1f4e",
   "links": {
    "https://www.set-test.org": "www.set-test.org",
-   "https://www.set-test.org/": "Click Here",
+   "https://www.set-test.org/": "Click Here for SET 2027",
    "https://www.set-test.org/?view=login": "Existing User",
    "https://www.set-test.org/admit-card": "Admit Card",
    "https://www.set-test.org/assets/pdf/SET_2027_Bulletin.pdf": "SET Bulletin 2027",
@@ -20439,14 +20438,14 @@
    "8993af2467",
    "17c8439653",
    "79fd2e37f2",
-   "fd15387772"
+   "fd15387772",
+   "b354705eb9"
   ],
   "text": [
    "SET Exam 2027 - Symbiosis UG Entrance Test (Official Website)",
    "Skip to main content",
    "8549034334",
    "info@set-test.org",
-   "Prospectus",
    "SET Bulletin 2027",
    "Apply Now",
    "Existing User",
@@ -20502,6 +20501,7 @@
    "1",
    "register",
    "Click Here",
+   "for SET 2027",
    "to REGISTER",
    "2",
    "FILL",
@@ -20610,9 +20610,7 @@
    "SET Overview",
    "How to register",
    "Connect",
-   "Downloads",
    "Contact us",
-   "2027-2028",
    "APPLY NOW",
    "Caution Notice",
    "×",
