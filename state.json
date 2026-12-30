@@ -16095,7 +16095,7 @@
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "875fe4e1ee436c921d503908fd21c06b73bc20d77ca81a869cf6c461e0ff770a",
+  "hash": "dbd3490d273987ca94dd3ccd3aae424792d71ab5a25271ab44eb478d3c785e70",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -16196,7 +16196,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions\\[at\\]iimb\\[dot\\]ac\\[dot\\]in](https://ug.iimb.ac.in/faq/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16749,7 +16749,7 @@
    "https://www.iimb.ac.in/areas": "Areas",
    "https://www.iimb.ac.in/bengaluru-Jatre-2026": "12 th Dec IIM Bangalore to bring the city’s soul to life with ‘Bengaluru Jatre 2026’ on 11-12 December 2026 Read More",
    "https://www.iimb.ac.in/calendar-2026/": "Holiday Calendar 2026",
-   "https://www.iimb.ac.in/calendar-2027/": "Holiday Calendar 2026",
+   "https://www.iimb.ac.in/calendar-2027/": "Holiday Calendar 2027",
    "https://www.iimb.ac.in/campus_tour": "Campus Tour",
    "https://www.iimb.ac.in/ccgs-conference-corporate-governance-sustainability-2026": "“Will this company still be here, still be trusted, 20 years from now?”: Kris Gopalakrishnan on why governance must look beyond compliance",
    "https://www.iimb.ac.in/ccgs/": "Corporate Governance & Sustainability",
@@ -19380,7 +19380,7 @@
  "https://www.niituniversity.in/": {
   "down_alert_at": "2026-12-11T10:16:01.433984+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "5bbd078245d3fccb7fd81671d23789b6d51d366ef3c993d780d8bd69d9df3e28",
   "links": {
    "https://apply.niituniversity.in/": "Apply Now",
