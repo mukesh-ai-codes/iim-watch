@@ -1148,7 +1148,7 @@
  "https://dbe.iimb.ac.in/admissions": {
   "down_open": false,
   "fails": 0,
-  "hash": "909f27983a8a941e50ab0bb362781df77cfb8400d732d35075fdda43c6912d07",
+  "hash": "c0077968cd10e145252e6889ee9d0625f8292a53330db300f1fe9fedba6527d6",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
    "https://dbe.iimb.ac.in/": "Home",
@@ -1336,7 +1336,6 @@
    "Contact Us",
    "FAQ",
    "Careers",
-   "Applicant Login",
    "Student Login",
    "Life at BBA(DBE)",
    "Learning Pods",
@@ -8792,7 +8791,7 @@
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "b28f9d2a26b11d59f0dbe733a1767c117314572e2349a8590dd40062c2d19025",
+  "hash": "2a924288998dc6d1a03e741410d98c37f47c3849b8f94e5d96dad67ab20d43d8",
   "links": {
    "https://cehub.iimmumbai.ac.in/": "Circular Economy Hub",
    "https://dic.iimmumbai.ac.in/": "AI & Agentic AI for Business Leaders new-notification",
@@ -8812,7 +8811,8 @@
    "https://iimmumbai.ac.in/act-rules-regulations": "Act, Rules Regulations",
    "https://iimmumbai.ac.in/admission-mba-pgpex/storage/pdf/academic_calendar.pdf": "Academic Calendar",
    "https://iimmumbai.ac.in/admission_pgpex/": "One-year PGPEx on Logistics and Operations Excellence through Digitization",
-   "https://iimmumbai.ac.in/admissions": "Admission new-notification",
+   "https://iimmumbai.ac.in/admissions": "Admission",
+   "https://iimmumbai.ac.in/admissions/admission-2027": "Admission 2027-29 new-notification",
    "https://iimmumbai.ac.in/admissions/assets/Admission-brochure-2026-UG.pdf": "Download Brochure",
    "https://iimmumbai.ac.in/ai-powered-supply-chain": "AI Supply Chains",
    "https://iimmumbai.ac.in/aic-nifie/": "Calling Startup Proposal at IIM Mumbai Incubation Center (AIC-NIFIE)",
@@ -9239,7 +9239,8 @@
    "cb3a545715",
    "4f866775e9",
    "3115ed4c88",
-   "4e1ce9ed48"
+   "4e1ce9ed48",
+   "79ce47dfe6"
   ],
   "text": [
    "IIM Mumbai - Programme Overview",
@@ -9257,6 +9258,7 @@
    "Indian Institute of Management Mumbai",
    "Viksit Bharat",
    "Admission",
+   "Admission 2027-29",
    "new-notification",
    "Careers",
    "CSR and Collaboration",
@@ -15059,7 +15061,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "d07495663a57931f7c61384f6b26210daf80b4f85b02508e340b03517117d8f5",
+  "hash": "f6054a824fb71d8b7ab9fd106fa48bde3c987182d74d77e9786cc96cc3c881e8",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15969,6 +15971,10 @@
    "https://nta.ac.in/Download/Notice/Notice_20261228203515.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261230203620.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261230211053.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261230211240.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261230211416.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261230211502.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -16038,7 +16044,7 @@
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
+  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -16071,6 +16077,7 @@
    "68771a79eb"
   ],
   "text": [
+   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -16212,7 +16219,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "c55be97ad2d1397c46d418fecee333ab4c920124d7693794375ee45293dd33da",
+  "hash": "cf73d789fc8c34c4ebfee421f0043fdc27c43a8b0f9cf4b4e0949551b2cd9268",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/Schedule_Int_27.html": "Overseas/international Call for Interview",
@@ -16359,7 +16366,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions\\[at\\]iimb\\[dot\\]ac\\[dot\\]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16373,7 +16380,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "07cfe794948dd727a8260b55a9b970af30d6de3a64299917ee317567809e9693",
+  "hash": "faa34358810b7fe46f459f0fb8853533b6e1e2e015272bb7c0c99bfa4647ecfb",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
