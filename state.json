@@ -9503,7 +9503,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "febffede0c3f67f95edb00e68294a68e99e068ec923bebb0fb92d71e69d84aec",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -9711,7 +9711,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "febffede0c3f67f95edb00e68294a68e99e068ec923bebb0fb92d71e69d84aec",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -15059,7 +15059,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "71704fce9a703cc406a7d93adadf9c178cfdd25357c163246c71957fd21859f6",
+  "hash": "d07495663a57931f7c61384f6b26210daf80b4f85b02508e340b03517117d8f5",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15968,6 +15968,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261228183106.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261228203515.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20261230203620.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
@@ -16036,7 +16037,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -16096,7 +16097,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "875fe4e1ee436c921d503908fd21c06b73bc20d77ca81a869cf6c461e0ff770a",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16211,7 +16212,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "cf73d789fc8c34c4ebfee421f0043fdc27c43a8b0f9cf4b4e0949551b2cd9268",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -16373,7 +16374,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "faa34358810b7fe46f459f0fb8853533b6e1e2e015272bb7c0c99bfa4647ecfb",
+  "hash": "07cfe794948dd727a8260b55a9b970af30d6de3a64299917ee317567809e9693",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
