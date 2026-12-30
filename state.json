@@ -1148,7 +1148,7 @@
  "https://dbe.iimb.ac.in/admissions": {
   "down_open": false,
   "fails": 0,
-  "hash": "a655e0ceceef50dc42d88b2e8b027c743bbda73acbe65e52437b8e821265d16f",
+  "hash": "909f27983a8a941e50ab0bb362781df77cfb8400d732d35075fdda43c6912d07",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
    "https://dbe.iimb.ac.in/": "Home",
@@ -1162,6 +1162,7 @@
    "https://dbe.iimb.ac.in/faqs/": "FAQ",
    "https://dbe.iimb.ac.in/learning-pods/": "Learning Pods",
    "https://dbe.iimb.ac.in/life-at-bba-dbe-iim-bangalore/": "Life at BBA(DBE)",
+   "https://dbe.iimb.ac.in/register-your-interest/": "Register Your Interest",
    "https://dbe.iimb.ac.in/testimonial/": "Testimonials",
    "https://dbe.iimb.ac.in/wp-content/uploads/2025/12/1.svg": "Image 2",
    "https://dbe.iimb.ac.in/wp-content/uploads/2025/12/2.svg": "Image 3",
@@ -1323,7 +1324,8 @@
    "2b37b69f89",
    "90efd94275",
    "b6589fc6ab",
-   "7febce039c"
+   "7febce039c",
+   "7055a820cd"
   ],
   "text": [
    "BBA DBE Admissions | IIM Bangalore",
@@ -1342,6 +1344,7 @@
    "epoch",
    "Testimonials",
    "Bring your journey with us",
+   "Register Your Interest",
    "About Program",
    "Mandatory Requirements",
    "Eligibility Criteria",
