@@ -16389,7 +16389,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "2c62dc2642962105916a7247e36806fa4157b5287ff51573218627aec7d1d21d",
+  "hash": "3369fc994a227b1056d4c2ceb3c400683d0b32562b371147f99a148e2e018111",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
@@ -17760,7 +17760,7 @@
  "https://www.iiml.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "5a9d477dda1d05c3e386b8ae1257195406f4ecccd0f5f763941ec1bd007ec827",
+  "hash": "f8aae9de1ef0ecd0713f3db2b36884cfd7f98c05344b500b4dff7d3af8e7034f",
   "links": {
    "http://www.iiml.ac.in/admission/mdp/mdpCalendar": "Short Duration Programmes",
    "http://www.iiml.ac.in/centres-excellence-introduction": "Centres of Excellence",
@@ -17948,7 +17948,7 @@
    "https://www.iiml.ac.in/themes/awesome_zymphonies_theme/css/style.css": "T",
    "https://www.iiml.ac.in/trending-at-iiml": "View All",
    "https://www.iiml.ac.in/web-information-manager": "\"Web Information Manager\"",
-   "https://www.iiml.ac.in/wmp": "Aug 01 2026 Admission Open PGPWE (MBA for Working Executives) Language: English",
+   "https://www.iiml.ac.in/wmp": "Admission Open PGPWE (MBA for Working Executives)",
    "https://www.iiml.ac.in/working-papers": "Working Papers"
   },
   "name": "IIM Lucknow (home)",
