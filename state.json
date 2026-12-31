@@ -9506,7 +9506,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "febffede0c3f67f95edb00e68294a68e99e068ec923bebb0fb92d71e69d84aec",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -9714,7 +9714,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "febffede0c3f67f95edb00e68294a68e99e068ec923bebb0fb92d71e69d84aec",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -16044,7 +16044,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -16103,7 +16103,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "dbd3490d273987ca94dd3ccd3aae424792d71ab5a25271ab44eb478d3c785e70",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16218,7 +16218,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "cf73d789fc8c34c4ebfee421f0043fdc27c43a8b0f9cf4b4e0949551b2cd9268",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -17542,7 +17542,8 @@
    "2885d95ab2",
    "98d2bca5a7",
    "f15a5d0437",
-   "16c9baf062"
+   "16c9baf062",
+   "a559bf9d81"
   ],
   "text": [
    "Indian Institute of Management Kozhikode - IIMK",
@@ -17724,7 +17725,7 @@
    "Doctoral Programme in Management (DPM)",
    "Registration open for DPM, DPM (TT) & DPM (PT) 2027-28",
    "Executive Post Graduate Programme-Interactive Learning",
-   "Registration open for IIMK BMS AT 2026",
+   "Registration open for IIMK BMS AT 2027",
    "Indian Institute of Management Kozhikode",
    "IIMK Campus P. O, Kozhikode, Kerala, India,",
    "PIN - 673 570",
