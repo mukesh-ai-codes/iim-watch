@@ -866,7 +866,7 @@
  "https://christuniversity.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "048337243bdf767f995ef7c83148ad7af5ba787eba1dcfe8dc82af318abf91f1",
+  "hash": "a90db8b033996c8f33a3db1d101261d08b1c8119c66bcf57e040f66ccd919ae0",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
    "http://decibel.christuniversity.in/": "Campus Radio",
@@ -1052,6 +1052,7 @@
    "https://christuniversity.in/news/UmVnaXN0cmF0aW9ucyBPcGVuIGZvciBDT0dOSVRPIC0gVGhlIEZsYWdzaGlwIEJ1c2luZXNzIEZlc3Q=": "Read Full Story",
    "https://christuniversity.in/news/UmVxdWlyZW1lbnQgZm9yIE5hbm9maWJlciBlbGVjdHJvc3Bpbm5pbmc=": "Read Full Story",
    "https://christuniversity.in/news/V29ybGQgVW5pdmVyc2l0eSBSYW5raW5ncyBmb3IgSW5ub3ZhdGlvbiAoV1VSSSkgMjAyNg==": "Read Full Story",
+   "https://christuniversity.in/news/V2VsY29tZSB0byBQcm9mIE5pY2sgTmlqaHVpcyBhcyBhIFNjaG9sYXItaW4tUmVzaWRlbmNl": "Read Full Story",
    "https://christuniversity.in/news/V2VsY29tZSB0byBQcm9mLiBDYXJvbCBELiBSeWZmLCBVbml2ZXJzaXR5IG9mIFdpc2NvbnNpbi1NYWRpc29u": "Read Full Story",
    "https://christuniversity.in/news/VW5pdmVyc2l0eSBBdWRpdGlvbnMgZm9yIE5yaXR0YSAtIDIwMjc=": "Read Full Story",
    "https://christuniversity.in/newsletters": "Newsletters",
@@ -11157,7 +11158,7 @@
   "down_alert_at": "2026-12-26T08:45:59.474634+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
+  "hash": "3bc14f58216e42b2de8740697d8aedefde13b859d8a7c30100e28be801c35d2a",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -11279,7 +11280,7 @@
   "down_alert_at": "2026-12-26T08:45:59.474634+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "f62fe878a7f477f57ba7af0af1a4343534b91b3f2a409c89964cdce31fad61a7",
+  "hash": "3bc14f58216e42b2de8740697d8aedefde13b859d8a7c30100e28be801c35d2a",
   "links": {
    "https://conference.iimsambalpur.ac.in/indam/": "More Details →",
    "https://ihub.iimsambalpur.ac.in": "IIM Sambalpur Startup Incubation Hub ( I-Hub)",
@@ -16604,7 +16605,7 @@
   "down_alert_at": "2026-12-15T12:31:16.059725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "2a93df602f16743719236d0fe3e3013a3b6fba4f7b9f2ef16ca12ee7ee874c93",
+  "hash": "103556792cb839f9a7d4c5bfb18e44f85901db5caf134bff95460bc60efcdb7e",
   "links": {
    "http://epay.iift.ac.in/myspace/": "Myspace",
    "https://cc.iift.ac.in/library/index.asp": "Library Resources",
@@ -17760,7 +17761,7 @@
  "https://www.iiml.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "f8aae9de1ef0ecd0713f3db2b36884cfd7f98c05344b500b4dff7d3af8e7034f",
+  "hash": "d3d46caf4c55e436288865a86e5189f95a691ed66bc93f17b08b0b1bc2805b33",
   "links": {
    "http://www.iiml.ac.in/admission/mdp/mdpCalendar": "Short Duration Programmes",
    "http://www.iiml.ac.in/centres-excellence-introduction": "Centres of Excellence",
@@ -17896,7 +17897,7 @@
    "https://www.iiml.ac.in/index.php/terms-%26-condition": "Terms & Condition",
    "https://www.iiml.ac.in/index.php/working-papers": "Working Papers",
    "https://www.iiml.ac.in/india-japan-centre.html": "India Japan Centre at IIM Lucknow - Noida Campus",
-   "https://www.iiml.ac.in/ipmx": "Jul 20 2026 Admission Open IPMX (OneYearMBA) Language: English",
+   "https://www.iiml.ac.in/ipmx": "Admission Open IPMX (OneYearMBA)",
    "https://www.iiml.ac.in/job-detail": "Jobs @ IIM Lucknow",
    "https://www.iiml.ac.in/journal-publications": "Journal Publication",
    "https://www.iiml.ac.in/life-at-iim-lucknow": "Life @ IIM Lucknow",
@@ -17911,7 +17912,7 @@
    "https://www.iiml.ac.in/online-fee-payment": "On Line Fee Payment",
    "https://www.iiml.ac.in/other-resources": "Other Resources",
    "https://www.iiml.ac.in/phd": "Doctoral Programme in Management (PhD) Admission-2027",
-   "https://www.iiml.ac.in/phd-part-time": "Oct 16 2026 Admissions Open – EFPM (PhD) for Working Executives Language: English",
+   "https://www.iiml.ac.in/phd-part-time": "Admissions Open – EFPM (PhD) for Working Executives",
    "https://www.iiml.ac.in/placement-highlights": "Placements",
    "https://www.iiml.ac.in/privacy-policy": "Privacy Policy",
    "https://www.iiml.ac.in/programme/doctoral-programmes/phd": "Ph.D",
