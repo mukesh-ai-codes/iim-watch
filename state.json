@@ -3,7 +3,7 @@
   "down_alert_at": "2026-12-21T09:01:53.272581+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "0e4c4c31b4bf89fd63cff4883b810c1e2eb0f12c960e81b6b615c80af67dc9e3",
+  "hash": "7588a08ca9c3b6c1f7584871f8c50d43775ef012b3bcdd66f30d5d34fc1758dc",
   "links": {
    "https://admissions.iimsirmaur.ac.in/": "भारतीय प्रबंधन संस्थान सिरमौर INDIAN INSTITUTE OF MANAGEMENT SIRMAUR",
    "https://admissions.iimsirmaur.ac.in/bms-admissions-policy-2026": "Admission Policy",
@@ -179,7 +179,9 @@
    "c902a1cda0",
    "3947e38212",
    "8fd7bd6aba",
-   "e1620d34b4"
+   "e1620d34b4",
+   "dc2a49c43d",
+   "31e039c94f"
   ],
   "text": [
    "Admission | IIM Sirmaur | Himachal Pradesh | India",
@@ -200,8 +202,8 @@
    "Register Now",
    "Latest Updates",
    "Update",
-   "Applications for Admission into PhD Programme will open on 01.01.2027",
-   "Applications for Admission into PhD (Executive) Programme will open on 01.01.2027",
+   "Applications for Admission into PhD Programme are open w.ef. 01.01.2027",
+   "Applications for Admission into PhD (Executive) Programme are open w.ef. 01.01.2027",
    "Timelines",
    "PhD Applications : 01.01.2027 - 28.02.2027",
    "PhD (Executive) Applications : 01.01.2027 - 28.02.2027",
@@ -9509,7 +9511,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "8bdba95b6a74cad975859ff29b863daba4d4b11f7a5df80f64e1484a2d208bd8",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -9718,7 +9720,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "8bdba95b6a74cad975859ff29b863daba4d4b11f7a5df80f64e1484a2d208bd8",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -16058,7 +16060,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -16118,7 +16120,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "dbd3490d273987ca94dd3ccd3aae424792d71ab5a25271ab44eb478d3c785e70",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16233,7 +16235,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "c55be97ad2d1397c46d418fecee333ab4c920124d7693794375ee45293dd33da",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -19041,7 +19043,7 @@
  "https://www.jagsom.edu.in/": {
   "down_alert_at": "2026-12-25T18:01:38.952974+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
