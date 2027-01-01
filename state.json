@@ -9515,7 +9515,7 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "8bdba95b6a74cad975859ff29b863daba4d4b11f7a5df80f64e1484a2d208bd8",
+  "hash": "8cbc9f1693dd54d5d3902e55dc2d6de92fd3984e31ef6e5b7c1501795178b46f",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9538,6 +9538,7 @@
    "https://iimranchi.ac.in/achievement/attribution/mba-ba-2025-27/": "MBA BA 2025-27",
    "https://iimranchi.ac.in/admissions/": "Admissions",
    "https://iimranchi.ac.in/announcement/": "Announcements",
+   "https://iimranchi.ac.in/announcement/2027/01/25507/": "ADMISSION NOTICE",
    "https://iimranchi.ac.in/announcement/2027/01/26682/": "MBA (Executive) Admissions for the 2027–29 Winter Batch are now Closed!",
    "https://iimranchi.ac.in/annual-reports/": "Reports",
    "https://iimranchi.ac.in/annual-research-report/": "Annual Research Report",
@@ -9724,7 +9725,7 @@
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "8bdba95b6a74cad975859ff29b863daba4d4b11f7a5df80f64e1484a2d208bd8",
+  "hash": "8cbc9f1693dd54d5d3902e55dc2d6de92fd3984e31ef6e5b7c1501795178b46f",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
    "https://alumni.iimranchi.ac.in/": "Alumni Portal",
@@ -9747,6 +9748,7 @@
    "https://iimranchi.ac.in/achievement/attribution/mba-ba-2025-27/": "MBA BA 2025-27",
    "https://iimranchi.ac.in/admissions/": "Admissions",
    "https://iimranchi.ac.in/announcement/": "Announcements",
+   "https://iimranchi.ac.in/announcement/2027/01/25507/": "ADMISSION NOTICE",
    "https://iimranchi.ac.in/announcement/2027/01/26682/": "MBA (Executive) Admissions for the 2027–29 Winter Batch are now Closed!",
    "https://iimranchi.ac.in/annual-reports/": "Reports",
    "https://iimranchi.ac.in/annual-research-report/": "Annual Research Report",
@@ -10222,7 +10224,8 @@
    "8e5a8d7050",
    "82bce169d4",
    "9f9bb3f36a",
-   "2e6864d529"
+   "2e6864d529",
+   "ced7133be9"
   ],
   "text": [
    "IIM Ranchi - Indian Institute of Management Ranchi - IIM Ranchi",
@@ -10298,13 +10301,13 @@
    "18",
    "Announcements",
    "View All",
-   "MBA (Executive) Admissions for the 2027–29 Winter Batch are now Closed!",
+   "ADMISSION NOTICE",
    "1 January 2027",
+   "MBA (Executive) Admissions for the 2027–29 Winter Batch are now Closed!",
    "Recruitment for the Post of Manager (Academics)",
    "21 December 2026",
    "Ph.D. Admissions for the 2027–31 Batch are now OPEN!",
    "14 December 2026",
-   "Recruitment for the post of Student Intern",
    "Upcoming Events",
    "PREV",
    "January 2027",
@@ -16402,7 +16405,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "07cfe794948dd727a8260b55a9b970af30d6de3a64299917ee317567809e9693",
+  "hash": "05c934d7b705f35d51929167f3f52b2734dcadd75ddafbc608045f4b28d577aa",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
