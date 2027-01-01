@@ -3,7 +3,7 @@
   "down_alert_at": "2026-12-21T09:01:53.272581+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "03905973ffb09772902bf6fd499834bd3c3f8c9233ad8dc0e707f57b1bf5dacf",
+  "hash": "0e4c4c31b4bf89fd63cff4883b810c1e2eb0f12c960e81b6b615c80af67dc9e3",
   "links": {
    "https://admissions.iimsirmaur.ac.in/": "भारतीय प्रबंधन संस्थान सिरमौर INDIAN INSTITUTE OF MANAGEMENT SIRMAUR",
    "https://admissions.iimsirmaur.ac.in/bms-admissions-policy-2026": "Admission Policy",
@@ -214,6 +214,7 @@
    "PhD",
    "Brief",
    "Admission Policy",
+   "Application Form",
    "PhD (Executive)",
    "Masters Programmes",
    "MBA",
@@ -225,7 +226,6 @@
    "(International Students)",
    "PGPEX-LSM",
    "Withdrawal Policy",
-   "Application Form",
    "Bachelors Programmes",
    "BMS",
    "(International",
@@ -18383,7 +18383,7 @@
  "https://www.iimshillong.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "51f99f17d7fec43df58fda45f416cab81b74feade2f19337f79d54659cde342c",
+  "hash": "cedf80edcf2eba5cc9e7cbb9c8a6d2d5150d8b01f25516d0bb874a826678f488",
   "links": {
    "http://lms.iimshillong.ac.in/": "LMS",
    "https://alumni.iimshillong.ac.in/": "Alumni Portal",
@@ -18404,6 +18404,7 @@
    "https://www.iimshillong.ac.in/annual-reports-regulations/": "Annual Reports",
    "https://www.iimshillong.ac.in/azadi-ka-amrit-mahotsav/": "",
    "https://www.iimshillong.ac.in/campus-tour/": "Campus & Facilities",
+   "https://www.iimshillong.ac.in/careers": "Click Here",
    "https://www.iimshillong.ac.in/careers/": "Explore More",
    "https://www.iimshillong.ac.in/club-news-events/bitesys": "Student Activity Clubs",
    "https://www.iimshillong.ac.in/contact": "Contact Us",
