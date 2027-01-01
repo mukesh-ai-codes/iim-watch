@@ -3,7 +3,7 @@
   "down_alert_at": "2026-12-21T09:01:53.272581+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "a533c8ae05d4e0fb58c0a91d5dc9d2093295c45632e0f9dae40e0892bf2619c7",
+  "hash": "03905973ffb09772902bf6fd499834bd3c3f8c9233ad8dc0e707f57b1bf5dacf",
   "links": {
    "https://admissions.iimsirmaur.ac.in/": "भारतीय प्रबंधन संस्थान सिरमौर INDIAN INSTITUTE OF MANAGEMENT SIRMAUR",
    "https://admissions.iimsirmaur.ac.in/bms-admissions-policy-2026": "Admission Policy",
@@ -210,6 +210,7 @@
    "No active merit list is there.",
    "Academic Programmes",
    "Doctoral Programmes",
+   "OPEN NOW",
    "PhD",
    "Brief",
    "Admission Policy",
@@ -222,7 +223,6 @@
    "(Supernumerary Admission",
    "Process)",
    "(International Students)",
-   "OPEN NOW",
    "PGPEX-LSM",
    "Withdrawal Policy",
    "Application Form",
@@ -16054,7 +16054,7 @@
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "f1a81df2ba2334f080afbacfc76cd338fdc7caa0a4d58d50b5cb8fee3dcfae54",
+  "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
    "https://ug.iimb.ac.in/wp-content/uploads/2026/06/4U4A3063-copy.jpg": "Image 4",
@@ -16087,6 +16087,7 @@
    "68771a79eb"
   ],
   "text": [
+   "Video 3",
    "IIMB - Dorabji Tata School of Undergraduate Studies",
    "!Image 1",
    "## Overview",
@@ -16228,7 +16229,7 @@
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "c55be97ad2d1397c46d418fecee333ab4c920124d7693794375ee45293dd33da",
+  "hash": "cf73d789fc8c34c4ebfee421f0043fdc27c43a8b0f9cf4b4e0949551b2cd9268",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/Schedule_Int_27.html": "Overseas/international Call for Interview",
@@ -16375,7 +16376,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
+   "* [ugadmissions\\[at\\]iimb\\[dot\\]ac\\[dot\\]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
