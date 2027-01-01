@@ -772,7 +772,7 @@
  "https://cetcell.mahacet.org/": {
   "down_alert_at": "2027-01-01T13:15:56.545609+00:00",
   "down_open": true,
-  "fails": 9,
+  "fails": 10,
   "hash": "1d8844d51710d2f811b5626a7edc4574a13ba4faa632d45f8abbe8578bb757f5",
   "links": {
    "https://cetcell.mahacet.org/": "Home",
@@ -16130,7 +16130,7 @@
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "dbd3490d273987ca94dd3ccd3aae424792d71ab5a25271ab44eb478d3c785e70",
+  "hash": "875fe4e1ee436c921d503908fd21c06b73bc20d77ca81a869cf6c461e0ff770a",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -16231,7 +16231,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions\\[at\\]iimb\\[dot\\]ac\\[dot\\]in](https://ug.iimb.ac.in/faq/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -19990,7 +19990,7 @@
  "https://www.set-test.org/": {
   "down_open": false,
   "fails": 0,
-  "hash": "b56a05a2a3b185d8d49fbbdc43b5af60c5b4da6af98c8f663c1227c3ed6e1f4e",
+  "hash": "3c1bd69155999a5e74a6c0be0212b3bef83b3ab332decfd56b63e8c40aee98ae",
   "links": {
    "https://www.set-test.org": "www.set-test.org",
    "https://www.set-test.org/": "Click Here for SET 2027",
@@ -20478,7 +20478,8 @@
    "17c8439653",
    "79fd2e37f2",
    "fd15387772",
-   "b354705eb9"
+   "b354705eb9",
+   "9372fb0475"
   ],
   "text": [
    "SET Exam 2027 - Symbiosis UG Entrance Test (Official Website)",
@@ -20503,7 +20504,7 @@
    "SET/SITEEE 2027",
    "Applications Open Now",
    "01",
-   "hour online CBT assessment",
+   "hour CBT assessment",
    "02",
    "Test Attempts",
    "65",
