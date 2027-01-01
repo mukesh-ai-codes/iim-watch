@@ -1149,7 +1149,7 @@
  },
  "https://dbe.iimb.ac.in/admissions": {
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "c0077968cd10e145252e6889ee9d0625f8292a53330db300f1fe9fedba6527d6",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -8190,7 +8190,7 @@
   "down_alert_at": "2026-12-03T00:45:50.653132+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "77a1e43490db719af327f5208710f04161d54390ecb05649f9d3d2b7dacb56a9",
+  "hash": "a0011cba95921660d9dff0c52b82457153bce785ee655b1b3a2cf31eb2138423",
   "links": {
    "https://iimmumbai.ac.in/admission-2025/candidate/check-result": "Login",
    "https://iimmumbai.ac.in/admission-2025/candidate/registration-gmat": "Login",
@@ -9509,7 +9509,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f774b7c98668a0179b145ed1c6a449c68f827e93ed742284e0e914e3df922a53",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -9717,7 +9717,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "f774b7c98668a0179b145ed1c6a449c68f827e93ed742284e0e914e3df922a53",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -16053,7 +16053,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -16113,7 +16113,7 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "dbd3490d273987ca94dd3ccd3aae424792d71ab5a25271ab44eb478d3c785e70",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
@@ -16228,7 +16228,7 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "cf73d789fc8c34c4ebfee421f0043fdc27c43a8b0f9cf4b4e0949551b2cd9268",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
@@ -19036,7 +19036,7 @@
  "https://www.jagsom.edu.in/": {
   "down_alert_at": "2026-12-25T18:01:38.952974+00:00",
   "down_open": false,
-  "fails": 0,
+  "fails": 1,
   "hash": "89f7379b5e53bd3f1ae06e06df57488d41b2256937c80cf529020c87bf0256d0",
   "links": {
    "https://admissions.jagsom.edu.in/apply-for-pgdm-2026/": "Apply For Waitlist",
