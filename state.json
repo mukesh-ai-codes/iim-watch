@@ -301,7 +301,7 @@
  "https://admissions.nirmauni.ac.in/ibbamba.html": {
   "down_alert_at": "2026-12-31T19:31:20.301443+00:00",
   "down_open": false,
-  "fails": 20,
+  "fails": 21,
   "hash": "ed40e3f614567693eb9f72447968db3dcfdb999d703144b15c0db18468c7bd60",
   "links": {
    "https://admissions-im.nirmauni.ac.in/Student/": "Apply Now / Login",
@@ -772,7 +772,7 @@
  "https://cetcell.mahacet.org/": {
   "down_alert_at": "2027-01-01T13:15:56.545609+00:00",
   "down_open": true,
-  "fails": 46,
+  "fails": 47,
   "hash": "1d8844d51710d2f811b5626a7edc4574a13ba4faa632d45f8abbe8578bb757f5",
   "links": {
    "https://cetcell.mahacet.org/": "Home",
