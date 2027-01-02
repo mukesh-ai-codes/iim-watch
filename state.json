@@ -772,7 +772,7 @@
  "https://cetcell.mahacet.org/": {
   "down_alert_at": "2027-01-01T13:15:56.545609+00:00",
   "down_open": true,
-  "fails": 75,
+  "fails": 76,
   "hash": "1d8844d51710d2f811b5626a7edc4574a13ba4faa632d45f8abbe8578bb757f5",
   "links": {
    "https://cetcell.mahacet.org/": "Home",
@@ -16397,7 +16397,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "07cfe794948dd727a8260b55a9b970af30d6de3a64299917ee317567809e9693",
+  "hash": "0232421c9c63b1f2a878ec942fe3450a3ca776b3930db661747806dafe304436",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
