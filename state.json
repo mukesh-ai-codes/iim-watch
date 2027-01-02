@@ -772,7 +772,7 @@
  "https://cetcell.mahacet.org/": {
   "down_alert_at": "2027-01-01T13:15:56.545609+00:00",
   "down_open": true,
-  "fails": 90,
+  "fails": 91,
   "hash": "1d8844d51710d2f811b5626a7edc4574a13ba4faa632d45f8abbe8578bb757f5",
   "links": {
    "https://cetcell.mahacet.org/": "Home",
@@ -868,8 +868,9 @@
   "via": "direct"
  },
  "https://christuniversity.in/": {
-  "down_open": false,
-  "fails": 3,
+  "down_alert_at": "2027-01-02T10:31:16.803054+00:00",
+  "down_open": true,
+  "fails": 4,
   "hash": "a90db8b033996c8f33a3db1d101261d08b1c8119c66bcf57e040f66ccd919ae0",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
