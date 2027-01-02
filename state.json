@@ -772,7 +772,7 @@
  "https://cetcell.mahacet.org/": {
   "down_alert_at": "2027-01-01T13:15:56.545609+00:00",
   "down_open": true,
-  "fails": 82,
+  "fails": 83,
   "hash": "1d8844d51710d2f811b5626a7edc4574a13ba4faa632d45f8abbe8578bb757f5",
   "links": {
    "https://cetcell.mahacet.org/": "Home",
@@ -14090,7 +14090,7 @@
  "https://mithibai.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "6bfdbb19f60af790ccd01720f3035216c2280bd36aa38a638bfeb7905b2fd057",
+  "hash": "19f7ef8102da84698d4d69ec42212ff162ab82f7cd75f2449dfe42db06639a57",
   "links": {
    "http://www.mithibai.ac.in/naac/Website/Degree%20College_Prospectus_2023-24.pdf": "Prospectus",
    "https://mithibai.ac.in/academic-calendar/": "Academic Calendar",
@@ -14303,7 +14303,8 @@
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/SYJC-IT-Prelim-Practical-Exam.-27.pdf": "SYJC (Information Technology ) Science, Commerce & Arts Preliminary Practical Examination Time Table & Batches, January 2027",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/SYJC-Practical-Timetable-prelim-Jan26.pdf": "SYJC General Science, Bifocal Computer Science and Electronics Preliminary Practical Examination Time Table & Batches, January 2027",
    "https://www.mithibai.ac.in/wp-content/uploads/2026/12/Time-Table-of-FYJC-Arts-Commerce-Science-Regular-students-lectures-and-practicals-from-18th-December-to-21st-December-2026.pdf": "Time Table of FYJC Arts, Commerce & Science Regular students lectures and practicals from 18th December to 21st December, 2026.",
-   "https://www.mithibai.ac.in/wp-content/uploads/2027/01/Registration-of-Ph.D.-Convocation.pdf": "Registration for Ph.D. Convocation – University of Mumbai"
+   "https://www.mithibai.ac.in/wp-content/uploads/2027/01/Registration-of-Ph.D.-Convocation.pdf": "Registration for Ph.D. Convocation – University of Mumbai",
+   "https://www.mithibai.ac.in/wp-content/uploads/2027/01/Seating-Arrangemments-for-FYJC-2nd-Unit-Test-January-2027.pdf": "Seating arrangement for F.Y.J.C. Second Unit Test along with P.E. Final Examination – January, 2027"
   },
   "name": "Mithibai College",
   "via": "direct"
@@ -15072,7 +15073,7 @@
  "https://nta.ac.in/": {
   "down_open": false,
   "fails": 0,
-  "hash": "8a455e517034d3340911537821cd58bd0279e95425abe839c80dca1490b1fbc6",
+  "hash": "d6cd5cbb87de8366b7f908cf7783c230e0a5de85329fa89f345b2f12bc262b67",
   "links": {
    "http://cbtc.nta.ac.in/observer": "Registration for observers of NTA is open. All eligible observer are requested to register themselves.",
    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
@@ -15993,6 +15994,7 @@
    "https://nta.ac.in/Download/Notice/Notice_20261231174821.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20270101154558.pdf": "Read More",
    "https://nta.ac.in/Download/Notice/Notice_20270102133534.pdf": "Read More",
+   "https://nta.ac.in/Download/Notice/Notice_20270102135904.pdf": "Read More",
    "https://nta.ac.in/Downloads": "Downloads",
    "https://nta.ac.in/Engineeringexam": "Engineering Joint Entrance Examination - (Main)",
    "https://nta.ac.in/Home": "Home",
