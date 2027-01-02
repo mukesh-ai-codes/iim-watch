@@ -772,7 +772,7 @@
  "https://cetcell.mahacet.org/": {
   "down_alert_at": "2027-01-01T13:15:56.545609+00:00",
   "down_open": true,
-  "fails": 100,
+  "fails": 101,
   "hash": "1d8844d51710d2f811b5626a7edc4574a13ba4faa632d45f8abbe8578bb757f5",
   "links": {
    "https://cetcell.mahacet.org/": "Home",
@@ -870,7 +870,7 @@
  "https://christuniversity.in/": {
   "down_alert_at": "2027-01-02T10:31:16.803054+00:00",
   "down_open": true,
-  "fails": 13,
+  "fails": 14,
   "hash": "a90db8b033996c8f33a3db1d101261d08b1c8119c66bcf57e040f66ccd919ae0",
   "links": {
    "http://alumni.christuniversity.in/": "Alumni",
@@ -16400,7 +16400,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "faa34358810b7fe46f459f0fb8853533b6e1e2e015272bb7c0c99bfa4647ecfb",
+  "hash": "07cfe794948dd727a8260b55a9b970af30d6de3a64299917ee317567809e9693",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
