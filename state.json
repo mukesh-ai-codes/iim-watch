@@ -772,7 +772,7 @@
  "https://cetcell.mahacet.org/": {
   "down_alert_at": "2027-01-01T13:15:56.545609+00:00",
   "down_open": true,
-  "fails": 56,
+  "fails": 57,
   "hash": "1d8844d51710d2f811b5626a7edc4574a13ba4faa632d45f8abbe8578bb757f5",
   "links": {
    "https://cetcell.mahacet.org/": "Home",
@@ -1489,7 +1489,7 @@
  },
  "https://dbe.iimb.ac.in/category/news-and-announcements/": {
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "4b118ef20e7273f59e13f1269ae6ac36690db8a2e4490bb72a3ce41bc4441c66",
   "links": {
    "https://admissions.dbe.iimb.ac.in/login": "Applicant Login",
@@ -9515,7 +9515,7 @@
  "https://iimranchi.ac.in/": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "8cbc9f1693dd54d5d3902e55dc2d6de92fd3984e31ef6e5b7c1501795178b46f",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -9725,7 +9725,7 @@
  "https://iimranchi.ac.in/p/ipm": {
   "down_alert_at": "2026-12-20T03:15:59.652529+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "8cbc9f1693dd54d5d3902e55dc2d6de92fd3984e31ef6e5b7c1501795178b46f",
   "links": {
    "https://aim-ama2027.iimranchi.ac.in/": "14th AIM–AMA Sheth Foundation Doctoral Consortium & International Marketing Conference",
@@ -16060,7 +16060,7 @@
  "https://ug.iimb.ac.in/": {
   "down_alert_at": "2026-12-20T08:31:35.174026+00:00",
   "down_open": false,
-  "fails": 1,
+  "fails": 0,
   "hash": "7be3eb1da3e0449e8295c0e756aa65791c0fe78348152ba9b63545b09eecb5ee",
   "links": {
    "https://ug.iimb.ac.in/wp-content/uploads/2025/09/home-111-1-scaled.webp": "Image 1",
@@ -16120,8 +16120,8 @@
  "https://ug.iimb.ac.in/faq/": {
   "down_alert_at": "2026-12-20T02:31:35.067787+00:00",
   "down_open": false,
-  "fails": 1,
-  "hash": "dbd3490d273987ca94dd3ccd3aae424792d71ab5a25271ab44eb478d3c785e70",
+  "fails": 0,
+  "hash": "875fe4e1ee436c921d503908fd21c06b73bc20d77ca81a869cf6c461e0ff770a",
   "links": {
    "https://ug.iimb.ac.in/copyright-policy/": "Copyright Policy",
    "https://ug.iimb.ac.in/faculty-recruitments": "Faculty Recruitments",
@@ -16222,7 +16222,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions\\[at\\]iimb\\[dot\\]ac\\[dot\\]in](https://ug.iimb.ac.in/faq/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16235,8 +16235,8 @@
  "https://ug.iimb.ac.in/ug-admissions-2027/": {
   "down_alert_at": "2026-12-21T00:16:00.653725+00:00",
   "down_open": false,
-  "fails": 1,
-  "hash": "cf73d789fc8c34c4ebfee421f0043fdc27c43a8b0f9cf4b4e0949551b2cd9268",
+  "fails": 0,
+  "hash": "c55be97ad2d1397c46d418fecee333ab4c920124d7693794375ee45293dd33da",
   "links": {
    "https://campus.iimb.ac.in/psp/cssisprd/?cmd=login&languageCd=ENG": "Overseas/international Online application",
    "https://iimb-hrm.iimb.ac.in/UG/UG_Programmes_2027/Schedule_Int_27.html": "Overseas/international Call for Interview",
@@ -16383,7 +16383,7 @@
    "### Contact Us",
    "IIMB UG Campus, Mahanthalingapura Village, Jigani Hobli Anekal Taluk,",
    "Bengaluru urban district, Bengaluru, India.",
-   "* [ugadmissions\\[at\\]iimb\\[dot\\]ac\\[dot\\]in](https://ug.iimb.ac.in/ug-admissions-2027/)",
+   "* [ugadmissions@iimb.ac.in](mailto:ugacademic@iimb.ac.in)",
    "* +91-80- 26993000",
    "* Location",
    "About this Site",
@@ -16397,7 +16397,7 @@
   "down_alert_at": "2026-12-23T06:16:19.774713+00:00",
   "down_open": false,
   "fails": 0,
-  "hash": "05c934d7b705f35d51929167f3f52b2734dcadd75ddafbc608045f4b28d577aa",
+  "hash": "f176a31581648b2b746dcb4d98ac8dacb7e844ea1361c1e53901c9308de71c81",
   "links": {
    "http://quasar.alliance.edu.in": "Learn More",
    "https://alliance.edu.in/": "",
